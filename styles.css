@@ -185,6 +185,11 @@ h1, h2, h3, h4, h5, h6 {
     object-fit: contain;
 }
 
+[data-theme="dark"] .nav-logo img {
+    filter: invert(1);
+    mix-blend-mode: screen;
+}
+
 .nav-menu {
     display: flex;
     list-style: none;
