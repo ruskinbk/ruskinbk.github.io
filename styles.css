@@ -178,6 +178,13 @@ h1, h2, h3, h4, h5, h6 {
     letter-spacing: 1px;
 }
 
+.nav-logo img {
+    display: block;
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+
 .nav-menu {
     display: flex;
     list-style: none;
