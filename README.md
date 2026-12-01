@@ -10,4 +10,4 @@
 
 ## Gallery embeds
 
-The Gallery page uses fixed Instagram and TikTok profile embed markup. The social platforms serve the profile content directly; the page does not need API credentials or a feed-sync workflow. Public profiles and third-party embeds must be enabled for the widgets to display.
+The Gallery page uses fixed embeds for individual Instagram photo/reel posts and TikTok videos. The social platforms host and serve the media directly; the page does not need API credentials or a feed-sync workflow. Posts must remain public and third-party embeds must be available for the media to display.

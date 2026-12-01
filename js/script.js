@@ -257,30 +257,33 @@ const footerRecentBlogs = document.getElementById('footer-recent-blogs');
 const renderFooterRecentBlogs = () => {
     if (!footerRecentBlogs) return;
 
-    const resources = getResources();
-    const recentBlogs = Array.isArray(resources)
-        ? resources.filter(resource =>
-            resource &&
-            typeof resource === 'object' &&
-            typeof resource.type === 'string' &&
-            resource.type.toLowerCase() === 'blog'
-        ).slice(0, 3)
+    const recentArticles = Array.isArray(window.mediumArticlesData)
+        ? window.mediumArticlesData.filter(article =>
+            article &&
+            typeof article.title === 'string' &&
+            article.title.trim() &&
+            typeof article.url === 'string' &&
+            article.url.trim()
+        ).slice(0, 7)
         : [];
 
-    if (!recentBlogs.length) {
+    if (!recentArticles.length) {
         const emptyItem = document.createElement('li');
-        emptyItem.textContent = 'No recent blog posts yet.';
+        const link = document.createElement('a');
+        link.href = 'blogs.html';
+        link.textContent = 'View all articles';
+        emptyItem.append(link);
         footerRecentBlogs.replaceChildren(emptyItem);
         return;
     }
 
-    const items = recentBlogs.map(blog => {
+    const items = recentArticles.map(article => {
         const item = document.createElement('li');
         const link = document.createElement('a');
-        link.href = 'blogs.html';
-        link.textContent = typeof blog.title === 'string' && blog.title.trim()
-            ? blog.title
-            : 'Untitled blog';
+        link.href = article.url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = article.title;
         item.append(link);
         return item;
     });

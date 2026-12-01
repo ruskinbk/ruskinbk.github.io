@@ -3,20 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Courses | RuskinBK</title>
+    <meta name="description" content="Free learning resources for students in Nepal, from Classes 6 to 12. Explore subjects, notes, exercises and learning materials.">
+    <meta name="theme-color" content="#101114">
+    <title>Courses & Learning Resources | RuskinBK</title>
+
     <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon.png?v=2">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/courses.css">
 </head>
-<body>
+<body class="courses-page">
     <div class="cursor" aria-hidden="true"></div>
     <div class="cursor-dot" aria-hidden="true"></div>
+
+    <!-- Keep this navigation consistent with the rest of your website. -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="nav-logo"><a href="index.html#home" aria-label="RuskinBK home"><img src="assets/images/logo.jpg" alt="RuskinBK"></a></div>
+            <div class="nav-logo">
+                <a href="index.html#home" aria-label="RuskinBK home">
+                    <img src="assets/images/logo.jpg" alt="RuskinBK">
+                </a>
+            </div>
             <ul class="nav-menu" id="primary-navigation">
                 <li><a href="index.html#home" class="nav-link">Home</a></li>
                 <li class="nav-dropdown">
@@ -47,17 +57,12 @@
                 </li>
                 <li class="nav-dropdown">
                     <div class="nav-dropdown-heading">
-                        <a href="courses.html" class="nav-link">Courses</a>
+                        <a href="courses.html" class="nav-link active" aria-current="page">Courses</a>
                         <button type="button" class="nav-link nav-dropdown-toggle" aria-label="Toggle Courses submenu" aria-expanded="false" aria-haspopup="true" aria-controls="courses-submenu"><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
                     </div>
                     <ul class="nav-submenu" id="courses-submenu">
-                        <li><a href="courses.html#class-6" class="nav-link">Class 6</a></li>
-                        <li><a href="courses.html#class-7" class="nav-link">Class 7</a></li>
-                        <li><a href="courses.html#class-8" class="nav-link">Class 8</a></li>
-                        <li><a href="courses.html#class-9" class="nav-link">Class 9</a></li>
-                        <li><a href="courses.html#class-10" class="nav-link">Class 10</a></li>
-                        <li><a href="courses.html#class-11" class="nav-link">Class 11</a></li>
-                        <li><a href="courses.html#class-12" class="nav-link">Class 12</a></li>
+                        <li><a href="#school-level" class="nav-link">Classes 6–10</a></li>
+                        <li><a href="#secondary-level" class="nav-link">Classes 11–12</a></li>
                     </ul>
                 </li>
                 <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
@@ -80,49 +85,92 @@
             </button>
         </div>
     </nav>
-    <main class="page-main">
-        <section class="nav-content-section">
-            <div class="container">
-                <h1>Courses</h1>
-                <p>Select a class to explore its course offerings.</p>
-                <div class="skills-grid">
-                    <article class="skill-card course-class" id="class-6">
-                        <h3>Class 6</h3>
-                        <p>Course details for Class 6 will be added soon.</p>
-                    </article>
-                    <article class="skill-card course-class" id="class-7">
-                        <h3>Class 7</h3>
-                        <p>Course details for Class 7 will be added soon.</p>
-                    </article>
-                    <article class="skill-card course-class" id="class-8">
-                        <h3>Class 8</h3>
-                        <p>Course details for Class 8 will be added soon.</p>
-                    </article>
-                    <article class="skill-card course-class" id="class-9">
-                        <h3>Class 9</h3>
-                        <p>Course details for Class 9 will be added soon.</p>
-                    </article>
-                    <article class="skill-card course-class" id="class-10">
-                        <h3>Class 10</h3>
-                        <p>Course details for Class 10 will be added soon.</p>
-                    </article>
-                    <article class="skill-card course-class" id="class-11">
-                        <h3>Class 11</h3>
-                        <p>Course details for Class 11 will be added soon.</p>
-                    </article>
-                    <article class="skill-card course-class" id="class-12">
-                        <h3>Class 12</h3>
-                        <p>Course details for Class 12 will be added soon.</p>
-                    </article>
+
+    <main class="courses-main">
+        <section class="courses-hero">
+            <div class="courses-shell courses-hero-inner">
+                <div class="courses-hero-copy">
+                    <p class="courses-eyebrow"><span></span> LEARNING • KNOWLEDGE • GROWTH</p>
+                    <h1>Learn at your own pace.<br><em>Grow without limits.</em></h1>
+                    <p class="courses-hero-description">
+                        A growing collection of free educational resources for students in Nepal.
+                        Explore class-wise subjects, strengthen your understanding and keep learning.
+                    </p>
+                    <div class="courses-hero-actions">
+                        <a class="courses-button courses-button-primary" href="#explore-classes">Explore classes <i class="fas fa-arrow-down" aria-hidden="true"></i></a>
+                        <a class="courses-text-link" href="#how-it-works">How it works <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                    <div class="courses-hero-note"><i class="fas fa-book-open" aria-hidden="true"></i> Free learning resources for Classes 6–12</div>
+                </div>
+                <div class="courses-hero-art" aria-hidden="true">
+                    <div class="hero-orbit orbit-one"></div>
+                    <div class="hero-orbit orbit-two"></div>
+                    <div class="hero-book"><i class="fas fa-book-open"></i></div>
+                    <div class="hero-floating hero-floating-top"><i class="fas fa-atom"></i><span>Explore</span></div>
+                    <div class="hero-floating hero-floating-bottom"><i class="fas fa-lightbulb"></i><span>Understand</span></div>
+                    <div class="hero-art-caption">Curiosity is the beginning<br>of every discovery.</div>
+                </div>
+            </div>
+            <div class="courses-hero-bottom" aria-hidden="true"><span>01 / DISCOVER</span><span>LEARNING FOR EVERYONE</span></div>
+        </section>
+
+        <section class="courses-intro-section" id="explore-classes">
+            <div class="courses-shell">
+                <div class="courses-section-heading">
+                    <div>
+                        <p class="courses-eyebrow">FIND YOUR CLASS</p>
+                        <h2>What would you like<br><em>to learn today?</em></h2>
+                    </div>
+                    <p>Choose your grade to discover the subjects and learning materials being developed for each level.</p>
+                </div>
+
+                <div class="courses-level-heading" id="school-level">
+                    <div><span class="level-index">01</span><h3>Basic &amp; lower secondary</h3></div>
+                    <span>CLASSES 6–10</span>
+                </div>
+                <div class="courses-class-grid" id="school-class-grid" aria-live="polite"></div>
+
+                <div class="courses-level-heading secondary-heading" id="secondary-level">
+                    <div><span class="level-index">02</span><h3>Secondary education</h3></div>
+                    <span>CLASSES 11–12</span>
+                </div>
+                <p class="courses-level-description">At this level, explore resources by your chosen study area. Subject combinations can vary by school and curriculum.</p>
+                <div class="courses-class-grid senior-grid" id="senior-class-grid" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section class="courses-how-section" id="how-it-works">
+            <div class="courses-shell">
+                <div class="courses-section-heading how-heading">
+                    <div><p class="courses-eyebrow">SIMPLE BY DESIGN</p><h2>Make learning<br><em>more meaningful.</em></h2></div>
+                    <p>Use the resources as a companion to classroom learning, revision and independent practice.</p>
+                </div>
+                <div class="courses-steps">
+                    <article class="courses-step"><span>01</span><div class="step-icon"><i class="fas fa-layer-group"></i></div><h3>Choose your class</h3><p>Start with your current grade or study level.</p></article>
+                    <article class="courses-step"><span>02</span><div class="step-icon"><i class="fas fa-book"></i></div><h3>Explore a subject</h3><p>Find the subject you want to understand better.</p></article>
+                    <article class="courses-step"><span>03</span><div class="step-icon"><i class="fas fa-pen-ruler"></i></div><h3>Learn and practise</h3><p>Use notes, examples and exercises to build confidence.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="courses-cta-section">
+            <div class="courses-shell">
+                <div class="courses-cta">
+                    <div><p class="courses-eyebrow">A NOTE FOR LEARNERS</p><h2>Keep asking.<br><em>Keep discovering.</em></h2><p>Learning is a journey. Come back as new notes, exercises and resources are added.</p></div>
+                    <a class="courses-button courses-button-light" href="index.html#contact">Suggest a resource <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    <div class="cta-decoration" aria-hidden="true">R.</div>
                 </div>
             </div>
         </section>
     </main>
+
     <footer class="footer">
         <div class="container">
-            <div class="footer-bottom"><p>&copy; 2026 Ruskin BK. All rights reserved.</p></div>
+            <div class="footer-bottom"><p>&copy; <span id="courses-year">2026</span> Ruskin BK. All rights reserved.</p></div>
         </div>
     </footer>
+
     <script src="js/script.js"></script>
+    <script src="js/courses.js"></script>
 </body>
 </html>
