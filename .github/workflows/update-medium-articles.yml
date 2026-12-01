@@ -1,0 +1,31 @@
+name: Update Medium articles
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Fetch Medium articles
+        run: python scripts/update_medium_articles.py
+      - name: Commit updated articles
+        run: |
+          if git diff --quiet -- js/medium-articles-data.js; then
+            echo "Medium articles have not changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add js/medium-articles-data.js
+          git commit -m "Update Medium articles"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

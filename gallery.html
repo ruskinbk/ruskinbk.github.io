@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gallery | RuskinBK</title>
-    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png?v=2">
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon.png?v=2">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -16,7 +16,7 @@
     <div class="cursor-dot" aria-hidden="true"></div>
     <nav class="navbar">
         <div class="nav-container">
-            <div class="nav-logo"><a href="index.html#home" aria-label="RuskinBK home"><img src="logo.jpg" alt="RuskinBK"></a></div>
+            <div class="nav-logo"><a href="index.html#home" aria-label="RuskinBK home"><img src="assets/images/logo.jpg" alt="RuskinBK"></a></div>
             <ul class="nav-menu" id="primary-navigation">
                 <li><a href="index.html#home" class="nav-link">Home</a></li>
                 <li class="nav-dropdown">
@@ -35,12 +35,14 @@
                         <button type="button" class="nav-link nav-dropdown-toggle" aria-label="Toggle Services submenu" aria-expanded="false" aria-haspopup="true" aria-controls="services-submenu"><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
                     </div>
                     <ul class="nav-submenu" id="services-submenu">
-                        <li><a href="index.html#service-brand-design" class="nav-link">Brand Design</a></li>
-                        <li><a href="index.html#service-ui-ux" class="nav-link">UI/UX Design</a></li>
-                        <li><a href="index.html#service-web-design" class="nav-link">Web Design</a></li>
-                        <li><a href="index.html#service-illustration" class="nav-link">Illustration</a></li>
+                        <li><a href="index.html#service-web-development" class="nav-link">Web Development</a></li>
+                        <li><a href="index.html#service-app-development" class="nav-link">App Development</a></li>
+                        <li><a href="index.html#service-software-development" class="nav-link">Software Development</a></li>
+                        <li><a href="index.html#service-ai-content-creation" class="nav-link">AI Content Creation</a></li>
+                        <li><a href="index.html#service-web-design-ui-ux" class="nav-link">Web Design &amp; UI/UX</a></li>
+                        <li><a href="index.html#service-graphic-design" class="nav-link">Graphic Design</a></li>
                         <li><a href="index.html#service-motion-graphics" class="nav-link">Motion Graphics</a></li>
-                        <li><a href="index.html#service-packaging-design" class="nav-link">Packaging Design</a></li>
+                        <li><a href="index.html#service-digital-marketing" class="nav-link">Digital Marketing</a></li>
                     </ul>
                 </li>
                 <li class="nav-dropdown">
@@ -79,10 +81,66 @@
         </div>
     </nav>
     <main class="page-main">
-        <section class="nav-content-section">
+        <section class="blogs-page-hero">
             <div class="container">
+                <p class="section-label">Social media</p>
                 <h1>Gallery</h1>
-                <p>Visual work will be added here.</p>
+                <p>Photos and videos from my Instagram and TikTok profiles.</p>
+                <div class="social-gallery-profile-links">
+                    <a href="https://www.instagram.com/siked_sapien/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.tiktok.com/@ruskinbishwokarma" target="_blank" rel="noopener noreferrer">TikTok</a>
+                </div>
+            </div>
+        </section>
+        <section class="blogs-page-content" aria-label="Instagram and TikTok profiles">
+            <div class="container">
+                <div class="social-profile-grid">
+                    <section class="social-profile-card" aria-labelledby="instagram-gallery-heading">
+                        <div class="social-profile-header">
+                            <h2 id="instagram-gallery-heading">Instagram</h2>
+                            <a href="https://www.instagram.com/siked_sapien/" target="_blank" rel="noopener noreferrer">View profile</a>
+                        </div>
+                        <div class="instagram-post-grid">
+                            <figure class="instagram-post-embed">
+                                <iframe src="https://www.instagram.com/reel/DebnvRktWf2/embed/" title="Instagram reel by @siked_sapien" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                <figcaption><a href="https://www.instagram.com/reel/DebnvRktWf2/" target="_blank" rel="noopener noreferrer">View reel on Instagram</a></figcaption>
+                            </figure>
+                            <figure class="instagram-post-embed">
+                                <iframe src="https://www.instagram.com/p/BwQ_NVNgbrx/embed/" title="Instagram post by @siked_sapien" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                <figcaption><a href="https://www.instagram.com/p/BwQ_NVNgbrx/" target="_blank" rel="noopener noreferrer">View post on Instagram</a></figcaption>
+                            </figure>
+                            <figure class="instagram-post-embed">
+                                <iframe src="https://www.instagram.com/p/B0WBRx1gj6J/embed/" title="Instagram post by @siked_sapien" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                <figcaption><a href="https://www.instagram.com/p/B0WBRx1gj6J/" target="_blank" rel="noopener noreferrer">View post on Instagram</a></figcaption>
+                            </figure>
+                            <figure class="instagram-post-embed">
+                                <iframe src="https://www.instagram.com/reel/CNxcXOenStT/embed/" title="Instagram reel by @siked_sapien" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                <figcaption><a href="https://www.instagram.com/reel/CNxcXOenStT/" target="_blank" rel="noopener noreferrer">View reel on Instagram</a></figcaption>
+                            </figure>
+                            <figure class="instagram-post-embed">
+                                <iframe src="https://www.instagram.com/p/BxW_26dgIV9/embed/" title="Instagram post by @siked_sapien" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                <figcaption><a href="https://www.instagram.com/p/BxW_26dgIV9/" target="_blank" rel="noopener noreferrer">View post on Instagram</a></figcaption>
+                            </figure>
+                            <figure class="instagram-post-embed">
+                                <iframe src="https://www.instagram.com/reel/CPQsGDNnYbH/embed/" title="Instagram reel by @siked_sapien" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                <figcaption><a href="https://www.instagram.com/reel/CPQsGDNnYbH/" target="_blank" rel="noopener noreferrer">View reel on Instagram</a></figcaption>
+                            </figure>
+                            <figure class="instagram-post-embed">
+                                <iframe src="https://www.instagram.com/reel/DVL9QzuDdtS/embed/" title="Instagram reel by @siked_sapien" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                <figcaption><a href="https://www.instagram.com/reel/DVL9QzuDdtS/" target="_blank" rel="noopener noreferrer">View reel on Instagram</a></figcaption>
+                            </figure>
+                        </div>
+                    </section>
+                    <section class="social-profile-card" aria-labelledby="tiktok-gallery-heading">
+                        <div class="social-profile-header">
+                            <h2 id="tiktok-gallery-heading">TikTok</h2>
+                            <a href="https://www.tiktok.com/@ruskinbishwokarma" target="_blank" rel="noopener noreferrer">View profile</a>
+                        </div>
+                        <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@ruskinbishwokarma" data-unique-id="ruskinbishwokarma" data-embed-from="oembed" data-embed-type="creator">
+                            <section><a target="_blank" rel="noopener noreferrer" href="https://www.tiktok.com/@ruskinbishwokarma">@ruskinbishwokarma</a></section>
+                        </blockquote>
+                    </section>
+                </div>
             </div>
         </section>
     </main>
@@ -91,6 +149,7 @@
             <div class="footer-bottom"><p>&copy; 2026 Ruskin BK. All rights reserved.</p></div>
         </div>
     </footer>
-    <script src="script.js"></script>
+    <script src="js/script.js"></script>
+    <script async src="https://www.tiktok.com/embed.js"></script>
 </body>
 </html>
