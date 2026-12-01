@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selected Work | RuskinBK</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png?v=2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo"><a href="index.html#home" aria-label="RuskinBK home"><img src="logo.jpg" alt="RuskinBK"></a></div>
+            <ul class="nav-menu" id="primary-navigation">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li class="nav-dropdown">
+                    <div class="nav-dropdown-heading">
+                        <a href="index.html#about" class="nav-link">About</a>
+                        <button type="button" class="nav-link nav-dropdown-toggle" aria-label="Toggle About submenu" aria-expanded="false" aria-haspopup="true" aria-controls="about-submenu"><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+                    </div>
+                    <ul class="nav-submenu" id="about-submenu">
+                        <li><a href="index.html#journey" class="nav-link">My Journey</a></li>
+                        <li><a href="index.html#studies" class="nav-link">My Studies</a></li>
+                    </ul>
+                </li>
+                <li class="nav-dropdown">
+                    <div class="nav-dropdown-heading">
+                        <a href="index.html#services" class="nav-link">Services</a>
+                        <button type="button" class="nav-link nav-dropdown-toggle" aria-label="Toggle Services submenu" aria-expanded="false" aria-haspopup="true" aria-controls="services-submenu"><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+                    </div>
+                    <ul class="nav-submenu" id="services-submenu">
+                        <li><a href="index.html#service-brand-design" class="nav-link">Brand Design</a></li>
+                        <li><a href="index.html#service-ui-ux" class="nav-link">UI/UX Design</a></li>
+                        <li><a href="index.html#service-web-design" class="nav-link">Web Design</a></li>
+                        <li><a href="index.html#service-illustration" class="nav-link">Illustration</a></li>
+                        <li><a href="index.html#service-motion-graphics" class="nav-link">Motion Graphics</a></li>
+                        <li><a href="index.html#service-packaging-design" class="nav-link">Packaging Design</a></li>
+                    </ul>
+                </li>
+                <li class="nav-dropdown">
+                    <div class="nav-dropdown-heading">
+                        <a href="courses.html" class="nav-link">Courses</a>
+                        <button type="button" class="nav-link nav-dropdown-toggle" aria-label="Toggle Courses submenu" aria-expanded="false" aria-haspopup="true" aria-controls="courses-submenu"><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+                    </div>
+                    <ul class="nav-submenu" id="courses-submenu">
+                        <li><a href="courses.html#class-6" class="nav-link">Class 6</a></li>
+                        <li><a href="courses.html#class-7" class="nav-link">Class 7</a></li>
+                        <li><a href="courses.html#class-8" class="nav-link">Class 8</a></li>
+                        <li><a href="courses.html#class-9" class="nav-link">Class 9</a></li>
+                        <li><a href="courses.html#class-10" class="nav-link">Class 10</a></li>
+                        <li><a href="courses.html#class-11" class="nav-link">Class 11</a></li>
+                        <li><a href="courses.html#class-12" class="nav-link">Class 12</a></li>
+                    </ul>
+                </li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li class="nav-dropdown">
+                    <div class="nav-dropdown-heading">
+                        <a href="blogs.html" class="nav-link">Insights</a>
+                        <button type="button" class="nav-link nav-dropdown-toggle" aria-label="Toggle Insights submenu" aria-expanded="false" aria-haspopup="true" aria-controls="insights-submenu"><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+                    </div>
+                    <ul class="nav-submenu" id="insights-submenu">
+                        <li><a href="blogs.html" class="nav-link">Blog</a></li>
+                        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#contact" class="nav-link cta-link">Get in Touch</a></li>
+                <li><button id="theme-toggle" class="nav-link theme-toggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button></li>
+            </ul>
+            <button type="button" class="hamburger" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+    <main class="page-main">
+        <section id="portfolio" class="portfolio">
+            <div class="container">
+                <div class="portfolio-header">
+                    <h1>Selected Work</h1>
+                    <p>A selection of projects across branding, UI/UX, illustration, and packaging.</p>
+                </div>
+                <div class="portfolio-filter">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="branding">Branding</button>
+                    <button class="filter-btn" data-filter="ui-ux">UI/UX</button>
+                    <button class="filter-btn" data-filter="illustration">Illustration</button>
+                </div>
+                <div class="portfolio-showcase">
+                    <div class="showcase-item large" data-category="branding">
+                        <div class="showcase-card"><div class="showcase-content">
+                            <div class="showcase-category"><span class="category-icon">🎨</span><span class="category-text">Branding</span></div>
+                            <h3>TechFlow - Brand Identity</h3>
+                            <p>Complete branding for SaaS startup | Logo, Guidelines, Marketing Collateral</p>
+                            <div class="showcase-metrics"><div class="metric"><span class="metric-value">150%</span><span class="metric-label">Brand Recognition</span></div></div>
+                        </div><div class="showcase-accent"></div></div>
+                    </div>
+                    <div class="showcase-item medium" data-category="ui-ux">
+                        <div class="showcase-card"><div class="showcase-content">
+                            <div class="showcase-category"><span class="category-icon">📱</span><span class="category-text">UI/UX</span></div>
+                            <h3>FitFlow - Mobile App Design</h3>
+                            <p>Complete UI/UX for fitness app | 50% increase in user retention</p>
+                            <div class="showcase-metrics"><div class="metric"><span class="metric-value">50%</span><span class="metric-label">Retention Boost</span></div></div>
+                        </div><div class="showcase-accent"></div></div>
+                    </div>
+                    <div class="showcase-item small" data-category="illustration">
+                        <div class="showcase-card"><div class="showcase-content">
+                            <div class="showcase-category"><span class="category-icon">✏️</span><span class="category-text">Illustration</span></div>
+                            <h3>Rainbow Stories</h3>
+                            <p>20+ character illustrations | Amazon Best Seller</p>
+                        </div><div class="showcase-accent"></div></div>
+                    </div>
+                    <div class="showcase-item medium" data-category="branding">
+                        <div class="showcase-card"><div class="showcase-content">
+                            <div class="showcase-category"><span class="category-icon">📦</span><span class="category-text">Packaging</span></div>
+                            <h3>EcoBeauty - Packaging</h3>
+                            <p>Sustainable packaging system | 3x sales increase</p>
+                            <div class="showcase-metrics"><div class="metric"><span class="metric-value">3x</span><span class="metric-label">Sales Growth</span></div></div>
+                        </div><div class="showcase-accent"></div></div>
+                    </div>
+                    <div class="showcase-item large" data-category="ui-ux">
+                        <div class="showcase-card"><div class="showcase-content">
+                            <div class="showcase-category"><span class="category-icon">🛒</span><span class="category-text">E-commerce</span></div>
+                            <h3>ShopHub - Redesign</h3>
+                            <p>Complete website redesign | 45% conversion improvement</p>
+                            <div class="showcase-metrics"><div class="metric"><span class="metric-value">45%</span><span class="metric-label">Conversion Rate</span></div></div>
+                        </div><div class="showcase-accent"></div></div>
+                    </div>
+                    <div class="showcase-item small" data-category="illustration">
+                        <div class="showcase-card"><div class="showcase-content">
+                            <div class="showcase-category"><span class="category-icon">📱</span><span class="category-text">Social Media</span></div>
+                            <h3>BrandBoost - Assets</h3>
+                            <p>100+ graphics and templates | 80K impressions</p>
+                        </div><div class="showcase-accent"></div></div>
+                    </div>
+                </div>
+                <div class="portfolio-cta">
+                    <p>Ready to start your project?</p>
+                    <a href="index.html#contact" class="cta-button">Let's Create Together</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container"><div class="footer-bottom"><p>&copy; 2026 Ruskin BK. All rights reserved.</p></div></div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

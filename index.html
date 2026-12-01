@@ -64,24 +64,79 @@
             <div class="nav-logo">
                 <a href="index.html#home" aria-label="RuskinBK home"><img src="logo.jpg" alt="RuskinBK"></a>
             </div>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#skills" class="nav-link">Skills &amp; Tools</a></li>
-                <li><a href="#portfolio" class="nav-link">Projects</a></li>
-                <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#blogs" class="nav-link">Blogs</a></li>
-                <li><a href="#contact" class="nav-link cta-link">Hire Me</a></li>
+            <ul class="nav-menu" id="primary-navigation">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li class="nav-dropdown">
+                    <div class="nav-dropdown-heading">
+                        <a href="#about" class="nav-link">About</a>
+                        <button type="button" class="nav-link nav-dropdown-toggle" aria-label="Toggle About submenu" aria-expanded="false" aria-haspopup="true" aria-controls="about-submenu">
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                    <ul class="nav-submenu" id="about-submenu">
+                        <li><a href="index.html#journey" class="nav-link">My Journey</a></li>
+                        <li><a href="index.html#studies" class="nav-link">My Studies</a></li>
+                    </ul>
+                </li>
+                <li class="nav-dropdown">
+                    <div class="nav-dropdown-heading">
+                        <a href="#services" class="nav-link">Services</a>
+                        <button type="button" class="nav-link nav-dropdown-toggle" aria-label="Toggle Services submenu" aria-expanded="false" aria-haspopup="true" aria-controls="services-submenu">
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                    <ul class="nav-submenu" id="services-submenu">
+                        <li><a href="index.html#service-brand-design" class="nav-link">Brand Design</a></li>
+                        <li><a href="index.html#service-ui-ux" class="nav-link">UI/UX Design</a></li>
+                        <li><a href="index.html#service-web-design" class="nav-link">Web Design</a></li>
+                        <li><a href="index.html#service-illustration" class="nav-link">Illustration</a></li>
+                        <li><a href="index.html#service-motion-graphics" class="nav-link">Motion Graphics</a></li>
+                        <li><a href="indeemax.html#service-packaging-design" class="nav-link">Packaging Design</a></li>
+                    </ul>
+                </li>
+                <li class="nav-dropdown">
+                    <div class="nav-dropdown-heading">
+                        <a href="courses.html" class="nav-link">Courses</a>
+                        <button type="button" class="nav-link nav-dropdown-toggle" aria-label="Toggle Courses submenu" aria-expanded="false" aria-haspopup="true" aria-controls="courses-submenu">
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                    <ul class="nav-submenu" id="courses-submenu">
+                        <li><a href="courses.html#class-6" class="nav-link">Class 6</a></li>
+                        <li><a href="courses.html#class-7" class="nav-link">Class 7</a></li>
+                        <li><a href="courses.html#class-8" class="nav-link">Class 8</a></li>
+                        <li><a href="courses.html#class-9" class="nav-link">Class 9</a></li>
+                        <li><a href="courses.html#class-10" class="nav-link">Class 10</a></li>
+                        <li><a href="courses.html#class-11" class="nav-link">Class 11</a></li>
+                        <li><a href="courses.html#class-12" class="nav-link">Class 12</a></li>
+                    </ul>
+                </li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li class="nav-dropdown">
+                    <div class="nav-dropdown-heading">
+                        <a href="blogs.html" class="nav-link">Insights</a>
+                        <button type="button" class="nav-link nav-dropdown-toggle" aria-label="Toggle Insights submenu" aria-expanded="false" aria-haspopup="true" aria-controls="insights-submenu">
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                    <ul class="nav-submenu" id="insights-submenu">
+                        <li><a href="blogs.html" class="nav-link">Blog</a></li>
+                        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    </ul>
+                </li>
+                <li><a href="#contact" class="nav-link cta-link">Get in Touch</a></li>
                 <li>
                     <button id="theme-toggle" class="nav-link theme-toggle" aria-label="Toggle theme">
                         <i class="fas fa-moon"></i>
                     </button>
                 </li>
             </ul>
-            <div class="hamburger">
+            <button type="button" class="hamburger" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
         </div>
     </nav>
 
@@ -90,12 +145,19 @@
         <div class="container">
             <div class="about-content">
                 <div class="about-text">
-                    <h1 class="home-title">Hello, I'm <span class="highlight">RUSKIN BK</span>.</h1>
-                    <h3>Graphic Designer from Nepal</h3>
-                    <p>I am a graphic designer based in Nepal with a passion for visual storytelling and brand identity design.</p>
-                    <p>My work focuses on creating meaningful visuals that help businesses communicate their ideas clearly and build strong connections with their audience.</p>
-                    <p>I work across branding, social media design, poster design, and digital graphics.</p>
-                    <a href="myresume.pdf" class="cta-button secondary" download>Download Resume</a>
+                    <h1>Hi ! <br> I'm <strong>Ruskin BK</strong></h1>
+                    <h3 id="professional-role">Graphic Designer</h3>
+                    <div class="home-actions">
+                        <a href="#contact" class="cta-button">Hire Me</a>
+                        <a href="myresume.pdf" class="cta-button secondary" download>Download CV</a>
+                    </div>
+                    <div class="social-links hero-social-links" role="group" aria-label="Social media profiles">
+                        <a href="https://www.linkedin.com/in/ruskin-bk-876760166/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                        <a href="https://www.behance.net/ruskinbk" aria-label="Behance" title="Behance" target="_blank" rel="noopener"><i class="fab fa-behance" aria-hidden="true"></i></a>
+                        <a href="https://github.com/ruskinbk" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i></a>
+                        <a href="https://www.facebook.com/usernamedoesnotmatter/" aria-label="Facebook" title="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/siked_sapien/" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    </div>
                 </div>
                 <div class="about-image">
                     <img src="image.png" alt="Ruskin BK - Graphic Designer" class="profile-image">
@@ -104,183 +166,109 @@
         </div>
     </section>
 
-    <!-- Skills & Tools Section -->
-    <section id="skills" class="skills-section">
+    <!-- About Section -->
+    <section id="about" class="skills-section">
         <div class="container">
-            <h2>Skills &amp; Tools</h2>
+            <div class="about-story">
+                <div class="about-story-visual">
+                    <img src="story.jpg" alt="Ruskin BK" class="about-story-image">
+                    <h2 class="about-story-label"><span class="section-badge"><span class="section-badge-dot" aria-hidden="true"></span>About me</span></h2>
+                </div>
+                <div class="about-story-copy">
+                    <h3><span class="section-badge"><span class="section-badge-dot" aria-hidden="true"></span>My Story</span></h3>
+                    <p>I'm a creative professional interested in design and technology. My story is shaped by learning, experimentation, and a desire to create meaningful digital experiences.</p>
+                </div>
+            </div>
+            <div class="about-journey-grid">
+                <section id="journey" class="journey-career" aria-labelledby="journey-title">
+                    <h3 id="journey-title"><span class="section-badge"><span class="section-badge-dot" aria-hidden="true"></span>My Journey</span></h3>
+                    <h4 class="skills-section-heading">Career Experience</h4>
+                    <ul class="career-list" aria-label="Career list">
+                        <li class="career-entry">
+                            <span class="career-date">Dates to be added</span>
+                            <h4>Graphic Designer</h4>
+                            <p>Role description to be added.</p>
+                        </li>
+                        <li class="career-entry">
+                            <span class="career-date">Dates to be added</span>
+                            <h4>Web Developer</h4>
+                            <p>Role description to be added.</p>
+                        </li>
+                        <li class="career-entry">
+                            <span class="career-date">Dates to be added</span>
+                            <h4>Freelancer</h4>
+                            <p>Role description to be added.</p>
+                        </li>
+                        <li class="career-entry">
+                            <span class="career-date">Dates to be added</span>
+                            <h4>Teacher</h4>
+                            <p>Role description to be added.</p>
+                        </li>
+                    </ul>
+                </section>
+                <section id="studies" class="education-journey" aria-labelledby="studies-title">
+                    <h3 id="studies-title"><span class="section-badge"><span class="section-badge-dot" aria-hidden="true"></span>My Studies</span></h3>
+                    <h4 class="skills-section-heading">Education</h4>
+                    <ol class="education-timeline" aria-label="Education timeline">
+                        <li class="education-entry">
+                            <span class="education-year">2016</span>
+                            <div>
+                                <h4>SEE</h4>
+                                <p>Secondary Education Examination.</p>
+                            </div>
+                        </li>
+                        <li class="education-entry">
+                            <span class="education-year">2018, 2021</span>
+                            <div>
+                                <h4>NEB +2 Science</h4>
+                                <p>Science studies under the NEB +2 program.</p>
+                            </div>
+                        </li>
+                        <li class="education-entry">
+                            <span class="education-year">2021, 2025</span>
+                            <div>
+                                <h4>BSc. CSIT</h4>
+                                <p>Bachelor of Science in Computer Science and Information Technology.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </section>
+            </div>
+            <h2><span class="section-badge"><span class="section-badge-dot" aria-hidden="true"></span>Skills &amp; Tools</span></h2>
             <p class="section-intro">A quick look at the tools and skills I use to create impactful brand experiences.</p>
-            
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <h3>Adobe Photoshop</h3>
-                    <p>Photo editing, compositing, and retouching.</p>
+            <div class="tools-marquee" role="region" aria-label="Design and creative tools">
+                <div class="tools-track">
+                    <ul class="tools-group">
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-photoshop.svg" alt="" aria-hidden="true"></span><span class="tool-name">Adobe Photoshop</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-lightroom.svg" alt="" aria-hidden="true"></span><span class="tool-name">Adobe Lightroom</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-illustrator.svg" alt="" aria-hidden="true"></span><span class="tool-name">Adobe Illustrator</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-after-effects.svg" alt="" aria-hidden="true"></span><span class="tool-name">Adobe After Effects</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-premiere.svg" alt="" aria-hidden="true"></span><span class="tool-name">Adobe Premiere Pro</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo figma-logo" src="https://api.iconify.design/logos/figma.svg" alt="" aria-hidden="true"></span><span class="tool-name">Figma</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://raw.githubusercontent.com/JabberShare/awesome-dashboard-icons/main/icons/capcut.svg" alt="" aria-hidden="true"></span><span class="tool-name">CapCut</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/simple-icons/canva.svg" alt="" aria-hidden="true"></span><span class="tool-name">Canva</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/html-5.svg" alt="" aria-hidden="true"></span><span class="tool-name">HTML</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/css-3.svg" alt="" aria-hidden="true"></span><span class="tool-name">CSS</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/javascript.svg" alt="" aria-hidden="true"></span><span class="tool-name">JavaScript</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/python.svg" alt="" aria-hidden="true"></span><span class="tool-name">Python</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/simple-icons/github.svg" alt="" aria-hidden="true"></span><span class="tool-name">GitHub</span></li>
+                    </ul>
+                    <ul class="tools-group" aria-hidden="true">
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-photoshop.svg" alt=""></span><span class="tool-name">Adobe Photoshop</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-lightroom.svg" alt=""></span><span class="tool-name">Adobe Lightroom</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-illustrator.svg" alt=""></span><span class="tool-name">Adobe Illustrator</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-after-effects.svg" alt=""></span><span class="tool-name">Adobe After Effects</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-premiere.svg" alt=""></span><span class="tool-name">Adobe Premiere Pro</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo figma-logo" src="https://api.iconify.design/logos/figma.svg" alt=""></span><span class="tool-name">Figma</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://raw.githubusercontent.com/JabberShare/awesome-dashboard-icons/main/icons/capcut.svg" alt=""></span><span class="tool-name">CapCut</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/simple-icons/canva.svg" alt=""></span><span class="tool-name">Canva</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/html-5.svg" alt=""></span><span class="tool-name">HTML</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/css-3.svg" alt=""></span><span class="tool-name">CSS</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/javascript.svg" alt=""></span><span class="tool-name">JavaScript</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/python.svg" alt=""></span><span class="tool-name">Python</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/simple-icons/github.svg" alt=""></span><span class="tool-name">GitHub</span></li>
+                    </ul>
                 </div>
-                <div class="skill-card">
-                    <h3>Adobe Illustrator</h3>
-                    <p>Vector illustration, logo systems, and iconography.</p>
-                </div>
-                <div class="skill-card">
-                    <h3>Adobe InDesign</h3>
-                    <p>Print layouts, editorial design, and PDF prep.</p>
-                </div>
-                <div class="skill-card">
-                    <h3>Adobe Premiere Pro</h3>
-                    <p>Video editing, motion graphics, and export-ready deliverables.</p>
-                </div>
-                <div class="skill-card">
-                    <h3>DaVinci Resolve</h3>
-                    <p>Color grading, editing, and high-end video post-production.</p>
-                </div>
-                <div class="skill-card">
-                    <h3>CapCut</h3>
-                    <p>Quick social video edits and mobile-friendly motion content.</p>
-                </div>
-                <div class="skill-card">
-                    <h3>Canva</h3>
-                    <p>Fast template-based design for social media and marketing assets.</p>
-                </div>
-                <div class="skill-card">
-                    <h3>Figma</h3>
-                    <p>UI/UX prototyping, wireframes, and design systems.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio">
-        <div class="container">
-            <div class="portfolio-header">
-                <h2>Design Journey & Projects</h2>
-                <p>Explore my creative evolution through key projects that shaped my design philosophy</p>
-            </div>
-
-            <div class="portfolio-filter">
-                <button class="filter-btn active" data-filter="all">All Projects</button>
-                <button class="filter-btn" data-filter="branding">Branding</button>
-                <button class="filter-btn" data-filter="ui-ux">UI/UX</button>
-                <button class="filter-btn" data-filter="illustration">Illustration</button>
-            </div>
-
-            <div class="portfolio-showcase">
-                <!-- Project 1 -->
-                <div class="showcase-item large" data-category="branding">
-                    <div class="showcase-card">
-                        <div class="showcase-content">
-                            <div class="showcase-category">
-                                <span class="category-icon">🎨</span>
-                                <span class="category-text">Branding</span>
-                            </div>
-                            <h3>TechFlow - Brand Identity</h3>
-                            <p>Complete branding for SaaS startup | Logo, Guidelines, Marketing Collateral</p>
-                            <div class="showcase-metrics">
-                                <div class="metric">
-                                    <span class="metric-value">150%</span>
-                                    <span class="metric-label">Brand Recognition</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="showcase-accent"></div>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="showcase-item medium" data-category="ui-ux">
-                    <div class="showcase-card">
-                        <div class="showcase-content">
-                            <div class="showcase-category">
-                                <span class="category-icon">📱</span>
-                                <span class="category-text">UI/UX</span>
-                            </div>
-                            <h3>FitFlow - Mobile App Design</h3>
-                            <p>Complete UI/UX for fitness app | 50% increase in user retention</p>
-                            <div class="showcase-metrics">
-                                <div class="metric">
-                                    <span class="metric-value">50%</span>
-                                    <span class="metric-label">Retention Boost</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="showcase-accent"></div>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="showcase-item small" data-category="illustration">
-                    <div class="showcase-card">
-                        <div class="showcase-content">
-                            <div class="showcase-category">
-                                <span class="category-icon">✏️</span>
-                                <span class="category-text">Illustration</span>
-                            </div>
-                            <h3>Rainbow Stories</h3>
-                            <p>20+ character illustrations | Amazon Best Seller</p>
-                        </div>
-                        <div class="showcase-accent"></div>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="showcase-item medium" data-category="branding">
-                    <div class="showcase-card">
-                        <div class="showcase-content">
-                            <div class="showcase-category">
-                                <span class="category-icon">📦</span>
-                                <span class="category-text">Packaging</span>
-                            </div>
-                            <h3>EcoBeauty - Packaging</h3>
-                            <p>Sustainable packaging system | 3x sales increase</p>
-                            <div class="showcase-metrics">
-                                <div class="metric">
-                                    <span class="metric-value">3x</span>
-                                    <span class="metric-label">Sales Growth</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="showcase-accent"></div>
-                    </div>
-                </div>
-
-                <!-- Project 5 -->
-                <div class="showcase-item large" data-category="ui-ux">
-                    <div class="showcase-card">
-                        <div class="showcase-content">
-                            <div class="showcase-category">
-                                <span class="category-icon">🛒</span>
-                                <span class="category-text">E-commerce</span>
-                            </div>
-                            <h3>ShopHub - Redesign</h3>
-                            <p>Complete website redesign | 45% conversion improvement</p>
-                            <div class="showcase-metrics">
-                                <div class="metric">
-                                    <span class="metric-value">45%</span>
-                                    <span class="metric-label">Conversion Rate</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="showcase-accent"></div>
-                    </div>
-                </div>
-
-                <!-- Project 6 -->
-                <div class="showcase-item small" data-category="illustration">
-                    <div class="showcase-card">
-                        <div class="showcase-content">
-                            <div class="showcase-category">
-                                <span class="category-icon">📱</span>
-                                <span class="category-text">Social Media</span>
-                            </div>
-                            <h3>BrandBoost - Assets</h3>
-                            <p>100+ graphics and templates | 80K impressions</p>
-                        </div>
-                        <div class="showcase-accent"></div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="portfolio-cta">
-                <p>Ready to start your project?</p>
-                <a href="#contact" class="cta-button">Let's Create Together</a>
             </div>
         </div>
     </section>
@@ -288,40 +276,40 @@
     <!-- Services Section -->
     <section id="services" class="services">
         <div class="container">
-            <h2>Services & Solutions</h2>
+            <h2>Services &amp; Solutions</h2>
             <p class="services-intro">Comprehensive design services tailored to your business needs</p>
             <div class="services-grid">
-                <div class="service-card">
+                <div class="service-card" id="service-brand-design">
                     <i class="fas fa-paint-brush"></i>
                     <h3>Brand Design</h3>
                     <p>Complete logo design, brand guidelines, and visual identity systems that make your business unforgettable</p>
                     <a href="#contact" class="service-link">Learn More →</a>
                 </div>
-                <div class="service-card">
+                <div class="service-card" id="service-ui-ux">
                     <i class="fas fa-mobile-alt"></i>
                     <h3>UI/UX Design</h3>
                     <p>User interface and user experience design for apps and websites that drive engagement and conversions</p>
                     <a href="#contact" class="service-link">Learn More →</a>
                 </div>
-                <div class="service-card">
+                <div class="service-card" id="service-web-design">
                     <i class="fas fa-pencil-ruler"></i>
                     <h3>Web Design</h3>
                     <p>Responsive website design and interactive mockups that convert visitors into customers</p>
                     <a href="#contact" class="service-link">Learn More →</a>
                 </div>
-                <div class="service-card">
+                <div class="service-card" id="service-illustration">
                     <i class="fas fa-image"></i>
                     <h3>Illustration</h3>
                     <p>Custom illustrations and character design that bring your stories and ideas to life</p>
                     <a href="#contact" class="service-link">Learn More →</a>
                 </div>
-                <div class="service-card">
+                <div class="service-card" id="service-motion-graphics">
                     <i class="fas fa-film"></i>
                     <h3>Motion Graphics</h3>
                     <p>Animated graphics and video content creation for social media and marketing campaigns</p>
                     <a href="#contact" class="service-link">Learn More →</a>
                 </div>
-                <div class="service-card">
+                <div class="service-card" id="service-packaging-design">
                     <i class="fas fa-box"></i>
                     <h3>Packaging Design</h3>
                     <p>Product packaging and label design that stands out on shelves and increases sales</p>
@@ -331,68 +319,37 @@
         </div>
     </section>
 
-    <!-- Blogs Section -->
-    <section id="blogs" class="blogs-section">
-        <div class="container">
-            <div class="blogs-header">
-                <p class="section-label">Blogs &amp; Resources</p>
-                <h2>Study Hub from Class 6 to 12</h2>
-                <p class="section-intro">A growing learning space for students to find PDF notes, short blogs, and useful study materials in one place.</p>
-            </div>
-
-            <div class="resource-group preview-group">
-                <h3>What You’ll Find</h3>
-                <div class="blog-grid preview-grid">
-                    <article class="blog-card preview-card">
-                        <div class="blog-badge">School</div>
-                        <h3>Class 6 to 12 notes</h3>
-                        <p>Simple study guides, revision notes, and helpful learning resources.</p>
-                    </article>
-
-                    <article class="blog-card preview-card">
-                        <div class="blog-badge">Literature</div>
-                        <h3>Stories, essays & poems</h3>
-                        <p>Readable summaries and creative writing support for learners.</p>
-                    </article>
-
-                    <article class="blog-card preview-card">
-                        <div class="blog-badge">Coding</div>
-                        <h3>Beginner coding tutorials</h3>
-                        <p>Short lessons, practice ideas, and project-based learning content.</p>
-                    </article>
-                </div>
-            </div>
-
-            <div class="blogs-section-footer">
-                <a href="blogs.html" class="cta-button">See More</a>
-            </div>
-        </div>
-    </section>
-
     <!-- Contact Section -->
-    <section id="contact" class="contact">
+    <section id="contact" class="contact" aria-labelledby="contact-title">
         <div class="container">
-            <h2>Let's Work Together</h2>
-            <p>If you have a project or collaboration idea, feel free to reach out.</p>
-            
             <div class="contact-content">
                 <form class="contact-form" action="mailto:ruskinnnbk@gmail.com" method="POST" enctype="text/plain">
                     <div class="form-group">
                         <input type="text" id="name" name="Name" placeholder="Name" required>
                     </div>
-                    <div class="form-group">
-                        <input type="email" id="email" name="Email" placeholder="Email" required>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="email" id="email" name="Email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="Phone" placeholder="Phone number (optional)" autocomplete="tel">
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <select id="service" name="Service" required>
-                            <option value="">Select a Service...</option>
-                            <option value="branding">Branding & Logo Design</option>
-                            <option value="ui-ux">UI/UX Design</option>
-                            <option value="web">Web Design</option>
-                            <option value="illustration">Illustration</option>
-                            <option value="packaging">Packaging Design</option>
-                            <option value="other">Other (please specify below)</option>
-                        </select>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <select id="service" name="Service" required>
+                                <option value="">Select a Service...</option>
+                                <option value="branding">Branding & Logo Design</option>
+                                <option value="ui-ux">UI/UX Design</option>
+                                <option value="web">Web Design</option>
+                                <option value="illustration">Illustration</option>
+                                <option value="packaging">Packaging Design</option>
+                                <option value="other">Other (please specify below)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="budget" name="Budget" placeholder="Budget (optional)"/>
+                        </div>
                     </div>
                     <div class="form-group">
                         <input type="text" id="other-service" name="Other Service" placeholder="If other, please specify" />
@@ -403,6 +360,36 @@
                     <button type="submit" class="submit-btn">Send</button>
                     <p class="form-note">✓ No spam. Your privacy is important to us.</p>
                 </form>
+                <aside class="contact-info" aria-label="Contact details">
+                    <div class="contact-info-header">
+                        <h2 id="contact-title">Let's Work Together</h2>
+                        <p>If you have a project or collaboration idea, feel free to reach out.</p>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Contact Details</h3>
+                        <div class="info-item">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <a href="mailto:ruskinnnbk@gmail.com">ruskinnnbk@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <div>
+                                <h3>Phone</h3>
+                                <a href="tel:+9779803576833">+977 9803576833</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-globe" aria-hidden="true"></i>
+                            <div>
+                                <h3>Website</h3>
+                                <a href="https://ruskinbk.com.np/" target="_blank" rel="noopener">ruskinbk.com.np</a>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
             </div>
         </div>
     </section>
@@ -411,24 +398,48 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
+                <div class="footer-section footer-brand">
+                    <a href="index.html#home" aria-label="RuskinBK home"><img src="logo.jpg" alt="RuskinBK R logo"></a>
+                </div>
                 <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#portfolio">Portfolio</a></li>
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="#blogs">Blogs</a></li>
-                        <li><a href="#contact">Contact</a></li>
+                    <h4>Recent Blogs</h4>
+                    <ul id="footer-recent-blogs" aria-label="Recent blog posts">
+                        <li><a href="blogs.html">Literature Blog: Poetry Summary</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Follow Me</h4>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/ruskin-bk-876760166/" title="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://www.behance.net/ruskinbk" title="Behance" target="_blank" rel="noopener"><i class="fab fa-behance"></i></a>
-                        <a href="https://github.com/ruskinbk" title="GitHub" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-                        <a href="https://www.facebook.com/usernamedoesnotmatter/" title="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.instagram.com/siked_sapien/" title="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="index.html#service-brand-design">Brand Design</a></li>
+                        <li><a href="index.html#service-ui-ux">UI/UX Design</a></li>
+                        <li><a href="index.html#service-web-design">Web Design</a></li>
+                        <li><a href="index.html#service-illustration">Illustration</a></li>
+                        <li><a href="index.html#service-motion-graphics">Motion Graphics</a></li>
+                        <li><a href="index.html#service-packaging-design">Packaging Design</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="blogs.html">Insights</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                    <div class="footer-socials">
+                        <h4>Follow Me</h4>
+                        <div class="social-links footer-social-links" role="group" aria-label="Social media profiles">
+                            <a href="https://www.linkedin.com/in/ruskin-bk-876760166/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                            <a href="https://www.behance.net/ruskinbk" aria-label="Behance" title="Behance" target="_blank" rel="noopener"><i class="fab fa-behance" aria-hidden="true"></i></a>
+                            <a href="https://github.com/ruskinbk" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i></a>
+                            <a href="https://www.facebook.com/usernamedoesnotmatter/" aria-label="Facebook" title="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                            <a href="https://www.instagram.com/siked_sapien/" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        </div>
                     </div>
                 </div>
             </div>

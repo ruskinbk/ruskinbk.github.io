@@ -2,7 +2,7 @@
 const cursor = document.querySelector('.cursor');
 const cursorDot = document.querySelector('.cursor-dot');
 
-if (cursor && cursorDot) {
+if (cursor && cursorDot && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
     let mouseX = 0;
     let mouseY = 0;
     let cursorX = 0;
@@ -61,12 +61,33 @@ window.addEventListener('scroll', () => {
 const hamburger = document.querySelector('.hamburger');
 const navMenu = document.querySelector('.nav-menu');
 
-if (hamburger) {
+if (hamburger && navMenu) {
     hamburger.addEventListener('click', () => {
-        navMenu.style.display = navMenu.style.display === 'flex' ? 'none' : 'flex';
-        hamburger.classList.toggle('active');
+        const isOpen = navMenu.style.display === 'flex';
+        navMenu.style.display = isOpen ? 'none' : 'flex';
+        hamburger.setAttribute('aria-expanded', String(!isOpen));
+        hamburger.classList.toggle('active', !isOpen);
     });
 }
+
+const dropdownToggles = document.querySelectorAll('.nav-dropdown-toggle');
+dropdownToggles.forEach(toggle => {
+    toggle.addEventListener('click', () => {
+        const dropdown = toggle.closest('.nav-dropdown');
+        const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
+
+        dropdownToggles.forEach(otherToggle => {
+            const otherDropdown = otherToggle.closest('.nav-dropdown');
+            otherDropdown.classList.remove('open');
+            otherToggle.setAttribute('aria-expanded', 'false');
+        });
+
+        if (!isExpanded) {
+            dropdown.classList.add('open');
+            toggle.setAttribute('aria-expanded', 'true');
+        }
+    });
+});
 
 // Theme toggle (light/dark)
 const themeToggle = document.getElementById('theme-toggle');
@@ -94,6 +115,34 @@ const setTheme = (theme) => {
 const initialTheme = getPreferredTheme();
 setTheme(initialTheme);
 
+const professionalRole = document.getElementById('professional-role');
+if (professionalRole) {
+    const roles = ['Graphic Designer', 'Web Developer', 'Freelancer', "Teacher"];
+    let roleIndex = 0;
+    let characterIndex = 0;
+    let deleting = false;
+
+    const animateRole = () => {
+        const role = roles[roleIndex];
+        characterIndex += deleting ? -1 : 1;
+        professionalRole.textContent = role.slice(0, characterIndex);
+
+        let delay = deleting ? 55 : 100;
+        if (deleting && characterIndex === 0) {
+            deleting = false;
+            roleIndex = (roleIndex + 1) % roles.length;
+        } else if (!deleting && characterIndex === role.length) {
+            deleting = true;
+            delay = 1400;
+        }
+
+        setTimeout(animateRole, delay);
+    };
+
+    professionalRole.textContent = '';
+    animateRole();
+}
+
 if (themeToggle) {
     themeToggle.addEventListener('click', () => {
         const newTheme = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
@@ -102,15 +151,20 @@ if (themeToggle) {
 }
 
 // Close menu when link is clicked (mobile only)
-const navLinks = document.querySelectorAll('.nav-link');
+const navLinks = document.querySelectorAll('.nav-menu .nav-link');
 const isMobileOpen = () => window.innerWidth <= 768 && window.getComputedStyle(navMenu).display !== 'none';
 
 navLinks.forEach(link => {
     link.addEventListener('click', () => {
-        if (link.id === 'theme-toggle') return; // Keep menu open when toggling theme on mobile
+        if (link.id === 'theme-toggle' || link.classList.contains('nav-dropdown-toggle')) return;
         if (!isMobileOpen()) return;
         navMenu.style.display = 'none';
         hamburger.classList.remove('active');
+        hamburger.setAttribute('aria-expanded', 'false');
+        dropdownToggles.forEach(toggle => {
+            toggle.closest('.nav-dropdown').classList.remove('open');
+            toggle.setAttribute('aria-expanded', 'false');
+        });
     });
 });
 
@@ -197,6 +251,44 @@ const getResources = () => {
         return defaultResources;
     }
 };
+
+const footerRecentBlogs = document.getElementById('footer-recent-blogs');
+
+const renderFooterRecentBlogs = () => {
+    if (!footerRecentBlogs) return;
+
+    const resources = getResources();
+    const recentBlogs = Array.isArray(resources)
+        ? resources.filter(resource =>
+            resource &&
+            typeof resource === 'object' &&
+            typeof resource.type === 'string' &&
+            resource.type.toLowerCase() === 'blog'
+        ).slice(0, 3)
+        : [];
+
+    if (!recentBlogs.length) {
+        const emptyItem = document.createElement('li');
+        emptyItem.textContent = 'No recent blog posts yet.';
+        footerRecentBlogs.replaceChildren(emptyItem);
+        return;
+    }
+
+    const items = recentBlogs.map(blog => {
+        const item = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = 'blogs.html';
+        link.textContent = typeof blog.title === 'string' && blog.title.trim()
+            ? blog.title
+            : 'Untitled blog';
+        item.append(link);
+        return item;
+    });
+
+    footerRecentBlogs.replaceChildren(...items);
+};
+
+renderFooterRecentBlogs();
 
 const saveResources = (resources) => {
     localStorage.setItem('study-resources', JSON.stringify(resources));
