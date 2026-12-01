@@ -1694,7 +1694,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .contact-content {
     display: grid;
-    grid-template-columns: minmax(0, 1.4fr) minmax(260px, 0.8fr);
+    grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.4fr);
     align-items: start;
     gap: 3rem;
     max-width: 1000px;
@@ -1727,6 +1727,13 @@ h1, h2, h3, h4, h5, h6 {
 .contact-info-header p {
     margin: 0;
     color: var(--text-muted);
+}
+
+.contact .contact-form-title {
+    margin-bottom: 0;
+    color: var(--text-light);
+    font-size: clamp(1.7rem, 3vw, 2.2rem);
+    text-align: left;
 }
 
 .contact-details > h3 {
@@ -1983,7 +1990,7 @@ h1, h2, h3, h4, h5, h6 {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: start;
-    gap: 2rem;
+    gap: 1rem;
     max-width: 1000px;
     margin: 0 auto 3rem;
 }
@@ -1996,7 +2003,8 @@ h1, h2, h3, h4, h5, h6 {
 
 .journey-career > .skills-section-heading,
 .education-journey > .skills-section-heading {
-    margin: 0 0 1.5rem;
+    margin: 0 0 1rem;
+    font-size: 1.5rem;
 }
 
 .education-journey {
@@ -2006,7 +2014,7 @@ h1, h2, h3, h4, h5, h6 {
 .career-list {
     position: relative;
     display: grid;
-    gap: 1rem;
+    gap: 0.5rem;
     max-width: 720px;
     margin: 0 auto;
     padding-left: 2rem;
@@ -2025,7 +2033,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .career-list li {
     position: relative;
-    padding-bottom: 1.25rem;
+    padding-bottom: 0.5rem;
 }
 
 .career-list li::before {
@@ -2044,7 +2052,7 @@ h1, h2, h3, h4, h5, h6 {
 .education-timeline {
     position: relative;
     display: grid;
-    gap: 1rem;
+    gap: 0.5rem;
     max-width: 720px;
     margin: 0 auto;
     padding-left: 2rem;
@@ -2063,7 +2071,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .education-entry {
     position: relative;
-    padding-bottom: 1.25rem;
+    padding-bottom: 0.5rem;
 }
 
 .education-entry::before {
@@ -2082,8 +2090,9 @@ h1, h2, h3, h4, h5, h6 {
 .career-date,
 .education-year {
     display: block;
-    margin-bottom: 0.35rem;
+    margin-bottom: 0.2rem;
     color: var(--primary-color);
+    font-size: 0.9rem;
     font-weight: 700;
     letter-spacing: 0.04em;
 }
@@ -2092,13 +2101,34 @@ h1, h2, h3, h4, h5, h6 {
 .education-entry h4 {
     margin-bottom: 0.35rem;
     color: var(--text-light);
-    font-size: 1.05rem;
+    font-size: 1rem;
+}
+
+.career-entry h4,
+.career-entry h5,
+.education-entry h4 {
+    font-family: 'Inter', sans-serif;
+}
+
+.career-entry h4,
+.education-entry h4 {
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.career-entry h5 {
+    margin-bottom: 0.35rem;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.4;
 }
 
 .career-entry p,
 .education-entry p {
     color: var(--text-muted);
-    line-height: 1.6;
+    font-size: 0.9rem;
+    line-height: 1.5;
 }
 
 .about-subsection {
@@ -2427,6 +2457,7 @@ h1, h2, h3, h4, h5, h6 {
     justify-content: center;
     background-color: var(--card-bg);
     border-radius: 50%;
+    text-decoration: none;
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     border: 1px solid rgba(212, 160, 23, 0.1);
     color: var(--text-light);
@@ -2580,7 +2611,7 @@ h1, h2, h3, h4, h5, h6 {
 
     .about-journey-grid {
         grid-template-columns: 1fr;
-        gap: 3rem;
+        gap: 1.5rem;
     }
 
     .about-story-visual {
