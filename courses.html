@@ -24,7 +24,7 @@
         <div class="nav-container">
             <div class="nav-logo">
                 <a href="index.html#home" aria-label="RuskinBK home">
-                    <img src="assets/images/logo.jpg" alt="RuskinBK">
+                    <img src="assets/images/logo-transparent.png" alt="RuskinBK">
                 </a>
             </div>
             <ul class="nav-menu" id="primary-navigation">
@@ -128,14 +128,20 @@
                     <div><span class="level-index">01</span><h3>Basic &amp; lower secondary</h3></div>
                     <span>CLASSES 6–10</span>
                 </div>
-                <div class="courses-class-grid" id="school-class-grid" aria-live="polite"></div>
+                <div class="grade-subject-browser">
+                    <div class="grade-selector" id="school-grade-selector" role="group" aria-label="Choose a class from 6 to 10"></div>
+                    <div class="grade-subject-content" id="school-subject-content" role="region" aria-live="polite" aria-labelledby="school-selected-class-title"></div>
+                </div>
 
                 <div class="courses-level-heading secondary-heading" id="secondary-level">
                     <div><span class="level-index">02</span><h3>Secondary education</h3></div>
                     <span>CLASSES 11–12</span>
                 </div>
                 <p class="courses-level-description">At this level, explore resources by your chosen study area. Subject combinations can vary by school and curriculum.</p>
-                <div class="courses-class-grid senior-grid" id="senior-class-grid" aria-live="polite"></div>
+                <div class="grade-subject-browser">
+                    <div class="grade-selector" id="senior-grade-selector" role="group" aria-label="Choose Class 11 or 12"></div>
+                    <div class="grade-subject-content" id="senior-subject-content" role="region" aria-live="polite" aria-labelledby="senior-selected-class-title"></div>
+                </div>
             </div>
         </section>
 

@@ -75,17 +75,14 @@
         }
     ];
 
-    // Add actual resource URLs here when you publish learning materials.
-    const resources = {};
-
-    const icons = {
-        6: "fa-seedling",
-        7: "fa-compass",
-        8: "fa-book-open",
-        9: "fa-flask",
-        10: "fa-graduation-cap",
-        11: "fa-atom",
-        12: "fa-award"
+    // Map published subjects to their resource pages.
+    const resources = {
+        "class-6": {
+            "Mathematics": "resource.html?class=6&subject=mathematics"
+        },
+        "class-9": {
+            "Computer Science": "resource.html?class=9&subject=computer"
+        }
     };
 
     const subjectIcons = {
@@ -114,131 +111,106 @@
         }[char]));
     }
 
-    function renderClassCards(items, targetId, prefix) {
-        const target = document.getElementById(targetId);
+    function renderSubjectChip(grade, subject) {
+        const subjectUrl = resources[`class-${grade}`]?.[subject];
 
-        if (!target) return;
-
-        target.innerHTML = items.map(item => {
-            const id = `${prefix}-${item.grade}`;
-
+        if (subjectUrl) {
             return `
-                <article class="course-class-card" id="class-${item.grade}">
-
-                    <div class="course-card-top">
-                        <span>GRADE / ${String(item.grade).padStart(2, "0")}</span>
-                        <i class="fas ${icons[item.grade] || "fa-book"}"
-                           aria-hidden="true"></i>
-                    </div>
-
-                    <h4>Class ${item.grade}</h4>
-
-                    <p>${escapeHTML(item.description)}</p>
-
-                    <div class="course-subject-count">
-                        ${item.subjects.length} learning areas
-                    </div>
-
-                    <button
-                        class="course-card-link"
-                        type="button"
-                        aria-expanded="false"
-                        aria-controls="${id}"
-                        data-panel="${id}">
-                        Explore subjects
-                        <i class="fas fa-arrow-right" aria-hidden="true"></i>
-                    </button>
-
-                    <div class="course-subject-panel"
-                         id="${id}"
-                         role="region"
-                         aria-label="Class ${item.grade} subjects">
-
-                        <h5>Subjects for Class ${item.grade}</h5>
-
-                        <div class="course-subject-list">
-                        ${item.subjects.map(subject => `
-                            <span class="course-subject-chip">
-                                <i class="fas ${
-                                    subjectIcons[subject] || "fa-book"
-                                }" aria-hidden="true"></i>
-                                ${escapeHTML(subject)}
-                            </span>
-                        `).join("")}
-                        </div>
-
-                        <p class="course-resource-note">
-                            ${
-                                resources[`class-${item.grade}`]
-                                ? "Available learning materials are listed for this class."
-                                : "Notes, chapter summaries, exercises and other resources are being prepared. Please check back as the collection grows."
-                            }
-                        </p>
-
-                    </div>
-                </article>
+                <a class="course-subject-chip is-available"
+                   href="${escapeHTML(subjectUrl)}">
+                    <i class="fas ${
+                        subjectIcons[subject] || "fa-book"
+                    }" aria-hidden="true"></i>
+                    ${escapeHTML(subject)}
+                </a>
             `;
-        }).join("");
+        }
+
+        return `
+            <span class="course-subject-chip">
+                <i class="fas ${
+                    subjectIcons[subject] || "fa-book"
+                }" aria-hidden="true"></i>
+                ${escapeHTML(subject)}
+            </span>
+        `;
     }
 
-    // Display Classes 6–10.
-    renderClassCards(
-        schoolClasses,
-        "school-class-grid",
-        "school-subjects"
-    );
+    function renderGradeSelector(items, selectorId, contentId) {
+        const selector = document.getElementById(selectorId);
+        const content = document.getElementById(contentId);
 
-    // Display Classes 11–12.
-    renderClassCards(
-        seniorClasses,
-        "senior-class-grid",
-        "senior-subjects"
-    );
+        if (!selector || !content || !items.length) return;
 
-    // Handle subject expansion.
-    document.addEventListener("click", event => {
+        const titleId = `${selectorId.replace("-grade-selector", "")}-selected-class-title`;
+        content.setAttribute("aria-labelledby", titleId);
+        selector.innerHTML = items.map(item => `
+            <button
+                class="grade-selector-option"
+                type="button"
+                aria-label="Class ${item.grade}"
+                aria-pressed="false"
+                data-grade="${item.grade}">
+                ${String(item.grade).padStart(2, "0")}
+            </button>
+        `).join("");
 
-        const button = event.target.closest(".course-card-link");
+        function selectClass(grade) {
+            const selectedClass = items.find(item => item.grade === grade);
+            if (!selectedClass) return;
 
-        if (!button) return;
-
-        const panelId = button.getAttribute("data-panel");
-        const panel = document.getElementById(panelId);
-
-        const isOpening =
-            button.getAttribute("aria-expanded") !== "true";
-
-        // Close other expanded panels.
-        document.querySelectorAll(
-            ".course-card-link[aria-expanded='true']"
-        ).forEach(openButton => {
-
-            if (openButton !== button) {
-
-                openButton.setAttribute(
-                    "aria-expanded",
-                    "false"
+            selector.querySelectorAll(".grade-selector-option").forEach(button => {
+                button.setAttribute(
+                    "aria-pressed",
+                    String(Number(button.dataset.grade) === grade)
                 );
+            });
 
-                const otherPanel = document.getElementById(
-                    openButton.getAttribute("data-panel")
-                );
+            const availableSubjects = selectedClass.subjects.filter(subject =>
+                Boolean(resources[`class-${selectedClass.grade}`]?.[subject])
+            );
+            const resourceNote = availableSubjects.length
+                ? `Available learning materials: ${availableSubjects.join(", ")}.`
+                : "Notes, chapter summaries, exercises and other resources are being prepared. Please check back as the collection grows.";
 
-                if (otherPanel) {
-                    otherPanel.classList.remove("is-open");
-                }
-            }
+            content.innerHTML = `
+                <div class="grade-subject-heading">
+                    <div>
+                        <p class="grade-subject-eyebrow">SELECTED CLASS</p>
+                        <h4 id="${titleId}">Class ${selectedClass.grade}</h4>
+                    </div>
+                    <span class="grade-subject-count">${selectedClass.subjects.length} subjects</span>
+                </div>
+                <p class="grade-subject-description">${escapeHTML(selectedClass.description)}</p>
+                <div class="course-subject-list">
+                    ${selectedClass.subjects
+                        .map(subject => renderSubjectChip(selectedClass.grade, subject))
+                        .join("")}
+                </div>
+                <p class="course-resource-note">${escapeHTML(resourceNote)}</p>
+            `;
+        }
+
+        selector.addEventListener("click", event => {
+            const button = event.target.closest(".grade-selector-option");
+            if (!button || !selector.contains(button)) return;
+            selectClass(Number(button.dataset.grade));
         });
 
-        button.setAttribute(
-            "aria-expanded",
-            String(isOpening)
-        );
+        selectClass(items[0].grade);
+    }
 
-        if (panel) {
-            panel.classList.toggle("is-open", isOpening);
-        }
-    });
+    renderGradeSelector(
+        schoolClasses,
+        "school-grade-selector",
+        "school-subject-content"
+    );
+
+    renderGradeSelector(
+        seniorClasses,
+        "senior-grade-selector",
+        "senior-subject-content"
+    );
 
     // Automatically update copyright year.
     const year = document.getElementById("courses-year");

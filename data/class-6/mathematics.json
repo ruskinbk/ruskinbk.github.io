@@ -1,0 +1,270 @@
+{
+  "class": 6,
+  "subject": "Mathematics",
+  "tableOfContents": [
+    {
+      "unit": "Unit One",
+      "topic": "Set",
+      "pages": "1-9",
+      "lessons": [
+        { "number": 1, "id": "set", "topic": "Set", "page": "1" }
+      ]
+    },
+    {
+      "unit": "Unit Two",
+      "topic": "Arithmetic",
+      "pages": "10-105",
+      "lessons": [
+        { "number": 2, "id": "whole-number", "topic": "Whole Number", "page": "10" },
+        { "number": 3, "id": "integer", "topic": "Integers", "page": "50" },
+        { "number": 4, "id": "fraction", "topic": "Fraction", "page": "53" },
+        { "number": 5, "id": "decimal", "topic": "Decimal", "page": "76" },
+        { "number": 6, "id": "percentage", "topic": "Percentage", "page": "86" },
+        { "number": 7, "id": "profit-loss", "topic": "Profit and Loss", "page": "92" },
+        { "number": 8, "id": "unitary-method", "topic": "Unitary Method", "page": "97" }
+      ]
+    },
+    {
+      "unit": "Unit Three",
+      "topic": "Mensuration",
+      "pages": "105-127",
+      "lessons": [
+        { "number": 9, "id": "distance", "topic": "Distance", "page": "105" },
+        { "number": 10, "id": "perimeter-area-volume", "topic": "Perimeter, Area and Volume", "page": "110" }
+      ]
+    },
+    {
+      "unit": "Unit Four",
+      "topic": "Algebra",
+      "pages": "127-157",
+      "lessons": [
+        { "number": 11, "id": "indices", "topic": "Indices", "page": "127" },
+        { "number": 12, "id": "algebraic-expression", "topic": "Algebraic Expression", "page": "130" },
+        { "number": 13, "id": "equation-inequality-graph", "topic": "Equation, Inequality and Graph", "page": "145" }
+      ]
+    },
+    {
+      "unit": "Unit Five",
+      "topic": "Geometry",
+      "pages": "158-222",
+      "lessons": [
+        { "number": 14, "id": "lines-angles", "topic": "Lines and Angles", "page": "158" },
+        { "number": 15, "id": "plane-shapes", "topic": "Plane Shapes", "page": "185" },
+        { "number": 16, "id": "circle", "topic": "Circle", "page": "197" },
+        { "number": 17, "id": "solid-objects", "topic": "Solid Objects", "page": "200" },
+        { "number": 18, "id": "coordinate-geometry", "topic": "Co-ordinate Geometry", "page": "207" },
+        { "number": 19, "id": "symmetry-tessellation", "topic": "Symmetry and Tessellation", "page": "214" }
+      ]
+    },
+    {
+      "unit": "Unit Six",
+      "topic": "Statistics",
+      "pages": "223-232",
+      "lessons": [
+        { "number": 20, "id": "statistics", "topic": "Statistics", "page": "223" }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "whole-number",
+      "title": "Whole Number",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Whole Number.pdf"
+        }
+      }
+    },
+    {
+      "id": "set",
+      "title": "Set",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Set.pdf"
+        }
+      }
+    },
+    {
+      "id": "integer",
+      "title": "Integers",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Integers.pdf"
+        }
+      }
+    },
+    {
+      "id": "fraction",
+      "title": "Fraction",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Fraction.pdf"
+        }
+      }
+    },
+    {
+      "id": "decimal",
+      "title": "Decimal",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Decimal.pdf"
+        }
+      }
+    },
+    {
+      "id": "percentage",
+      "title": "Percentage",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Percentage.pdf"
+        }
+      }
+    },
+    {
+      "id": "unitary-method",
+      "title": "Unitary Method",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Unitary Method.pdf"
+        }
+      }
+    },
+    {
+      "id": "profit-loss",
+      "title": "Profit and Loss",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Profit & Loss.pdf"
+        }
+      }
+    },
+    {
+      "id": "algebraic-expression",
+      "title": "Algebraic Expression",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Algebraic Expression.pdf"
+        }
+      }
+    },
+    {
+      "id": "indices",
+      "title": "Indices",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Indices.pdf"
+        }
+      }
+    },
+    {
+      "id": "equation-inequality-graph",
+      "title": "Equation, Inequality and Graph",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Equation, Inequality & Graph.pdf"
+        }
+      }
+    },
+    {
+      "id": "lines-angles",
+      "title": "Lines and Angles",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Lines & Angles.pdf"
+        }
+      }
+    },
+    {
+      "id": "plane-shapes",
+      "title": "Plane Shapes",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Plane Shapes.pdf"
+        }
+      }
+    },
+    {
+      "id": "circle",
+      "title": "Circle",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Cirlce.pdf"
+        }
+      }
+    },
+    {
+      "id": "coordinate-geometry",
+      "title": "Co-ordinate Geometry",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Co-ordinate Geometry.pdf"
+        }
+      }
+    },
+    {
+      "id": "perimeter-area-volume",
+      "title": "Perimeter, Area and Volume",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Perimeter, Area & Volume.pdf"
+        }
+      }
+    },
+    {
+      "id": "symmetry-tessellation",
+      "title": "Symmetry and Tessellation",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Symmetry & Tessellation.pdf"
+        }
+      }
+    },
+    {
+      "id": "distance",
+      "title": "Distance",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Distance.pdf"
+        }
+      }
+    },
+    {
+      "id": "solid-objects",
+      "title": "Solid Objects",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Solid Objects.pdf"
+        }
+      }
+    },
+    {
+      "id": "statistics",
+      "title": "Statistics",
+      "resources": {
+        "notes": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-6/mathematics/book/Statistics.pdf"
+        }
+      }
+    }
+  ]
+}

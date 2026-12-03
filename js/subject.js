@@ -1,0 +1,166 @@
+(() => {
+    "use strict";
+
+    const params = new URLSearchParams(window.location.search);
+    const grade = params.get("class") || "6";
+    const subject = (params.get("subject") || "mathematics").toLowerCase();
+
+    const subjectNames = {
+        mathematics: "Mathematics",
+        science: "Science",
+        computer: "Computer Science"
+    };
+
+    function escapeHTML(value) {
+        return String(value).replace(/[&<>"']/g, char => ({
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#039;"
+        })[char]);
+    }
+
+    const title = subjectNames[subject] || subject;
+    document.title = `Class ${grade} ${title} | RuskinBK`;
+    document.getElementById("subject-grade").textContent = `CLASS ${grade}`;
+    document.getElementById("subject-title").textContent = title;
+    document.querySelector(".subject-back").href =
+        `resource.html?class=${encodeURIComponent(grade)}&subject=${encodeURIComponent(subject)}`;
+
+    const viewer = document.getElementById("pdf-viewer");
+    const viewerFrame = document.getElementById("pdf-viewer-frame");
+    const viewerTitle = document.getElementById("pdf-viewer-title");
+    const closeViewerButton = document.getElementById("pdf-viewer-close");
+    let previousFocus = null;
+
+    function openPdfViewer(url, chapterTitle) {
+        previousFocus = document.activeElement;
+        viewerFrame.src = url;
+        viewerTitle.textContent = `${title} - ${chapterTitle}`;
+        viewer.classList.add("is-open");
+        viewer.setAttribute("aria-hidden", "false");
+        document.body.classList.add("pdf-viewer-active");
+        closeViewerButton.focus();
+    }
+
+    function closePdfViewer() {
+        viewer.classList.remove("is-open");
+        viewer.setAttribute("aria-hidden", "true");
+        document.body.classList.remove("pdf-viewer-active");
+        viewerFrame.removeAttribute("src");
+        if (previousFocus) previousFocus.focus();
+    }
+
+    closeViewerButton.addEventListener("click", closePdfViewer);
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && viewer.classList.contains("is-open")) {
+            closePdfViewer();
+        }
+    });
+
+    document.addEventListener("click", event => {
+        const link = event.target.closest("[data-pdf-url]");
+        if (!link) return;
+
+        event.preventDefault();
+        openPdfViewer(link.dataset.pdfUrl, link.dataset.chapterTitle);
+    });
+
+    fetch(`data/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}.json`)
+        .then(response => {
+            if (!response.ok) throw new Error("Subject resources could not be loaded.");
+            return response.json();
+        })
+        .then(data => {
+            const container = document.getElementById("subject-chapters");
+            const chapters = Array.isArray(data.chapters) ? data.chapters : [];
+            const chaptersById = new Map(chapters.map(chapter => [chapter.id, chapter]));
+            const contents = Array.isArray(data.tableOfContents)
+                ? data.tableOfContents
+                : [{
+                    unit: "",
+                    topic: "",
+                    pages: "",
+                    lessons: chapters.map((chapter, index) => ({
+                        number: index + 1,
+                        id: chapter.id,
+                        topic: chapter.title,
+                        page: ""
+                    }))
+                }];
+            const hasUnits = contents.some(unit => Boolean(unit.unit));
+            const hasPageNumbers = contents.some(unit =>
+                Boolean(unit.pages) ||
+                (Array.isArray(unit.lessons) && unit.lessons.some(lesson => Boolean(lesson.page)))
+            );
+
+            if (!contents.some(unit =>
+                (unit.unit && unit.topic) ||
+                (Array.isArray(unit.lessons) && unit.lessons.length)
+            )) {
+                container.innerHTML = '<p class="subject-empty">No chapter resources are available yet.</p>';
+                return;
+            }
+
+            const renderBookLink = (chapterId, topic) => {
+                const chapter = chaptersById.get(chapterId);
+                const book = chapter && chapter.resources &&
+                    (chapter.resources.book || chapter.resources.notes);
+
+                return book
+                    ? `<button class="subject-resource-link" type="button"
+                            data-pdf-url="${escapeHTML(book.url)}"
+                            data-chapter-title="${escapeHTML(topic)}">
+                           ${escapeHTML(topic)}
+                       </button>`
+                    : `<span>${escapeHTML(topic)}</span>`;
+            };
+
+            const rows = contents.map(unit => {
+                const unitRow = unit.unit
+                    ? `<tr class="subject-toc-unit">
+                           <th scope="row">${escapeHTML(unit.unit)}</th>
+                           <td>${renderBookLink(unit.id, unit.topic || "")}</td>
+                           ${hasPageNumbers ? `<td class="subject-toc-page">${escapeHTML(unit.pages || "")}</td>` : ""}
+                       </tr>`
+                    : "";
+                const lessonRows = (unit.lessons || []).map(lesson => {
+                    const chapter = chaptersById.get(lesson.id);
+                    const lessonTopic = lesson.topic || (chapter && chapter.title) || "";
+                    const topicContent = renderBookLink(lesson.id, lessonTopic);
+
+                    return `
+                        <tr class="subject-toc-lesson-row">
+                            <th scope="row" class="subject-toc-lesson">${hasUnits ? "Lesson" : "Chapter"} ${escapeHTML(lesson.number)}</th>
+                            <td>${topicContent}</td>
+                            ${hasPageNumbers ? `<td class="subject-toc-page">${escapeHTML(lesson.page || "")}</td>` : ""}
+                        </tr>
+                    `;
+                }).join("");
+
+                return unitRow + lessonRows;
+            }).join("");
+
+            container.innerHTML = `
+                <h2 class="subject-toc-heading">Table of Contents</h2>
+                <div class="subject-toc-scroll">
+                    <table class="subject-toc">
+                        <thead>
+                            <tr>
+                                <th scope="col">${hasUnits ? "Unit" : "Chapter"}</th>
+                                <th scope="col">Topics</th>
+                                ${hasPageNumbers ? '<th scope="col">Page No.</th>' : ""}
+                            </tr>
+                        </thead>
+                        <tbody>${rows}</tbody>
+                    </table>
+                </div>
+            `;
+        })
+        .catch(error => {
+            document.getElementById("subject-chapters").innerHTML =
+                `<p class="subject-empty">${escapeHTML(error.message)}</p>`;
+        });
+})();

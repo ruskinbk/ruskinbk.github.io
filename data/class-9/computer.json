@@ -1,0 +1,120 @@
+{
+  "class": 9,
+  "subject": "Computer Science",
+  "tableOfContents": [
+    {
+      "unit": "Unit One",
+      "topic": "Computer System",
+      "pages": "1-40",
+      "id": "computer-system"
+    },
+    {
+      "unit": "Unit Two",
+      "topic": "Number System",
+      "pages": "41-52",
+      "id": "number-system"
+    },
+    {
+      "unit": "Unit Three",
+      "topic": "Block Programming",
+      "pages": "53-80",
+      "id": "block-programming"
+    },
+    {
+      "unit": "Unit Four",
+      "topic": "Web Technology",
+      "pages": "81-142",
+      "id": "web-technology"
+    },
+    {
+      "unit": "Unit Five",
+      "topic": "Internet and Social Media",
+      "pages": "143-166",
+      "id": "internet-social-media"
+    },
+    {
+      "unit": "Unit Six",
+      "topic": "Cyber Security and Digital Citizenship",
+      "pages": "167-184",
+      "id": "cyber-security-digital-citizenship"
+    },
+    {
+      "unit": "Unit Seven",
+      "topic": "Concept of Programming",
+      "pages": "185-244",
+      "id": "concept-of-programming"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "computer-system",
+      "title": "Computer System",
+      "resources": {
+        "book": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-9/computer/book/1 Computer System.pdf"
+        }
+      }
+    },
+    {
+      "id": "number-system",
+      "title": "Number System",
+      "resources": {
+        "book": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-9/computer/book/2 Number System.pdf"
+        }
+      }
+    },
+    {
+      "id": "block-programming",
+      "title": "Block Programming",
+      "resources": {
+        "book": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-9/computer/book/3 Block Programming.pdf"
+        }
+      }
+    },
+    {
+      "id": "web-technology",
+      "title": "Web Technology",
+      "resources": {
+        "book": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-9/computer/book/4 Web Technology.pdf"
+        }
+      }
+    },
+    {
+      "id": "internet-social-media",
+      "title": "Internet and Social Media",
+      "resources": {
+        "book": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-9/computer/book/5 Internet and Social Media.pdf"
+        }
+      }
+    },
+    {
+      "id": "cyber-security-digital-citizenship",
+      "title": "Cyber Security and Digital Citizenship",
+      "resources": {
+        "book": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-9/computer/book/6 Cyber Security and Digital Citizenship.pdf"
+        }
+      }
+    },
+    {
+      "id": "concept-of-programming",
+      "title": "Concept of Programming",
+      "resources": {
+        "book": {
+          "title": "Open Chapter Book",
+          "url": "assets/documents/class-9/computer/book/7 Concept of Programming.pdf"
+        }
+      }
+    }
+  ]
+}

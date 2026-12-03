@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Resources | RuskinBK</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon.png?v=2">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/courses.css">
+    <link rel="stylesheet" href="css/subject.css">
+    <link rel="stylesheet" href="css/resource.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="courses-page subject-page resource-page">
+    <main class="subject-main resource-main">
+        <div class="courses-shell subject-shell resource-shell">
+            <a class="subject-back" href="courses.html#explore-classes">
+                <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to courses
+            </a>
+            <header class="subject-header">
+                <p class="courses-eyebrow" id="resource-grade">CLASS 6</p>
+                <h1 id="resource-title">Mathematics</h1>
+                <p id="resource-description">Choose a type of learning resource.</p>
+            </header>
+            <section class="resource-section" aria-labelledby="resource-section-title">
+                <h2 class="resource-section-heading" id="resource-section-title">Choose a resource</h2>
+                <div class="resource-options">
+                    <a class="resource-option" id="resource-book-link" href="subject.html?class=6&amp;subject=mathematics">
+                        <i class="fas fa-book-open resource-option-icon" aria-hidden="true"></i>
+                        <h3>Book</h3>
+                        <p>Browse the book’s table of contents and open a chapter.</p>
+                    </a>
+                    <button class="resource-option" type="button" data-resource-type="notes">
+                        <i class="fas fa-file-lines resource-option-icon" aria-hidden="true"></i>
+                        <h3>Notes</h3>
+                        <p>Find chapter notes and revision material.</p>
+                    </button>
+                    <button class="resource-option" type="button" data-resource-type="past-question-paper">
+                        <i class="fas fa-file-circle-question resource-option-icon" aria-hidden="true"></i>
+                        <h3>Past Question Papers</h3>
+                        <p>Practise with past examination questions.</p>
+                    </button>
+                    <button class="resource-option" type="button" data-resource-type="solutions">
+                        <i class="fas fa-square-check resource-option-icon" aria-hidden="true"></i>
+                        <h3>Solutions</h3>
+                        <p>Review worked answers and solutions.</p>
+                    </button>
+                </div>
+                <p class="resource-status" id="resource-status" role="status" aria-live="polite">
+                    Select a resource to get started.
+                </p>
+            </section>
+        </div>
+    </main>
+    <script src="js/resource.js"></script>
+</body>
+</html>
