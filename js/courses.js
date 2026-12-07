@@ -31,6 +31,7 @@
             subjects: [
                 "English", "Nepali", "Mathematics",
                 "Science and Technology", "Social Studies",
+                "Optional Mathematics", 
                 "Health and Physical Education", "Computer Science"
             ]
         },
@@ -40,8 +41,8 @@
             subjects: [
                 "English", "Nepali", "Mathematics",
                 "Science and Technology", "Social Studies",
-                "Optional Mathematics", "Computer Science",
-                "Health and Physical Education"
+                "Optional Mathematics",
+                "Health and Physical Education", "Computer Science"
             ]
         },
         {
@@ -50,8 +51,8 @@
             subjects: [
                 "English", "Nepali", "Mathematics",
                 "Science and Technology", "Social Studies",
-                "Optional Mathematics", "Computer Science",
-                "Health and Physical Education"
+                "Optional Mathematics",
+                "Health and Physical Education", "Computer Science"
             ]
         }
     ];
@@ -75,14 +76,20 @@
         }
     ];
 
-    // Map published subjects to their resource pages.
-    const resources = {
-        "class-6": {
-            "Mathematics": "resource.html?class=6&subject=mathematics"
-        },
-        "class-9": {
-            "Computer Science": "resource.html?class=9&subject=computer"
-        }
+    const subjectSlugs = {
+        "English": "english",
+        "Nepali": "nepali",
+        "Mathematics": "mathematics",
+        "Science and Technology": "science",
+        "Social Studies": "social-studies",
+        "Optional Mathematics": "optional-mathematics",
+        "Computer Science": "computer",
+        "Health and Physical Education": "health-and-physical-education",
+        "Science": "science",
+        "Management": "management",
+        "Humanities": "humanities",
+        "Education": "education",
+        "Law": "law"
     };
 
     const subjectIcons = {
@@ -112,27 +119,16 @@
     }
 
     function renderSubjectChip(grade, subject) {
-        const subjectUrl = resources[`class-${grade}`]?.[subject];
-
-        if (subjectUrl) {
-            return `
-                <a class="course-subject-chip is-available"
-                   href="${escapeHTML(subjectUrl)}">
-                    <i class="fas ${
-                        subjectIcons[subject] || "fa-book"
-                    }" aria-hidden="true"></i>
-                    ${escapeHTML(subject)}
-                </a>
-            `;
-        }
-
+        const slug = subjectSlugs[subject] ||
+            subject.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
         return `
-            <span class="course-subject-chip">
+            <a class="course-subject-chip is-available"
+               href="resource.html?class=${grade}&subject=${encodeURIComponent(slug)}">
                 <i class="fas ${
                     subjectIcons[subject] || "fa-book"
                 }" aria-hidden="true"></i>
                 ${escapeHTML(subject)}
-            </span>
+            </a>
         `;
     }
 
@@ -166,12 +162,7 @@
                 );
             });
 
-            const availableSubjects = selectedClass.subjects.filter(subject =>
-                Boolean(resources[`class-${selectedClass.grade}`]?.[subject])
-            );
-            const resourceNote = availableSubjects.length
-                ? `Available learning materials: ${availableSubjects.join(", ")}.`
-                : "Notes, chapter summaries, exercises and other resources are being prepared. Please check back as the collection grows.";
+            const resourceNote = "Course sections are ready. Remaining: upload book PDFs, write notes, and add past question papers and solutions.";
 
             content.innerHTML = `
                 <div class="grade-subject-heading">

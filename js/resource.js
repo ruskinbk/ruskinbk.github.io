@@ -7,14 +7,22 @@
     const subjectNames = {
         mathematics: "Mathematics",
         science: "Science",
-        computer: "Computer Science"
-    };
-    const resourceNames = {
-        notes: "Notes",
-        "past-question-paper": "Past question papers",
-        solutions: "Solutions"
+        computer: "Computer Science",
+        english: "English",
+        nepali: "Nepali",
+        "social-studies": "Social Studies",
+        "optional-mathematics": "Optional Mathematics",
+        "health-and-physical-education": "Health and Physical Education",
+        management: "Management",
+        humanities: "Humanities",
+        education: "Education",
+        law: "Law"
     };
     const title = subjectNames[subject] || subject;
+    const isClassTenComputer = grade === "10" && subject === "computer";
+    const isClassTenEnglish = grade === "10" && subject === "english";
+    const isClassTenNepali = grade === "10" && subject === "nepali";
+    const isClassNineNepali = grade === "9" && subject === "nepali";
 
     document.title = `Class ${grade} ${title} Resources | RuskinBK`;
     document.getElementById("resource-grade").textContent = `CLASS ${grade}`;
@@ -25,10 +33,651 @@
         `subject.html?class=${encodeURIComponent(grade)}&subject=${encodeURIComponent(subject)}`;
 
     const status = document.getElementById("resource-status");
+    const resourceShell = document.querySelector(".resource-shell");
+    const resourceChoiceHeader = document.querySelector(".resource-choice-header");
+    const resourceMain = document.querySelector(".resource-main");
+    const notesViewer = document.getElementById("class-notes-viewer");
+    const pastQuestionViewer = document.getElementById("past-question-viewer");
+    const notesChapterList = notesViewer.querySelector("#notes-chapter-list");
+    const notesContent = notesViewer.querySelector("#notes-chapter-content");
+    const notesExerciseLink = notesViewer.querySelector("#notes-exercise-link");
+    const notesGrade = notesViewer.querySelector("#notes-reader-grade");
+    const notesSubject = notesViewer.querySelector("#notes-reader-subject");
+    const notesQuestionBank = notesViewer.querySelector("#notes-question-bank");
+    const notesPrevious = notesViewer.querySelector(".notes-previous");
+    const notesNext = notesViewer.querySelector(".notes-next");
+    const pastQuestionGrade = pastQuestionViewer.querySelector("#past-question-grade");
+    const pastQuestionSubject = pastQuestionViewer.querySelector("#past-question-subject");
+    const pastQuestionContent = pastQuestionViewer.querySelector("#past-question-content");
+    const pastQuestionBack = pastQuestionViewer.querySelector("#past-question-back-to-resources");
+    const pastQuestionNotesLink = pastQuestionViewer.querySelector("#past-question-notes-link");
+    const classTenComputerChapters = [
+        { id: "network", title: "Computer Network and Communication", notesPath: notesFilePath("network") },
+        { id: "database", title: "Database Management System", notesPath: notesFilePath("database") },
+        { id: "multimedia", title: "Multimedia", notesPath: notesFilePath("multimedia") },
+        { id: "python", title: "Programming in Python", notesPath: notesFilePath("python") },
+        { id: "ai", title: "AI and Contemporary Technologies", notesPath: notesFilePath("ai") }
+    ];
+    const classTenNepaliChapters = [
+        { id: "1ujyalo_yatra", title: "उज्यालो यात्रा" },
+        { id: "2ghar_jhagada", title: "घरझगडा" },
+        { id: "3ayurveda", title: "चिकित्सा विज्ञान र आयुर्वेद चिकित्सा" },
+        { id: "4yesto_nahos", title: "यस्तो कहिल्यै नहोस्" },
+        { id: "5laxmiparsaddevkota", title: "लक्ष्मीप्रसाद देवकोटा" },
+        { id: "6adhikarkartabya", title: "अधिकार ठुलो कि कर्तव्य ठुलो ?" },
+        { id: "7satru", title: "शत्रु" },
+        { id: "8shramrasip", title: "नेपाली हामो श्रम र सिप" },
+        { id: "9merodesh", title: "मेरो देशको शिक्षा" },
+        { id: "10bebasahik_chithi", title: "व्यावसायिक चिठी" },
+        { id: "11kartabya", title: "कर्तव्य" },
+        { id: "12pablo_picasso", title: "पाब्लो पिकासो" },
+        { id: "13pakhnos", title: "पख्नोस" },
+        { id: "14gharkomaya", title: "घरको माया" },
+        { id: "15gaumathikabita", title: "गाउँमाथि एउटा कविता" },
+        { id: "16aayam", title: "आयाम" }
+    ];
+    const classTenEnglishChapters = [
+        { id: "unit1", title: "Current Affairs and Issues", notesPath: notesFilePath("unit1") },
+        { id: "unit2", title: "Festivals and Celebrations", notesPath: notesFilePath("unit2") },
+        { id: "unit3", title: "Health and Wellness", notesPath: notesFilePath("unit3") },
+        { id: "unit4", title: "Work and Leisure", notesPath: notesFilePath("unit4") },
+        { id: "unit5", title: "Science and Experiments", notesPath: notesFilePath("unit5") },
+        { id: "unit6", title: "Food & Cuisine", notesPath: notesFilePath("unit6") },
+        { id: "unit7", title: "Cyber Security", notesPath: notesFilePath("unit7") },
+        { id: "unit8", title: "Hobbies & Interests", notesPath: notesFilePath("unit8") },
+        { id: "unit9", title: "History & Culture", notesPath: notesFilePath("unit9") },
+        { id: "unit10", title: "Games & Sports", notesPath: notesFilePath("unit10") },
+        { id: "unit11", title: "Ethics & Morality", notesPath: notesFilePath("unit11") },
+        { id: "unit12", title: "Nature & Development", notesPath: notesFilePath("unit12") },
+        { id: "unit13", title: "Population & Migration", notesPath: notesFilePath("unit13") },
+        { id: "unit14", title: "Travel & Adventure", notesPath: notesFilePath("unit14") },
+        { id: "unit15", title: "People and Places", notesPath: notesFilePath("unit15") },
+        { id: "unit16", title: "Success and Celebration", notesPath: notesFilePath("unit16") },
+        { id: "unit17", title: "Countries and Towns", notesPath: notesFilePath("unit17") },
+        { id: "unit18", title: "Media and Entertainment", notesPath: notesFilePath("unit18") }
+    ];
+
+    function notesFilePath(chapterId) {
+        return `data/notes/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}/${encodeURIComponent(chapterId)}.md`;
+    }
+
+    function fallbackChapters() {
+        return [{ id: "overview", title: "Notes Overview", notesPath: notesFilePath("overview") }];
+    }
+
+    function getChaptersFromData(data) {
+        const chapters = [];
+
+        function addChapter(id, chapterTitle) {
+            const cleanTitle = String(chapterTitle || "").trim();
+            if (cleanTitle) {
+                chapters.push({
+                    id: String(id || `chapter-${chapters.length + 1}`),
+                    title: cleanTitle,
+                    notesPath: notesFilePath(id || `chapter-${chapters.length + 1}`)
+                });
+            }
+        }
+
+        if (Array.isArray(data.tableOfContents)) {
+            data.tableOfContents.forEach(unit => {
+                if (Array.isArray(unit.lessons) && unit.lessons.length) {
+                    unit.lessons.forEach(lesson => addChapter(lesson.id, lesson.topic));
+                } else {
+                    addChapter(unit.id, unit.topic);
+                }
+            });
+        }
+
+        if (!chapters.length && Array.isArray(data.chapters)) {
+            data.chapters.forEach(chapter => addChapter(chapter.id, chapter.title));
+        }
+
+        return chapters.length ? chapters : fallbackChapters();
+    }
+
+    async function loadNoteChapters() {
+        if (isClassTenComputer) return classTenComputerChapters;
+        if (isClassTenEnglish) return classTenEnglishChapters;
+        if (isClassTenNepali) {
+            return classTenNepaliChapters.map(chapter => ({
+                ...chapter,
+                notesPath: notesFilePath(chapter.id)
+            }));
+        }
+        if (isClassNineNepali) {
+            return [
+                { id: "megh_bijuli_bibaha", title: "मेघ बिजुली विवाह" },
+                { id: "swad", title: "स्वाद"},
+                { id: "karesabari", title: "करेसाबारी"},
+                { id: "nibedan", title: "निवेदन"},
+                { id: "satyamohan_joshi", title: "सत्यमोहन जोशी"},
+                { id: "paryawaran_santulan", title: "पर्यावरण सन्तुलन"},
+                { id: "kalajitko_katha", title: "कालजित र अजङ्गको राक्षसको कथा"},
+                { id: "sarangima_desh", title: "सारङ्गीमा देश"},
+                { id: "kanchanjanghalai_niyalda", title: "कन्चनजंघालाई नियाल्दा"},
+                { id: "bhumika", title: "व्यक्तित्व विकासमा विद्यालयको भूमिका"},
+                { id: "samaya_pida", title: "समय पीडा"},
+                { id: "michael_faraday", title: "माइकल फराडे"},
+                { id: "karyalayi_chithi", title: "कार्यालयीय चिठी"},
+                { id: "lokbaja", title: "नेपाली लोकबाजा"},
+                { id: "aamako_tasbir", title: "आमाको तस्वीर"},
+                { id: "bhabishya_nirman", title: "भविष्य निर्माण" }
+            ].map(chapter => ({
+                ...chapter,
+                notesPath: `data/notes/class-9/nepali/${chapter.id}.md`
+            }));
+        }
+
+        const url = `data/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}.json`;
+        let response;
+        try {
+            response = await fetch(url);
+        } catch {
+            throw new Error("The subject chapter list could not be loaded. Check your connection and try again.");
+        }
+
+        if (response.status === 404) return fallbackChapters();
+        if (!response.ok) {
+            throw new Error(`The subject chapter list could not be loaded (HTTP ${response.status}).`);
+        }
+
+        const json = await response.text();
+        if (!json.trim()) return fallbackChapters();
+
+        let data;
+        try {
+            data = JSON.parse(json);
+        } catch {
+            throw new Error("The subject chapter data is not valid JSON.");
+        }
+
+        return getChaptersFromData(data);
+    }
+
+    function appendText(parent, tagName, text) {
+        const element = document.createElement(tagName);
+        element.textContent = text;
+        parent.appendChild(element);
+        return element;
+    }
+
+    function appendInlineMarkdown(parent, text) {
+        const pattern = /(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g;
+        let lastIndex = 0;
+
+        for (const match of text.matchAll(pattern)) {
+            if (match.index > lastIndex) {
+                parent.appendChild(document.createTextNode(text.slice(lastIndex, match.index)));
+            }
+
+            const token = match[0];
+            const isBold = token.startsWith("**");
+            const isCode = token.startsWith("`");
+            const element = document.createElement(isBold ? "strong" : isCode ? "code" : "em");
+            element.textContent = token.slice(isBold ? 2 : 1, isBold ? -2 : -1);
+            parent.appendChild(element);
+            lastIndex = match.index + token.length;
+        }
+
+        if (lastIndex < text.length) {
+            parent.appendChild(document.createTextNode(text.slice(lastIndex)));
+        }
+    }
+
+    function renderMarkdown(markdown, container = notesContent) {
+        const fragment = document.createDocumentFragment();
+        let paragraphLines = [];
+        let listStack = [];
+        let codeLines = null;
+        const lines = markdown.replace(/\r\n?/g, "\n").split("\n");
+
+        function flushParagraph() {
+            if (!paragraphLines.length) return;
+            const paragraph = document.createElement("p");
+            appendInlineMarkdown(paragraph, paragraphLines.join(" "));
+            fragment.appendChild(paragraph);
+            paragraphLines = [];
+        }
+
+        function closeList() {
+            listStack = [];
+        }
+
+        function createList(type, indent, parentItem = null) {
+            const list = document.createElement(type);
+            if (parentItem) parentItem.appendChild(list);
+            else fragment.appendChild(list);
+            const entry = { type, indent, list, lastItem: null };
+            listStack.push(entry);
+            return entry;
+        }
+
+        function appendCodeBlock(lines) {
+            const pre = document.createElement("pre");
+            const code = document.createElement("code");
+            code.textContent = lines.join("\n");
+            pre.appendChild(code);
+            fragment.appendChild(pre);
+        }
+
+        function isTableRow(line) {
+            return /^\s*\|.*\|\s*$/.test(line);
+        }
+
+        function parseTableCells(line) {
+            return line.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map(cell => cell.trim());
+        }
+
+        function isTableSeparator(line) {
+            return isTableRow(line) && parseTableCells(line).every(cell => /^:?-{3,}:?$/.test(cell));
+        }
+
+        function renderTable(tableLines) {
+            const dataRows = tableLines.filter(row => !isTableSeparator(row));
+            if (!dataRows.length) return;
+
+            const headerCells = parseTableCells(dataRows[0]);
+            const wrapper = document.createElement("div");
+            wrapper.className = "notes-table-scroll";
+            const table = document.createElement("table");
+            table.className = "notes-table";
+            const thead = document.createElement("thead");
+            const headerRow = document.createElement("tr");
+            headerCells.forEach(text => {
+                const cell = document.createElement("th");
+                appendInlineMarkdown(cell, text);
+                headerRow.appendChild(cell);
+            });
+            thead.appendChild(headerRow);
+            table.appendChild(thead);
+
+            const tbody = document.createElement("tbody");
+            dataRows.slice(1).forEach(row => {
+                const cells = parseTableCells(row);
+                const tableRow = document.createElement("tr");
+                if (cells.length === 1 && headerCells.length > 1) {
+                    const cell = document.createElement("td");
+                    cell.colSpan = headerCells.length;
+                    appendInlineMarkdown(cell, cells[0]);
+                    tableRow.appendChild(cell);
+                } else {
+                    for (let index = 0; index < headerCells.length; index++) {
+                        const cell = document.createElement("td");
+                        appendInlineMarkdown(cell, cells[index] || "");
+                        tableRow.appendChild(cell);
+                    }
+                }
+                tbody.appendChild(tableRow);
+            });
+            table.appendChild(tbody);
+            wrapper.appendChild(table);
+            fragment.appendChild(wrapper);
+        }
+
+        for (let lineIndex = 0; lineIndex < lines.length; lineIndex++) {
+            const line = lines[lineIndex];
+            if (codeLines !== null) {
+                if (/^```/.test(line.trim())) {
+                    appendCodeBlock(codeLines);
+                    codeLines = null;
+                } else {
+                    codeLines.push(line);
+                }
+                continue;
+            }
+
+            if (/^```/.test(line.trim())) {
+                flushParagraph();
+                closeList();
+                codeLines = [];
+                continue;
+            }
+
+            if (isTableRow(line) && (isTableSeparator(line) || isTableSeparator(lines[lineIndex + 1] || ""))) {
+                flushParagraph();
+                closeList();
+                const tableLines = [];
+                while (lineIndex < lines.length && isTableRow(lines[lineIndex])) {
+                    tableLines.push(lines[lineIndex]);
+                    lineIndex++;
+                }
+                lineIndex--;
+                renderTable(tableLines);
+                continue;
+            }
+
+            const heading = line.match(/^(#{1,3})\s*(.+)$/);
+            const listItem = line.match(/^([ \t]*)([-*]|\d+\.)\s+(.+)$/);
+            const quote = line.match(/^>\s?(.*)$/);
+
+            if (!line.trim()) {
+                flushParagraph();
+                closeList();
+            } else if (heading) {
+                flushParagraph();
+                closeList();
+                const element = document.createElement(`h${heading[1].length + 1}`);
+                appendInlineMarkdown(element, heading[2]);
+                fragment.appendChild(element);
+            } else if (listItem) {
+                flushParagraph();
+                const indentation = listItem[1].replace(/\t/g, "    ").length;
+                const listType = /^\d/.test(listItem[2]) ? "ol" : "ul";
+
+                while (listStack.length && listStack[listStack.length - 1].indent > indentation) {
+                    listStack.pop();
+                }
+
+                let currentList = listStack[listStack.length - 1];
+                if (currentList && currentList.indent === indentation && currentList.type !== listType) {
+                    listStack.pop();
+                    currentList = listStack[listStack.length - 1];
+                    const parentItem = currentList && currentList.indent < indentation
+                        ? currentList.lastItem
+                        : null;
+                    currentList = createList(listType, indentation, parentItem);
+                } else if (!currentList || currentList.indent < indentation) {
+                    const parentItem = currentList ? currentList.lastItem : null;
+                    currentList = createList(listType, indentation, parentItem);
+                }
+
+                const item = document.createElement("li");
+                appendInlineMarkdown(item, listItem[3]);
+                currentList.list.appendChild(item);
+                currentList.lastItem = item;
+            } else if (quote) {
+                flushParagraph();
+                closeList();
+                const quoteLines = [quote[1]];
+                while (lineIndex + 1 < lines.length) {
+                    const nextQuote = lines[lineIndex + 1].match(/^>\s?(.*)$/);
+                    if (!nextQuote) break;
+                    quoteLines.push(nextQuote[1]);
+                    lineIndex++;
+                }
+                const blockquote = document.createElement("blockquote");
+                const isSqlCode = quoteLines.some(quoteLine =>
+                    /^\s*(CREATE|ALTER|INSERT|SELECT|UPDATE|DELETE|DROP|USE|FROM|WHERE|ADD)\b/i.test(quoteLine)
+                );
+                if (isSqlCode) {
+                    const pre = document.createElement("pre");
+                    const code = document.createElement("code");
+                    code.textContent = quoteLines.join("\n");
+                    pre.appendChild(code);
+                    blockquote.appendChild(pre);
+                } else {
+                    const paragraph = document.createElement("p");
+                    quoteLines.forEach((quoteLine, index) => {
+                        if (index) paragraph.appendChild(document.createElement("br"));
+                        appendInlineMarkdown(paragraph, quoteLine);
+                    });
+                    blockquote.appendChild(paragraph);
+                }
+                fragment.appendChild(blockquote);
+            } else if (/^---+$/.test(line.trim())) {
+                flushParagraph();
+                closeList();
+                fragment.appendChild(document.createElement("hr"));
+            } else {
+                closeList();
+                paragraphLines.push(line.trim());
+            }
+        }
+
+        flushParagraph();
+        if (codeLines !== null) appendCodeBlock(codeLines);
+        container.replaceChildren(fragment);
+    }
+
+    let activeNoteRequest = 0;
+    async function loadMarkdown(path) {
+        let response;
+        try {
+            response = await fetch(path);
+        } catch {
+            throw new Error("The notes file could not be loaded. Check your connection and try again.");
+        }
+
+        if (response.status === 404) return null;
+        if (!response.ok) {
+            throw new Error(`The notes file could not be loaded (HTTP ${response.status}).`);
+        }
+
+        let markdown;
+        try {
+            markdown = await response.text();
+        } catch {
+            throw new Error("The notes file could not be read. Please try again later.");
+        }
+
+        return markdown.trim() ? markdown : null;
+    }
+
+    function addSolutionsToggle(container, requestId, solutionPath) {
+        const toggle = document.createElement("button");
+        const solutions = document.createElement("section");
+        const solutionsId = `notes-solutions-${requestId}`;
+        let loaded = false;
+        let loading = false;
+
+        toggle.type = "button";
+        toggle.className = "notes-solution-toggle";
+        toggle.textContent = "Show solutions";
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-controls", solutionsId);
+
+        solutions.id = solutionsId;
+        solutions.className = "notes-solution-content";
+        solutions.hidden = true;
+        solutions.setAttribute("aria-label", "Solutions");
+
+        container.append(toggle, solutions);
+        toggle.addEventListener("click", async () => {
+            solutions.hidden = !solutions.hidden;
+            const showSolutions = !solutions.hidden;
+            toggle.textContent = showSolutions ? "Hide solutions" : "Show solutions";
+            toggle.setAttribute("aria-expanded", String(showSolutions));
+            if (!showSolutions || loaded || loading) return;
+
+            loading = true;
+            toggle.disabled = true;
+            solutions.replaceChildren();
+            appendText(solutions, "p", "Loading solutions...");
+
+            try {
+                const markdown = await loadMarkdown(solutionPath);
+                if (requestId !== activeNoteRequest) return;
+                solutions.replaceChildren();
+                if (markdown) {
+                    renderMarkdown(markdown, solutions);
+                    loaded = true;
+                } else {
+                    appendText(solutions, "p", `Solutions for Class ${grade} ${title} are being prepared.`);
+                }
+            } catch (error) {
+                if (!(error instanceof Error)) throw error;
+                if (requestId !== activeNoteRequest) return;
+                solutions.replaceChildren();
+                appendText(solutions, "p", error.message);
+            } finally {
+                loading = false;
+                toggle.disabled = false;
+            }
+        });
+
+        return toggle;
+    }
+
+    async function renderSelectedChapter(chapter) {
+        const requestId = ++activeNoteRequest;
+        notesContent.replaceChildren();
+        appendText(notesContent, "p", "Loading notes...");
+
+        let markdown;
+        try {
+            markdown = await loadMarkdown(chapter.notesPath);
+        } catch (error) {
+            if (!(error instanceof Error)) throw error;
+            if (requestId !== activeNoteRequest) return;
+            notesContent.replaceChildren();
+            appendText(notesContent, "h2", "Notes could not be loaded");
+            appendText(notesContent, "p", error.message);
+            return;
+        }
+
+        if (requestId !== activeNoteRequest) return;
+        if (!markdown) {
+            notesContent.replaceChildren();
+            appendText(notesContent, "h2", chapter.title);
+            appendText(notesContent, "p", `Notes for Class ${grade} ${title} are being prepared. Please check back soon.`);
+            return;
+        }
+        renderMarkdown(markdown);
+    }
+
+    function initializeChapterNavigation(chapters) {
+        notesChapterList.replaceChildren();
+        chapters.forEach((chapter, index) => {
+            const button = document.createElement("button");
+            button.type = "button";
+            button.dataset.note = chapter.id;
+            button.textContent = chapter.title;
+            if (index === 0) {
+                button.classList.add("is-active");
+                button.setAttribute("aria-current", "page");
+            }
+            notesChapterList.appendChild(button);
+        });
+
+        let currentChapter = 0;
+        function selectChapter(index) {
+            currentChapter = (index + chapters.length) % chapters.length;
+            const chapterButtons = notesChapterList.querySelectorAll("button");
+            chapterButtons.forEach((button, buttonIndex) => {
+                const active = buttonIndex === currentChapter;
+                button.classList.toggle("is-active", active);
+                if (active) button.setAttribute("aria-current", "page");
+                else button.removeAttribute("aria-current");
+            });
+
+            const exerciseUrl = chapters[currentChapter].exerciseUrl;
+            notesExerciseLink.hidden = !exerciseUrl;
+            if (exerciseUrl) notesExerciseLink.href = exerciseUrl;
+
+            void renderSelectedChapter(chapters[currentChapter]);
+            notesPrevious.querySelector("span").textContent =
+                chapters[(currentChapter - 1 + chapters.length) % chapters.length].title;
+            notesNext.querySelector("span").textContent =
+                chapters[(currentChapter + 1) % chapters.length].title;
+        }
+
+        notesChapterList.addEventListener("click", event => {
+            const button = event.target.closest("button[data-note]");
+            if (button) selectChapter(Array.from(notesChapterList.children).indexOf(button));
+        });
+        notesPrevious.addEventListener("click", () => selectChapter(currentChapter - 1));
+        notesNext.addEventListener("click", () => selectChapter(currentChapter + 1));
+
+        void renderSelectedChapter(chapters[currentChapter]);
+        notesPrevious.querySelector("span").textContent =
+            chapters[(currentChapter - 1 + chapters.length) % chapters.length].title;
+        notesNext.querySelector("span").textContent =
+            chapters[(currentChapter + 1) % chapters.length].title;
+    }
+
+    async function openNotes() {
+        resourceShell.hidden = true;
+        resourceChoiceHeader.hidden = true;
+        pastQuestionViewer.hidden = true;
+        notesViewer.hidden = false;
+        resourceMain?.classList.add("is-notes-open");
+        document.title = `Class ${grade} ${title} Notes | RuskinBK`;
+        notesViewer.setAttribute("aria-label", `Class ${grade} ${title} notes`);
+        notesGrade.textContent = grade === "10" ? "SEE Class 10" : `Class ${grade}`;
+        notesSubject.textContent = title;
+        document.getElementById("notes-back-to-resources").href =
+            `resource.html?class=${encodeURIComponent(grade)}&subject=${encodeURIComponent(subject)}`;
+        notesQuestionBank.href =
+            `resource.html?class=${encodeURIComponent(grade)}&subject=${encodeURIComponent(subject)}&resource=past-question-paper`;
+        notesContent.replaceChildren();
+        appendText(notesContent, "p", "Loading chapter list...");
+        notesViewer.querySelector("#notes-back-to-resources").focus();
+
+        try {
+            initializeChapterNavigation(await loadNoteChapters());
+        } catch (error) {
+            if (!(error instanceof Error)) throw error;
+            notesChapterList.replaceChildren();
+            notesContent.replaceChildren();
+            appendText(notesContent, "h2", "Notes could not be loaded");
+            appendText(notesContent, "p", error.message);
+        }
+    }
+
+    async function openPastQuestions() {
+        resourceShell.hidden = true;
+        resourceChoiceHeader.hidden = true;
+        notesViewer.hidden = true;
+        pastQuestionViewer.hidden = false;
+        resourceMain?.classList.add("is-notes-open");
+        document.title = `Class ${grade} ${title} Past Question Papers | RuskinBK`;
+        pastQuestionViewer.setAttribute("aria-label", `Class ${grade} ${title} past question papers`);
+        pastQuestionGrade.textContent = grade === "10" ? "SEE Class 10" : `Class ${grade}`;
+        pastQuestionSubject.textContent = title;
+        pastQuestionBack.href =
+            `resource.html?class=${encodeURIComponent(grade)}&subject=${encodeURIComponent(subject)}`;
+        pastQuestionNotesLink.href =
+            `resource.html?class=${encodeURIComponent(grade)}&subject=${encodeURIComponent(subject)}&resource=notes`;
+        pastQuestionContent.replaceChildren();
+        appendText(pastQuestionContent, "p", "Loading question papers...");
+        pastQuestionBack.focus();
+
+        const requestId = ++activeNoteRequest;
+        const paperPath =
+            `data/past-question-papers/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}/practice-questions.md`;
+        const solutionPath =
+            `data/past-question-papers/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}/solutions.md`;
+        let markdown;
+        try {
+            markdown = await loadMarkdown(paperPath);
+        } catch (error) {
+            if (!(error instanceof Error)) throw error;
+            pastQuestionContent.replaceChildren();
+            appendText(pastQuestionContent, "h2", "Question papers could not be loaded");
+            appendText(pastQuestionContent, "p", error.message);
+            return;
+        }
+
+        if (requestId !== activeNoteRequest) return;
+        if (!markdown) {
+            pastQuestionContent.replaceChildren();
+            appendText(pastQuestionContent, "h2", "Past Question Papers");
+            appendText(pastQuestionContent, "p", `No question papers are available for Class ${grade} ${title} yet.`);
+            return;
+        }
+
+        renderMarkdown(markdown, pastQuestionContent);
+        addSolutionsToggle(pastQuestionContent, requestId, solutionPath);
+    }
+
     document.querySelectorAll("[data-resource-type]").forEach(button => {
-        button.addEventListener("click", () => {
-            const name = resourceNames[button.dataset.resourceType];
-            status.textContent = `${name} for Class ${grade} ${title} are not available yet.`;
+        button.addEventListener("click", async () => {
+            if (button.dataset.resourceType === "notes") {
+                await openNotes();
+                return;
+            }
+            if (button.dataset.resourceType === "past-question-paper") {
+                await openPastQuestions();
+                return;
+            }
+            status.textContent = "This resource is not available yet.";
         });
     });
+
+    if (params.get("resource") === "notes") {
+        void openNotes();
+    } else if (params.get("resource") === "past-question-paper") {
+        void openPastQuestions();
+    }
 })();

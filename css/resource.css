@@ -1,5 +1,16 @@
+.resource-main {
+    padding: 0 0 100px;
+}
+
+.resource-description {
+    margin: 38px 0 0;
+    color: var(--course-muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
 .resource-section {
-    margin: 38px auto 0;
+    margin: 28px auto 0;
     max-width: 900px;
 }
 
@@ -12,7 +23,7 @@
 
 .resource-options {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 14px;
 }
 
@@ -64,6 +75,236 @@
     margin: 18px 0 0;
     color: var(--course-muted);
     font-size: 12px;
+}
+
+.class-notes-viewer {
+    margin-top: 0;
+    min-height: min(810px, 100vh);
+    background: var(--course-paper);
+    color: var(--course-ink);
+    font-family: "DM Sans", sans-serif;
+}
+
+.resource-main.is-notes-open {
+    padding: 0;
+}
+
+.class-notes-viewer .notes-reader-header {
+    border-color: var(--course-line);
+    background: var(--course-paper);
+}
+
+.class-notes-viewer .notes-subjects-link {
+    border-color: var(--course-line);
+    color: var(--course-ink);
+}
+
+.class-notes-viewer .notes-course-title {
+    border-color: var(--course-line);
+}
+
+.class-notes-viewer .notes-course-title > i,
+.class-notes-viewer .notes-course-title span {
+    color: var(--course-accent-dark);
+}
+
+.class-notes-viewer .notes-course-title h1 {
+    color: var(--course-ink);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.class-notes-viewer .notes-question-bank {
+    background: var(--course-accent);
+    color: #17191d;
+}
+
+.class-notes-viewer .notes-reader-layout {
+    grid-template-columns: minmax(250px, 310px) minmax(0, 1fr);
+}
+
+.past-question-reader .past-question-layout {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.class-notes-viewer .notes-chapters {
+    border-color: var(--course-line);
+    background: #eeece6;
+}
+
+.class-notes-viewer .notes-chapters > p {
+    color: var(--course-accent-dark);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .16em;
+}
+
+.class-notes-viewer .notes-chapters button {
+    border-radius: 2px;
+    color: var(--course-ink);
+    font-size: 14px;
+    transition: background .2s, color .2s;
+}
+
+.class-notes-viewer .notes-chapters button:hover {
+    background: rgba(180, 154, 112, .14);
+}
+
+.class-notes-viewer .notes-chapters button.is-active {
+    background: var(--course-ink);
+    color: var(--course-paper);
+}
+
+.class-notes-viewer .notes-reading-pane {
+    background: var(--course-paper);
+}
+
+.class-notes-viewer .notes-content {
+    color: var(--course-ink);
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+.class-notes-viewer .notes-content h2 {
+    color: var(--course-ink);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(26px, 3vw, 36px);
+    font-weight: 500;
+    letter-spacing: -.025em;
+}
+
+.class-notes-viewer .notes-content h3,
+.class-notes-viewer .notes-content h4 {
+    margin: 28px 0 10px;
+    color: var(--course-ink);
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 500;
+}
+
+.class-notes-viewer .notes-content pre {
+    overflow-x: auto;
+    padding: 16px 18px;
+    border: 1px solid var(--course-line);
+    background: rgba(23, 25, 29, .05);
+    font: 13px/1.6 Consolas, "Courier New", monospace;
+}
+
+.class-notes-viewer .notes-content code {
+    padding: 2px 5px;
+    background: rgba(23, 25, 29, .07);
+    font: .9em Consolas, "Courier New", monospace;
+}
+
+.class-notes-viewer .notes-content pre code {
+    padding: 0;
+    background: transparent;
+}
+
+.class-notes-viewer .notes-content blockquote {
+    margin: 18px 0;
+    padding: 5px 18px;
+    border-left: 3px solid var(--course-accent);
+    color: var(--course-muted);
+}
+
+.class-notes-viewer .notes-content strong {
+    color: var(--course-accent-dark);
+}
+
+.class-notes-viewer .notes-solution-toggle {
+    margin-top: 24px;
+    padding: 11px 16px;
+    border: 1px solid var(--course-accent-dark);
+    background: var(--course-accent);
+    color: #17191d;
+    cursor: pointer;
+    font: 700 12px "DM Sans", sans-serif;
+}
+
+.class-notes-viewer .notes-solution-toggle:hover {
+    background: #c6ae87;
+}
+
+.class-notes-viewer .notes-solution-toggle:disabled {
+    cursor: wait;
+    opacity: .7;
+}
+
+.class-notes-viewer .notes-solution-content {
+    margin-top: 18px;
+    padding: 20px;
+    border: 1px solid var(--course-line);
+    background: rgba(180, 154, 112, .08);
+    color: var(--course-ink);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.class-notes-viewer .notes-solution-content h2,
+.class-notes-viewer .notes-solution-content h3,
+.class-notes-viewer .notes-solution-content h4 {
+    color: var(--course-ink);
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 500;
+}
+
+.class-notes-viewer .notes-solution-content[hidden] {
+    display: none;
+}
+
+.class-notes-viewer .notes-chapter-pagination {
+    border-color: var(--course-line);
+}
+
+.class-notes-viewer .notes-chapter-pagination button {
+    border-color: var(--course-line);
+    color: var(--course-ink);
+    font-family: "DM Sans", sans-serif;
+}
+
+.class-notes-viewer .notes-chapter-pagination .notes-next {
+    border-color: var(--course-accent);
+    background: var(--course-accent);
+    color: #17191d;
+}
+
+.class-notes-viewer :focus-visible {
+    outline: 2px solid var(--course-accent-dark);
+    outline-offset: 3px;
+}
+
+.resource-shell[hidden],
+.resource-choice-header[hidden],
+.class-notes-viewer[hidden] {
+    display: none;
+}
+
+@media (max-width: 760px) {
+    .class-notes-viewer .notes-reader-header {
+        flex-wrap: wrap;
+    }
+
+    .class-notes-viewer .notes-course-title {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .class-notes-viewer .notes-course-title h1 {
+        font-size: 18px;
+    }
+
+    .class-notes-viewer .notes-question-bank {
+        font-size: 12px;
+    }
+
+    .class-notes-viewer .notes-reader-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .class-notes-viewer .notes-chapters {
+        background: var(--course-paper);
+    }
 }
 
 @media (max-width: 600px) {

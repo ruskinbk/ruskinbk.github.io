@@ -8,7 +8,16 @@
     const subjectNames = {
         mathematics: "Mathematics",
         science: "Science",
-        computer: "Computer Science"
+        computer: "Computer Science",
+        english: "English",
+        nepali: "Nepali",
+        "social-studies": "Social Studies",
+        "optional-mathematics": "Optional Mathematics",
+        "health-and-physical-education": "Health and Physical Education",
+        management: "Management",
+        humanities: "Humanities",
+        education: "Education",
+        law: "Law"
     };
 
     function escapeHTML(value) {
@@ -25,8 +34,10 @@
     document.title = `Class ${grade} ${title} | RuskinBK`;
     document.getElementById("subject-grade").textContent = `CLASS ${grade}`;
     document.getElementById("subject-title").textContent = title;
-    document.querySelector(".subject-back").href =
+    document.getElementById("book-back-to-resources").href =
         `resource.html?class=${encodeURIComponent(grade)}&subject=${encodeURIComponent(subject)}`;
+    document.getElementById("book-notes-link").href =
+        `resource.html?class=${encodeURIComponent(grade)}&subject=${encodeURIComponent(subject)}&resource=notes`;
 
     const viewer = document.getElementById("pdf-viewer");
     const viewerFrame = document.getElementById("pdf-viewer-frame");

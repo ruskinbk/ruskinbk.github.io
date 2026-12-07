@@ -11,14 +11,21 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body class="courses-page subject-page">
-    <main class="subject-main">
+    <main class="subject-main book-main">
+        <header class="notes-reader-header book-reader-header">
+            <a class="notes-subjects-link" id="book-back-to-resources" href="resource.html?class=6&amp;subject=mathematics">
+                <i class="fas fa-arrow-left" aria-hidden="true"></i> Resources
+            </a>
+            <div class="notes-course-title">
+                <i class="fas fa-book-open" aria-hidden="true"></i>
+                <div><span id="subject-grade">CLASS 6</span><h1 id="subject-title">Mathematics</h1></div>
+            </div>
+            <a class="notes-question-bank book-notes-link" id="book-notes-link" href="resource.html?class=6&amp;subject=mathematics&amp;resource=notes">
+                <i class="fas fa-file-lines" aria-hidden="true"></i> Notes
+            </a>
+        </header>
         <div class="courses-shell subject-shell">
-            <a class="subject-back" href="resource.html?class=6&amp;subject=mathematics"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back to resources</a>
-            <header class="subject-header">
-                <p class="courses-eyebrow" id="subject-grade">CLASS 6</p>
-                <h1 id="subject-title">Mathematics</h1>
-                <p id="subject-description">Book table of contents and chapter PDFs.</p>
-            </header>
+            <p class="book-page-description" id="subject-description">Browse the book chapters and open a PDF.</p>
             <div class="subject-toc-container" id="subject-chapters" aria-live="polite">
                 <p>Loading resources...</p>
             </div>

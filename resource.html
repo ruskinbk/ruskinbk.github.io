@@ -13,15 +13,17 @@
 </head>
 <body class="courses-page subject-page resource-page">
     <main class="subject-main resource-main">
-        <div class="courses-shell subject-shell resource-shell">
-            <a class="subject-back" href="courses.html#explore-classes">
-                <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to courses
+        <header class="notes-reader-header book-reader-header resource-choice-header">
+            <a class="notes-subjects-link" id="resource-back-to-courses" href="courses.html#explore-classes">
+                <i class="fas fa-arrow-left" aria-hidden="true"></i> Courses
             </a>
-            <header class="subject-header">
-                <p class="courses-eyebrow" id="resource-grade">CLASS 6</p>
-                <h1 id="resource-title">Mathematics</h1>
-                <p id="resource-description">Choose a type of learning resource.</p>
-            </header>
+            <div class="notes-course-title">
+                <i class="fas fa-book-open" aria-hidden="true"></i>
+                <div><span id="resource-grade">CLASS 6</span><h1 id="resource-title">Mathematics</h1></div>
+            </div>
+        </header>
+        <div class="courses-shell subject-shell resource-shell">
+            <p class="resource-description" id="resource-description">Choose a type of learning resource.</p>
             <section class="resource-section" aria-labelledby="resource-section-title">
                 <h2 class="resource-section-heading" id="resource-section-title">Choose a resource</h2>
                 <div class="resource-options">
@@ -38,12 +40,7 @@
                     <button class="resource-option" type="button" data-resource-type="past-question-paper">
                         <i class="fas fa-file-circle-question resource-option-icon" aria-hidden="true"></i>
                         <h3>Past Question Papers</h3>
-                        <p>Practise with past examination questions.</p>
-                    </button>
-                    <button class="resource-option" type="button" data-resource-type="solutions">
-                        <i class="fas fa-square-check resource-option-icon" aria-hidden="true"></i>
-                        <h3>Solutions</h3>
-                        <p>Review worked answers and solutions.</p>
+                        <p>Browse questions and review their solutions.</p>
                     </button>
                 </div>
                 <p class="resource-status" id="resource-status" role="status" aria-live="polite">
@@ -51,6 +48,66 @@
                 </p>
             </section>
         </div>
+        <section class="notes-reader class-notes-viewer" id="class-notes-viewer" hidden aria-label="Subject notes">
+            <header class="notes-reader-header">
+                <a class="notes-subjects-link" id="notes-back-to-resources" href="resource.html">
+                    <i class="fas fa-arrow-left" aria-hidden="true"></i> Resources
+                </a>
+                <div class="notes-course-title">
+                    <i class="fas fa-book-open" aria-hidden="true"></i>
+                    <div><span id="notes-reader-grade">CLASS 6</span><h1 id="notes-reader-subject">Mathematics</h1></div>
+                </div>
+                <a class="notes-question-bank" id="notes-question-bank" href="resource.html?class=10&amp;subject=computer&amp;resource=past-question-paper">
+                    <i class="fas fa-clipboard-list" aria-hidden="true"></i> Question Bank
+                </a>
+            </header>
+            <div class="notes-reader-layout">
+                <aside class="notes-chapters" aria-label="Chapters">
+                    <p><i class="fas fa-list" aria-hidden="true"></i> Chapters</p>
+                    <nav id="notes-chapter-list" aria-label="Subject chapters">
+                    </nav>
+                </aside>
+                <article class="notes-reading-pane">
+                    <a class="notes-exercise-link" id="notes-exercise-link" href="#" target="_blank" rel="noopener noreferrer" hidden>
+                        <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Exercise
+                    </a>
+                    <div class="notes-content" id="notes-chapter-content" aria-live="polite">
+                        <h2>Notes</h2>
+                        <p>Select a chapter to view its notes.</p>
+                    </div>
+                    <nav class="notes-chapter-pagination" aria-label="Chapter navigation">
+                        <button type="button" class="notes-previous">
+                            <i class="fas fa-chevron-left" aria-hidden="true"></i><span>Computer Network and Communication</span>
+                        </button>
+                        <button type="button" class="notes-next">
+                            <span>Database Management System</span><i class="fas fa-chevron-right" aria-hidden="true"></i>
+                        </button>
+                    </nav>
+                </article>
+            </div>
+        </section>
+        <section class="notes-reader class-notes-viewer past-question-reader" id="past-question-viewer" hidden aria-label="Past question papers">
+            <header class="notes-reader-header book-reader-header">
+                <a class="notes-subjects-link" id="past-question-back-to-resources" href="resource.html">
+                    <i class="fas fa-arrow-left" aria-hidden="true"></i> Resources
+                </a>
+                <div class="notes-course-title">
+                    <i class="fas fa-file-circle-question" aria-hidden="true"></i>
+                    <div><span id="past-question-grade">CLASS 10</span><h1 id="past-question-subject">Computer Science</h1></div>
+                </div>
+                <a class="notes-question-bank" id="past-question-notes-link" href="resource.html?class=10&amp;subject=computer&amp;resource=notes">
+                    <i class="fas fa-file-lines" aria-hidden="true"></i> Notes
+                </a>
+            </header>
+            <div class="notes-reader-layout past-question-layout">
+                <article class="notes-reading-pane">
+                    <div class="notes-content" id="past-question-content" aria-live="polite">
+                        <h2>Past Question Papers</h2>
+                        <p>Question papers for this subject are being prepared.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
     </main>
     <script src="js/resource.js"></script>
 </body>
