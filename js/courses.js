@@ -6,202 +6,26 @@
 (() => {
     "use strict";
 
-    const schoolClasses = [
-        {
-            grade: 6,
-            description: "Build strong foundations across core subjects.",
-            subjects: [
-                "English", "Nepali", "Mathematics",
-                "Science and Technology", "Social Studies",
-                "Health and Physical Education", "Computer Science"
-            ]
-        },
-        {
-            grade: 7,
-            description: "Develop understanding, skills and confidence.",
-            subjects: [
-                "English", "Nepali", "Mathematics",
-                "Science and Technology", "Social Studies",
-                "Health and Physical Education", "Computer Science"
-            ]
-        },
-        {
-            grade: 8,
-            description: "Strengthen concepts and prepare for the next level.",
-            subjects: [
-                "English", "Nepali", "Mathematics",
-                "Science and Technology", "Social Studies",
-                "Optional Mathematics", 
-                "Health and Physical Education", "Computer Science"
-            ]
-        },
-        {
-            grade: 9,
-            description: "Explore concepts in greater depth and practise regularly.",
-            subjects: [
-                "English", "Nepali", "Mathematics",
-                "Science and Technology", "Social Studies",
-                "Optional Mathematics",
-                "Health and Physical Education", "Computer Science"
-            ]
-        },
-        {
-            grade: 10,
-            description: "Revise key topics and prepare for SEE examinations.",
-            subjects: [
-                "English", "Nepali", "Mathematics",
-                "Science and Technology", "Social Studies",
-                "Optional Mathematics",
-                "Health and Physical Education", "Computer Science"
-            ]
-        }
-    ];
+    const schoolClasses = [6, 7, 8, 9, 10].map(grade => ({ grade }));
+    const seniorClasses = [11, 12].map(grade => ({ grade }));
 
-    const seniorClasses = [
-        {
-            grade: 11,
-            description: "Explore subject resources based on your chosen stream.",
-            subjects: [
-                "Science", "Management", "Humanities",
-                "Education", "Law"
-            ]
-        },
-        {
-            grade: 12,
-            description: "Review advanced topics and prepare for final examinations.",
-            subjects: [
-                "Science", "Management", "Humanities",
-                "Education", "Law"
-            ]
-        }
-    ];
-
-    const subjectSlugs = {
-        "English": "english",
-        "Nepali": "nepali",
-        "Mathematics": "mathematics",
-        "Science and Technology": "science",
-        "Social Studies": "social-studies",
-        "Optional Mathematics": "optional-mathematics",
-        "Computer Science": "computer",
-        "Health and Physical Education": "health-and-physical-education",
-        "Science": "science",
-        "Management": "management",
-        "Humanities": "humanities",
-        "Education": "education",
-        "Law": "law"
-    };
-
-    const subjectIcons = {
-        "English": "fa-language",
-        "Nepali": "fa-book",
-        "Mathematics": "fa-calculator",
-        "Science and Technology": "fa-flask",
-        "Social Studies": "fa-earth-asia",
-        "Optional Mathematics": "fa-square-root-variable",
-        "Computer Science": "fa-laptop-code",
-        "Health and Physical Education": "fa-heart-pulse",
-        "Science": "fa-atom",
-        "Management": "fa-chart-line",
-        "Humanities": "fa-landmark",
-        "Education": "fa-chalkboard-user",
-        "Law": "fa-scale-balanced"
-    };
-
-    function escapeHTML(value) {
-        return String(value).replace(/[&<>"']/g, char => ({
-            "&": "&amp;",
-            "<": "&lt;",
-            ">": "&gt;",
-            '"': "&quot;",
-            "'": "&#039;"
-        }[char]));
-    }
-
-    function renderSubjectChip(grade, subject) {
-        const slug = subjectSlugs[subject] ||
-            subject.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-        return `
-            <a class="course-subject-chip is-available"
-               href="resource.html?class=${grade}&subject=${encodeURIComponent(slug)}">
-                <i class="fas ${
-                    subjectIcons[subject] || "fa-book"
-                }" aria-hidden="true"></i>
-                ${escapeHTML(subject)}
-            </a>
-        `;
-    }
-
-    function renderGradeSelector(items, selectorId, contentId) {
+    function renderGradeSelector(items, selectorId) {
         const selector = document.getElementById(selectorId);
-        const content = document.getElementById(contentId);
+        if (!selector || !items.length) return;
 
-        if (!selector || !content || !items.length) return;
-
-        const titleId = `${selectorId.replace("-grade-selector", "")}-selected-class-title`;
-        content.setAttribute("aria-labelledby", titleId);
         selector.innerHTML = items.map(item => `
-            <button
-                class="grade-selector-option"
-                type="button"
-                aria-label="Class ${item.grade}"
-                aria-pressed="false"
-                data-grade="${item.grade}">
-                ${String(item.grade).padStart(2, "0")}
-            </button>
+            <a class="class-choice-card"
+               aria-label="Class ${item.grade}: view subjects"
+               href="class.html?class=${item.grade}">
+                <strong>Class ${item.grade}</strong>
+                <span class="class-choice-action">View subjects <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
         `).join("");
-
-        function selectClass(grade) {
-            const selectedClass = items.find(item => item.grade === grade);
-            if (!selectedClass) return;
-
-            selector.querySelectorAll(".grade-selector-option").forEach(button => {
-                button.setAttribute(
-                    "aria-pressed",
-                    String(Number(button.dataset.grade) === grade)
-                );
-            });
-
-            const resourceNote = "Course sections are ready. Remaining: upload book PDFs, write notes, and add past question papers and solutions.";
-
-            content.innerHTML = `
-                <div class="grade-subject-heading">
-                    <div>
-                        <p class="grade-subject-eyebrow">SELECTED CLASS</p>
-                        <h4 id="${titleId}">Class ${selectedClass.grade}</h4>
-                    </div>
-                    <span class="grade-subject-count">${selectedClass.subjects.length} subjects</span>
-                </div>
-                <p class="grade-subject-description">${escapeHTML(selectedClass.description)}</p>
-                <div class="course-subject-list">
-                    ${selectedClass.subjects
-                        .map(subject => renderSubjectChip(selectedClass.grade, subject))
-                        .join("")}
-                </div>
-                <p class="course-resource-note">${escapeHTML(resourceNote)}</p>
-            `;
-        }
-
-        selector.addEventListener("click", event => {
-            const button = event.target.closest(".grade-selector-option");
-            if (!button || !selector.contains(button)) return;
-            selectClass(Number(button.dataset.grade));
-        });
-
-        selectClass(items[0].grade);
     }
 
-    renderGradeSelector(
-        schoolClasses,
-        "school-grade-selector",
-        "school-subject-content"
-    );
+    renderGradeSelector(schoolClasses, "school-grade-selector");
 
-    renderGradeSelector(
-        seniorClasses,
-        "senior-grade-selector",
-        "senior-subject-content"
-    );
+    renderGradeSelector(seniorClasses, "senior-grade-selector");
 
     // Automatically update copyright year.
     const year = document.getElementById("courses-year");

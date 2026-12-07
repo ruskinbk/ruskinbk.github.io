@@ -29,6 +29,8 @@
     document.getElementById("resource-title").textContent = title;
     document.getElementById("resource-description").textContent =
         `Choose a type of ${title.toLowerCase()} learning resource.`;
+    document.getElementById("resource-back-to-courses").href =
+        `class.html?class=${encodeURIComponent(grade)}`;
     document.getElementById("resource-book-link").href =
         `subject.html?class=${encodeURIComponent(grade)}&subject=${encodeURIComponent(subject)}`;
 
