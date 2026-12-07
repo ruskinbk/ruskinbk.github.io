@@ -20,6 +20,7 @@
     };
     const title = subjectNames[subject] || subject;
     const isClassTenComputer = grade === "10" && subject === "computer";
+    const isClassEightComputer = grade === "8" && subject === "computer";
     const isClassTenEnglish = grade === "10" && subject === "english";
     const isClassTenNepali = grade === "10" && subject === "nepali";
     const isClassNineNepali = grade === "9" && subject === "nepali";
@@ -51,6 +52,7 @@
     const pastQuestionGrade = pastQuestionViewer.querySelector("#past-question-grade");
     const pastQuestionSubject = pastQuestionViewer.querySelector("#past-question-subject");
     const pastQuestionContent = pastQuestionViewer.querySelector("#past-question-content");
+    const questionPaperList = pastQuestionViewer.querySelector("#question-paper-list");
     const pastQuestionBack = pastQuestionViewer.querySelector("#past-question-back-to-resources");
     const pastQuestionNotesLink = pastQuestionViewer.querySelector("#past-question-notes-link");
     const classTenComputerChapters = [
@@ -59,6 +61,27 @@
         { id: "multimedia", title: "Multimedia", notesPath: notesFilePath("multimedia") },
         { id: "python", title: "Programming in Python", notesPath: notesFilePath("python") },
         { id: "ai", title: "AI and Contemporary Technologies", notesPath: notesFilePath("ai") }
+    ];
+    const classEightComputerChapters = [
+        { id: "1fundamentals", title: "Computer Fundamentals" },
+        { id: "2history", title: "History of Computer" },
+        { id: "3generation", title: "Generation of Computer" },
+        { id: "4classification", title: "Classification of Computer" },
+        { id: "5hardware_software", title: "Computer Hardware And Software" },
+        { id: "6os", title: "Operating System" },
+        { id: "7word", title: "Microsoft Word" },
+        { id: "8excel", title: "Microsoft Excel" },
+        { id: "9ppt", title: "Microsoft PowerPoint" },
+        { id: "10html", title: "HTML" },
+        { id: "11ict", title: "Cyber Law, Ethics and ICT" },
+        { id: "12virus", title: "Computer Virus" },
+        { id: "13network", title: "Computer Network" },
+        { id: "14numbersys", title: "Number System" },
+        { id: "15photoshop", title: "Adobe Photoshop" },
+        { id: "16multimedia", title: "Multimedia" },
+        { id: "17proglang", title: "Programming Language" },
+        { id: "18progtools", title: "Programming Tools & Techniques" },
+        { id: "19qbasic", title: "QBASIC Programming Language" }
     ];
     const classTenNepaliChapters = [
         { id: "1ujyalo_yatra", title: "उज्यालो यात्रा" },
@@ -139,6 +162,12 @@
     }
 
     async function loadNoteChapters() {
+        if (isClassEightComputer) {
+            return classEightComputerChapters.map(chapter => ({
+                ...chapter,
+                notesPath: notesFilePath(chapter.id)
+            }));
+        }
         if (isClassTenComputer) return classTenComputerChapters;
         if (isClassTenEnglish) return classTenEnglishChapters;
         if (isClassTenNepali) {
@@ -617,6 +646,59 @@
         }
     }
 
+    function getQuestionPapers() {
+        if (["6", "7", "8", "9"].includes(grade) && subject === "computer") {
+            return [
+                { id: "pabson_firstterm", title: "PABSON First Terminal Examination" },
+                { id: "pabson_secterm", title: "PABSON Second Terminal Examination" },
+                { id: "pabson_thirdterm", title: "PABSON Third Terminal Examination" },
+                { id: "pabson_finalterm", title: "PABSON Final Terminal Examination" }
+            ];
+        }
+        if (grade === "10" && subject === "computer") {
+            return [
+                { id: "practice-questions", title: "Practice Question Bank", solutionsId: "solutions" }
+            ];
+        }
+        return [];
+    }
+
+    async function showQuestionPaper(paper, button) {
+        questionPaperList.querySelectorAll("button").forEach(item => {
+            const selected = item === button;
+            item.classList.toggle("is-active", selected);
+            item.setAttribute("aria-pressed", String(selected));
+        });
+        const requestId = ++activeNoteRequest;
+        pastQuestionContent.replaceChildren();
+        appendText(pastQuestionContent, "p", "Loading question paper...");
+        const paperPath =
+            `data/past-question-papers/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}/${encodeURIComponent(paper.id)}.md`;
+
+        try {
+            const markdown = await loadMarkdown(paperPath);
+            if (requestId !== activeNoteRequest) return;
+            pastQuestionContent.replaceChildren();
+            if (!markdown) {
+                appendText(pastQuestionContent, "h2", paper.title);
+                appendText(pastQuestionContent, "p", "This question paper could not be found.");
+                return;
+            }
+
+            renderMarkdown(markdown, pastQuestionContent);
+            if (paper.solutionsId) {
+                const solutionPath =
+                    `data/past-question-papers/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}/${encodeURIComponent(paper.solutionsId)}.md`;
+                addSolutionsToggle(pastQuestionContent, requestId, solutionPath);
+            }
+        } catch (error) {
+            if (!(error instanceof Error) || requestId !== activeNoteRequest) return;
+            pastQuestionContent.replaceChildren();
+            appendText(pastQuestionContent, "h2", "Question paper could not be loaded");
+            appendText(pastQuestionContent, "p", error.message);
+        }
+    }
+
     async function openPastQuestions() {
         resourceShell.hidden = true;
         resourceChoiceHeader.hidden = true;
@@ -631,36 +713,27 @@
             `resource.html?class=${encodeURIComponent(grade)}&subject=${encodeURIComponent(subject)}`;
         pastQuestionNotesLink.href =
             `resource.html?class=${encodeURIComponent(grade)}&subject=${encodeURIComponent(subject)}&resource=notes`;
+        questionPaperList.replaceChildren();
         pastQuestionContent.replaceChildren();
-        appendText(pastQuestionContent, "p", "Loading question papers...");
         pastQuestionBack.focus();
 
-        const requestId = ++activeNoteRequest;
-        const paperPath =
-            `data/past-question-papers/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}/practice-questions.md`;
-        const solutionPath =
-            `data/past-question-papers/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}/solutions.md`;
-        let markdown;
-        try {
-            markdown = await loadMarkdown(paperPath);
-        } catch (error) {
-            if (!(error instanceof Error)) throw error;
-            pastQuestionContent.replaceChildren();
-            appendText(pastQuestionContent, "h2", "Question papers could not be loaded");
-            appendText(pastQuestionContent, "p", error.message);
-            return;
-        }
-
-        if (requestId !== activeNoteRequest) return;
-        if (!markdown) {
-            pastQuestionContent.replaceChildren();
+        const papers = getQuestionPapers();
+        if (!papers.length) {
             appendText(pastQuestionContent, "h2", "Past Question Papers");
             appendText(pastQuestionContent, "p", `No question papers are available for Class ${grade} ${title} yet.`);
             return;
         }
 
-        renderMarkdown(markdown, pastQuestionContent);
-        addSolutionsToggle(pastQuestionContent, requestId, solutionPath);
+        papers.forEach((paper, index) => {
+            const button = document.createElement("button");
+            button.type = "button";
+            button.className = "question-paper-option";
+            button.textContent = paper.title;
+            button.setAttribute("aria-pressed", "false");
+            button.addEventListener("click", () => void showQuestionPaper(paper, button));
+            questionPaperList.appendChild(button);
+            if (index === 0) void showQuestionPaper(paper, button);
+        });
     }
 
     document.querySelectorAll("[data-resource-type]").forEach(button => {

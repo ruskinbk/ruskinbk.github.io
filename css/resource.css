@@ -124,8 +124,47 @@
     grid-template-columns: minmax(250px, 310px) minmax(0, 1fr);
 }
 
-.past-question-reader .past-question-layout {
-    grid-template-columns: minmax(0, 1fr);
+.question-paper-list {
+    display: grid;
+    gap: 2px;
+    margin: 0;
+}
+
+.question-paper-option {
+    display: block;
+    width: 100%;
+    min-height: 0;
+    padding: 13px 15px;
+    border: 0;
+    border-radius: 2px;
+    background: transparent;
+    color: var(--course-ink);
+    cursor: pointer;
+    font: 400 14px/1.5 "DM Sans", sans-serif;
+    text-align: left;
+    transition: color .2s, background .2s;
+}
+
+.question-paper-option:hover {
+    background: rgba(180, 154, 112, .14);
+}
+
+.question-paper-option.is-active::before {
+    width: 6px;
+    height: 6px;
+    margin-right: 9px;
+    border-radius: 50%;
+    background: var(--course-accent-dark);
+    content: "";
+}
+
+.question-paper-option.is-active {
+    background: var(--course-ink);
+    color: var(--course-paper);
+}
+
+.past-question-reader .notes-chapters {
+    padding-top: 20px;
 }
 
 .class-notes-viewer .notes-chapters {
@@ -304,6 +343,13 @@
 
     .class-notes-viewer .notes-chapters {
         background: var(--course-paper);
+    }
+
+    .past-question-reader .question-paper-option {
+        width: max-content;
+        flex: 0 0 auto;
+        border: 1px solid var(--course-line);
+        border-radius: 24px;
     }
 }
 
