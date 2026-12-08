@@ -418,7 +418,9 @@ if (contactForm) {
 
         const name = document.getElementById('name').value;
         const email = document.getElementById('email').value;
+        const phone = document.getElementById('phone').value;
         const service = document.getElementById('service').value;
+        const budget = document.getElementById('budget').value;
         const otherService = document.getElementById('other-service').value;
         const message = document.getElementById('message').value;
 
@@ -429,22 +431,24 @@ if (contactForm) {
             // Create mailto link with all fields
             const emailBody = `Name: ${name}
 Email: ${email}
+Phone: ${phone || 'Not provided'}
 Service Interested In: ${selectedService}
+Budget: ${budget || 'Not provided'}
 
 Project Details:
 ${message}`;
 
-            const mailtoLink = `mailto:ruskinnnbk@gmail.com?subject=New Project Inquiry from ${encodeURIComponent(name)}&body=${encodeURIComponent(emailBody)}`;
+            const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=ruskinnnbk%40gmail.com&su=${encodeURIComponent(`New Project Inquiry from ${name}`)}&body=${encodeURIComponent(emailBody)}`;
 
-            // Open email client
-            window.location.href = mailtoLink;
+            // Open Gmail with a ready-to-send draft
+            window.open(gmailComposeUrl, '_blank', 'noopener');
 
             // Reset form
             contactForm.reset();
             updateOtherServiceVisibility();
 
             // Show success message
-            showNotification('Thank you! Opening your email client...');
+            showNotification('Gmail is opening with your message ready to send.');
         } else {
             showNotification('Please fill in all fields', 'error');
         }
