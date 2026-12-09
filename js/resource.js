@@ -378,18 +378,34 @@
                 continue;
             }
 
-            const heading = line.match(/^(#{1,3})\s*(.+)$/);
+            const heading = line.match(/^(#{1,5})\s*(.+)$/);
+            const numberedHeading = line.match(/^(\d+)\.\s+([A-Z][A-Z &]+)$/);
             const listItem = line.match(/^([ \t]*)([-*]|\d+\.)\s+(.+)$/);
             const quote = line.match(/^>\s?(.*)$/);
 
             if (!line.trim()) {
                 flushParagraph();
-                closeList();
+                const nextListItem = (lines[lineIndex + 1] || "").match(/^([ \t]*)([-*]|\d+\.)\s+(.+)$/);
+                const nextIndent = nextListItem
+                    ? nextListItem[1].replace(/\t/g, "    ").length
+                    : -1;
+                const nextType = nextListItem && (/^\d/.test(nextListItem[2]) ? "ol" : "ul");
+                const continuesList = nextListItem && listStack.some(entry =>
+                    entry.indent === nextIndent && entry.type === nextType
+                );
+                if (!continuesList) closeList();
             } else if (heading) {
                 flushParagraph();
                 closeList();
-                const element = document.createElement(`h${heading[1].length + 1}`);
+                const headingLevel = Math.min(heading[1].length + 1, 6);
+                const element = document.createElement(`h${headingLevel}`);
                 appendInlineMarkdown(element, heading[2]);
+                fragment.appendChild(element);
+            } else if (numberedHeading) {
+                flushParagraph();
+                closeList();
+                const element = document.createElement("h4");
+                element.textContent = `${numberedHeading[1]}. ${numberedHeading[2].trim()}`;
                 fragment.appendChild(element);
             } else if (listItem) {
                 flushParagraph();

@@ -1982,6 +1982,64 @@ h1, h2, h3, h4, h5, h6 {
     background-color: var(--light-bg);
 }
 
+.courses-preview {
+    padding: 64px 0;
+    text-align: center;
+}
+
+.courses-preview h2 {
+    margin-bottom: 0.75rem;
+}
+
+.courses-preview .section-intro {
+    margin: 0 0 1.5rem;
+}
+
+.courses-preview-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin: 0 auto 1.75rem;
+    max-width: 900px;
+}
+
+.courses-preview-card {
+    display: flex;
+    min-height: 94px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 1rem;
+    border: 1px solid rgba(212, 160, 23, 0.25);
+    border-radius: 10px;
+    background: var(--card-bg);
+    color: var(--text-light);
+    text-align: left;
+    text-decoration: none;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.courses-preview-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--primary-color);
+}
+
+.courses-preview-card strong {
+    font-size: 1.1rem;
+}
+
+.courses-preview-card span {
+    color: var(--text-muted);
+    font-size: 0.72rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+    .courses-preview-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 .skills-section h2 {
     font-size: 2.5rem;
     text-align: center;
