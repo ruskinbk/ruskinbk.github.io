@@ -1,40 +1,40 @@
 # Operating System
-- It is the master control program tha manages the resources of the computer system and its overall operations.
+- It is the master control program that manages the resources of the computer system and its overall operations.
 - It acts as an interface between the hardware and the user or an application program.
+- Exaples: MS-DOS, Microsoft Windows, Mac OS, Linux.
 - Functions:
-    - It creates user interface in which we can interact.
+    - It creates user interface where we can interact.
     - It loads programs into computer's memory
     - It manages the data stored on the secondary memory.
 
 ## Types of Operating System
 
 - Real-Time Operating System (RTOS)
-    - It guarantees responses to events within strict, predictable time limits.
-    - Uses: Robotics, aircraft and automotive control, medical devices, and industrial automation.
-    - Examples: VxWorks, QNX, FreeRTOS.
+    - It is designed to handle events as they occur in real-time.
+    - Uses: Robotics, aircraft and automotive control, military and government uses.
+    - Examples: VxWorks, FreeRTOS.
 
 - Single-User, Single-Tasking OS
-    - It lets one person run only one program or task at a time.
-    - Uses: Simple, dedicated hardware and older personal computers with limited memory.
-    - Examples: MS-DOS, older calculators, basic embedded controllers.
+    - It allows only one user to run only one program or task at a time.
+    - Examples: MS-DOS and PC-DOS.
 
 - Single-User, Multi-Tasking OS
-    - It lets one user run several programs at once by quickly switching CPU time between them.
-    - Uses: Everyday laptops, desktops, and workstations.
+    - It lets one user run several programs at once by quickly switching CPU.
+    - Uses: laptops, desktops, and workstation
     - Examples: Windows, macOS, desktop Linux.
 
 - Multi-User OS
-    - It allows many users to access the same system and its resources at the same time, separating each user's files, permissions, and processes.
+    - It allows multiple users to access the same system and its resources at the same time.
     - Uses: Servers, mainframes, university systems, and enterprise networks.
-    - Examples: Linux server editions, Unix.
+    - Examples: Unix and Linux.
 
 - Distributed OS
-    - It connects multiple independent computers over a network so they share resources and act like a single system.
-    - Uses: Cloud computing, large data centers, and high-availability clusters.
-    - Examples: Cluster and distributed management layers used in cloud platforms (such as Kubernetes-based environments).
+    - It connects multiple computers over a network so they share resources and act like a single system.
+    - Uses: Cloud computing, large data centers.
+    - Examples: Cluster.
 
 - Mobile OS
-    - It is built for portable devices with touchscreens, cellular/wireless radios, app stores, and strict battery management.
+    - It is built for portable devices with touchscreens, and strict battery management.
     - Uses: Smartphones and tablets.
     -Examples: Android, iOS.
 
@@ -59,3 +59,4 @@
     - Available for general availability on July 29, 2015.
 - Windows 11:
     - Available for general availability on October 5, 2021.
+    - Examples: Android, iOS.
