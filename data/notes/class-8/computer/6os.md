@@ -37,3 +37,25 @@
     - It is built for portable devices with touchscreens, cellular/wireless radios, app stores, and strict battery management.
     - Uses: Smartphones and tablets.
     -Examples: Android, iOS.
+
+## Some examples of Operating System
+- MS-DOS: 
+    - Developed by Microsoft.
+    - Used by IBM PC and IBM Compatible till mid 1990.
+- Microsoft Windows XP:
+    - XP stands fo experience.
+    - Developed by Microsoft for general-purpose computers.
+    - Released on October 25,2001.
+- Microsoft Windows Vista:
+    - A line of graphical OS developed by Microsoft.
+    - Released on January 30, 2007
+- Windows 7:
+    - Developed by Microsoft.
+    - Manufacturing on July 22, 2009, and available for retail world-wide on October 22, 2009.
+- Windows 8:
+    - Developed by Microsoft.
+    - Manufacturing on August 1, 2012, and available for general availability on October 26, 2012.
+- Windows 10: 
+    - Available for general availability on July 29, 2015.
+- Windows 11:
+    - Available for general availability on October 5, 2021.

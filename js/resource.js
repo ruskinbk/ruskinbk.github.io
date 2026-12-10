@@ -483,19 +483,19 @@
         try {
             response = await fetch(path);
         } catch {
-            throw new Error("The notes file could not be loaded. Check your connection and try again.");
+            throw new Error("The Markdown file could not be loaded. Check your connection and try again.");
         }
 
         if (response.status === 404) return null;
         if (!response.ok) {
-            throw new Error(`The notes file could not be loaded (HTTP ${response.status}).`);
+            throw new Error(`The Markdown file could not be loaded (HTTP ${response.status}).`);
         }
 
         let markdown;
         try {
             markdown = await response.text();
         } catch {
-            throw new Error("The notes file could not be read. Please try again later.");
+            throw new Error("The Markdown file could not be read. Please try again later.");
         }
 
         return markdown.trim() ? markdown : null;
@@ -633,31 +633,64 @@
             chapters[(currentChapter + 1) % chapters.length].title;
     }
 
-    async function openNotes() {
+    async function openNotes(resourceType = "notes") {
+        const isActivities = resourceType === "classroom-activities";
+        const resourceName = isActivities ? "Classroom Activities" : "Notes";
         resourceShell.hidden = true;
         resourceChoiceHeader.hidden = true;
         pastQuestionViewer.hidden = true;
         notesViewer.hidden = false;
         resourceMain?.classList.add("is-notes-open");
-        document.title = `Class ${grade} ${title} Notes | RuskinBK`;
-        notesViewer.setAttribute("aria-label", `Class ${grade} ${title} notes`);
+        document.title = `Class ${grade} ${title} ${resourceName} | RuskinBK`;
+        notesViewer.setAttribute("aria-label", `Class ${grade} ${title} ${resourceName.toLowerCase()}`);
         notesGrade.textContent = grade === "10" ? "SEE Class 10" : `Class ${grade}`;
         notesSubject.textContent = title;
+        notesViewer.classList.toggle("is-classroom-activities", isActivities);
+        notesViewer.querySelector(".notes-chapters > p").innerHTML = isActivities
+            ? '<i class="fas fa-list" aria-hidden="true"></i> Activities &amp; Projects'
+            : '<i class="fas fa-list" aria-hidden="true"></i> Chapters';
+        notesContent.replaceChildren();
+        appendText(notesContent, "p", `Loading ${resourceName.toLowerCase()} chapter list...`);
         document.getElementById("notes-back-to-resources").href =
             `resource.html?class=${encodeURIComponent(grade)}&subject=${encodeURIComponent(subject)}`;
         notesQuestionBank.href =
             `resource.html?class=${encodeURIComponent(grade)}&subject=${encodeURIComponent(subject)}&resource=past-question-paper`;
-        notesContent.replaceChildren();
-        appendText(notesContent, "p", "Loading chapter list...");
+        notesQuestionBank.innerHTML = '<i class="fas fa-clipboard-list" aria-hidden="true"></i> Question Bank';
         notesViewer.querySelector("#notes-back-to-resources").focus();
 
+        if (isActivities) {
+            notesChapterList.replaceChildren();
+            notesExerciseLink.hidden = true;
+            notesViewer.querySelector(".notes-chapter-pagination").hidden = true;
+            const requestId = ++activeNoteRequest;
+            const activityPath = `data/classroom-activities/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}.md`;
+            try {
+                const markdown = await loadMarkdown(activityPath);
+                if (requestId !== activeNoteRequest) return;
+                notesContent.replaceChildren();
+                if (markdown) {
+                    renderMarkdown(markdown);
+                } else {
+                    appendText(notesContent, "h2", "Classroom Activities");
+                    appendText(notesContent, "p", `Classroom activities and projects for Class ${grade} ${title} are being prepared. Please check back soon.`);
+                }
+            } catch (error) {
+                if (!(error instanceof Error) || requestId !== activeNoteRequest) return;
+                notesContent.replaceChildren();
+                appendText(notesContent, "h2", "Classroom Activities could not be loaded");
+                appendText(notesContent, "p", error.message);
+            }
+            return;
+        }
+
+        notesViewer.querySelector(".notes-chapter-pagination").hidden = false;
         try {
             initializeChapterNavigation(await loadNoteChapters());
         } catch (error) {
             if (!(error instanceof Error)) throw error;
             notesChapterList.replaceChildren();
             notesContent.replaceChildren();
-            appendText(notesContent, "h2", "Notes could not be loaded");
+            appendText(notesContent, "h2", `${resourceName} could not be loaded`);
             appendText(notesContent, "p", error.message);
         }
     }
@@ -758,6 +791,10 @@
                 await openNotes();
                 return;
             }
+            if (button.dataset.resourceType === "classroom-activities") {
+                await openNotes("classroom-activities");
+                return;
+            }
             if (button.dataset.resourceType === "past-question-paper") {
                 await openPastQuestions();
                 return;
@@ -768,6 +805,8 @@
 
     if (params.get("resource") === "notes") {
         void openNotes();
+    } else if (params.get("resource") === "classroom-activities") {
+        void openNotes("classroom-activities");
     } else if (params.get("resource") === "past-question-paper") {
         void openPastQuestions();
     }

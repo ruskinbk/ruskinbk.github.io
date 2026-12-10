@@ -5,8 +5,8 @@
         6: ["English", "Nepali", "Mathematics", "Science and Technology", "Social Studies", "Health and Physical Education", "Computer Science"],
         7: ["English", "Nepali", "Mathematics", "Science and Technology", "Social Studies", "Health and Physical Education", "Computer Science"],
         8: ["English", "Nepali", "Mathematics", "Science and Technology", "Social Studies", "Optional Mathematics", "Health and Physical Education", "Computer Science"],
-        9: ["English", "Nepali", "Mathematics", "Science and Technology", "Social Studies", "Optional Mathematics", "Health and Physical Education", "Computer Science"],
-        10: ["English", "Nepali", "Mathematics", "Science and Technology", "Social Studies", "Optional Mathematics", "Health and Physical Education", "Computer Science"],
+        9: ["English", "Nepali", "Mathematics", "Science and Technology", "Social Studies", "Optional Mathematics", "Computer Science"],
+        10: ["English", "Nepali", "Mathematics", "Science and Technology", "Social Studies", "Optional Mathematics", "Computer Science"],
         11: ["Science", "Management", "Humanities", "Education", "Law"],
         12: ["Science", "Management", "Humanities", "Education", "Law"]
     };
@@ -58,7 +58,7 @@
     document.title = `Class ${grade} Subjects | RuskinBK`;
     gradeLabel.textContent = `CLASS ${grade}`;
     heading.textContent = "Subjects";
-    description.textContent = "Choose a subject to browse its books, notes, and question papers.";
+    description.textContent = "Choose a subject to browse its books, notes, classroom activities, projects, and question papers.";
     list.innerHTML = subjects.map(subject => `
         <a class="class-subject-card" aria-label="${subject}: view available resources" href="resource.html?class=${grade}&subject=${encodeURIComponent(subjectSlugs[subject])}">
             <span class="class-subject-card-top">

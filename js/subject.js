@@ -39,37 +39,50 @@
     document.getElementById("book-notes-link").href =
         `resource.html?class=${encodeURIComponent(grade)}&subject=${encodeURIComponent(subject)}&resource=notes`;
 
-    const viewer = document.getElementById("pdf-viewer");
+    const viewer = document.getElementById("book-pdf-panel");
     const viewerFrame = document.getElementById("pdf-viewer-frame");
     const viewerTitle = document.getElementById("pdf-viewer-title");
     const closeViewerButton = document.getElementById("pdf-viewer-close");
-    let previousFocus = null;
-
+    const fullscreenViewerButton = document.getElementById("pdf-viewer-fullscreen");
     function openPdfViewer(url, chapterTitle) {
-        previousFocus = document.activeElement;
         viewerFrame.src = url;
         viewerTitle.textContent = `${title} - ${chapterTitle}`;
-        viewer.classList.add("is-open");
-        viewer.setAttribute("aria-hidden", "false");
-        document.body.classList.add("pdf-viewer-active");
-        closeViewerButton.focus();
+        viewer.hidden = false;
+        viewer.scrollIntoView({ behavior: "smooth", block: "start" });
     }
 
-    function closePdfViewer() {
-        viewer.classList.remove("is-open");
-        viewer.setAttribute("aria-hidden", "true");
-        document.body.classList.remove("pdf-viewer-active");
+    async function closePdfViewer() {
+        if (document.fullscreenElement === viewer) {
+            await document.exitFullscreen().catch(() => {});
+        }
+        viewer.hidden = true;
         viewerFrame.removeAttribute("src");
-        if (previousFocus) previousFocus.focus();
     }
 
     closeViewerButton.addEventListener("click", closePdfViewer);
 
-    document.addEventListener("keydown", event => {
-        if (event.key === "Escape" && viewer.classList.contains("is-open")) {
-            closePdfViewer();
+    function updateFullscreenButton() {
+        const isFullscreen = document.fullscreenElement === viewer;
+        fullscreenViewerButton.innerHTML = isFullscreen
+            ? '<i class="fas fa-compress" aria-hidden="true"></i> Exit fullscreen'
+            : '<i class="fas fa-expand" aria-hidden="true"></i> Fullscreen';
+        fullscreenViewerButton.setAttribute("aria-label", isFullscreen ? "Exit PDF fullscreen" : "View PDF fullscreen");
+    }
+
+    fullscreenViewerButton.addEventListener("click", async () => {
+        try {
+            if (document.fullscreenElement === viewer) {
+                await document.exitFullscreen();
+            } else if (viewer.requestFullscreen) {
+                await viewer.requestFullscreen();
+            }
+        } catch (error) {
+            // Fullscreen can be unavailable when the browser or device blocks the request.
         }
+        updateFullscreenButton();
     });
+
+    document.addEventListener("fullscreenchange", updateFullscreenButton);
 
     document.addEventListener("click", event => {
         const link = event.target.closest("[data-pdf-url]");

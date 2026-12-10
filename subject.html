@@ -29,22 +29,22 @@
             <div class="subject-toc-container" id="subject-chapters" aria-live="polite">
                 <p>Loading resources...</p>
             </div>
+            <section class="book-pdf-panel" id="book-pdf-panel" aria-label="Book PDF preview" hidden>
+                <div class="book-pdf-heading">
+                    <h2 id="pdf-viewer-title">Select a chapter to preview its PDF</h2>
+                    <div class="book-pdf-actions">
+                        <button class="book-pdf-fullscreen" id="pdf-viewer-fullscreen" type="button" aria-label="View PDF fullscreen">
+                            <i class="fas fa-expand" aria-hidden="true"></i> Fullscreen
+                        </button>
+                        <button class="book-pdf-close" id="pdf-viewer-close" type="button" aria-label="Close PDF preview">
+                            <i class="fas fa-xmark" aria-hidden="true"></i> Close
+                        </button>
+                    </div>
+                </div>
+                <iframe class="pdf-viewer-frame" id="pdf-viewer-frame" title="Book PDF preview" loading="lazy"></iframe>
+            </section>
         </div>
     </main>
-    <div class="pdf-viewer" id="pdf-viewer" role="dialog" aria-modal="true" aria-label="PDF viewer" aria-hidden="true">
-        <div class="pdf-viewer-bar">
-            <div class="pdf-viewer-brand">
-                <a class="pdf-viewer-home" href="index.html#home" aria-label="RuskinBK home">
-                    <img class="pdf-viewer-logo" src="assets/images/favicon.png?v=2" alt="">
-                </a>
-                <div class="pdf-viewer-title" id="pdf-viewer-title">Document</div>
-            </div>
-            <button class="pdf-viewer-close" id="pdf-viewer-close" type="button" aria-label="Close PDF viewer">
-                <i class="fas fa-xmark" aria-hidden="true"></i>
-            </button>
-        </div>
-        <iframe class="pdf-viewer-frame" id="pdf-viewer-frame" title="PDF document" loading="eager"></iframe>
-    </div>
     <script src="js/subject.js"></script>
 </body>
 </html>
