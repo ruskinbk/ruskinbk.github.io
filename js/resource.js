@@ -24,6 +24,8 @@
     const isClassTenEnglish = grade === "10" && subject === "english";
     const isClassTenNepali = grade === "10" && subject === "nepali";
     const isClassNineNepali = grade === "9" && subject === "nepali";
+    const isClassNineComputer = grade === "9" && subject === "computer";
+    const isClassEightMathematics = grade === "8" && subject === "mathematics";
 
     document.title = `Class ${grade} ${title} Resources | RuskinBK`;
     document.getElementById("resource-grade").textContent = `CLASS ${grade}`;
@@ -82,6 +84,15 @@
         { id: "17proglang", title: "Programming Language" },
         { id: "18progtools", title: "Programming Tools & Techniques" },
         { id: "19qbasic", title: "QBASIC Programming Language" }
+    ];
+    const classNineComputerChapters = [
+        { id: "1computersystem", title: "Computer System" },
+        { id: "2numsystem", title: "Number System" },
+        { id: "3blockprog", title: "Block Programming" },
+        { id: "4webtech", title: "Web Technology" },
+        { id: "5internet", title: "Internet and Social Media" },
+        { id: "6cybersec", title: "Cyber Security and Digital Citizenship" },
+        { id: "7progpython", title: "Concept of Programming" }
     ];
     const classTenNepaliChapters = [
         { id: "1ujyalo_yatra", title: "उज्यालो यात्रा" },
@@ -162,6 +173,19 @@
     }
 
     async function loadNoteChapters() {
+        if (isClassEightMathematics) {
+            return [{
+                id: "formula",
+                title: "Mathematics Formula Sheet",
+                notesPath: "data/notes/class-8/math/formula.md"
+            }];
+        }
+        if (isClassNineComputer) {
+            return classNineComputerChapters.map(chapter => ({
+                ...chapter,
+                notesPath: notesFilePath(chapter.id)
+            }));
+        }
         if (isClassEightComputer) {
             return classEightComputerChapters.map(chapter => ({
                 ...chapter,
@@ -234,7 +258,7 @@
     }
 
     function appendInlineMarkdown(parent, text) {
-        const pattern = /(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g;
+        const pattern = /!?\[[^\]]*\]\((?:<[^>]+>|[^)\s]+)(?:\s+["'][^"']*["'])?\)|\[[^\]]+\]\((?:<[^>]+>|[^)\s]+)(?:\s+["'][^"']*["'])?\)|`[^`]+`|\*\*[^*]+\*\*|__[^_]+__|~~[^~]+~~|\*[^*\n]+\*|_[^_\n]+_/g;
         let lastIndex = 0;
 
         for (const match of text.matchAll(pattern)) {
@@ -243,11 +267,55 @@
             }
 
             const token = match[0];
-            const isBold = token.startsWith("**");
-            const isCode = token.startsWith("`");
-            const element = document.createElement(isBold ? "strong" : isCode ? "code" : "em");
-            element.textContent = token.slice(isBold ? 2 : 1, isBold ? -2 : -1);
-            parent.appendChild(element);
+            const link = token.match(/^(!?)\[([^\]]*)\]\((<[^>]+>|[^)\s]+)(?:\s+["']([^"']*)["'])?\)$/);
+            if (link) {
+                const destination = link[3].replace(/^<|>$/g, "");
+                let safeDestination = false;
+                try {
+                    const parsedUrl = new URL(destination, window.location.href);
+                    safeDestination = ["http:", "https:", "mailto:", "tel:"].includes(parsedUrl.protocol);
+                } catch {
+                    safeDestination = false;
+                }
+
+                if (safeDestination && link[1]) {
+                    const image = document.createElement("img");
+                    image.src = destination;
+                    image.alt = link[2];
+                    if (link[4]) image.title = link[4];
+                    parent.appendChild(image);
+                } else if (safeDestination) {
+                    const anchor = document.createElement("a");
+                    anchor.href = destination;
+                    anchor.textContent = link[2];
+                    if (link[4]) anchor.title = link[4];
+                    if (/^https?:/i.test(destination)) {
+                        anchor.target = "_blank";
+                        anchor.rel = "noopener noreferrer";
+                    }
+                    parent.appendChild(anchor);
+                } else {
+                    parent.appendChild(document.createTextNode(token));
+                }
+            } else {
+                let element;
+                let value;
+                if (token.startsWith("**") || token.startsWith("__")) {
+                    element = document.createElement("strong");
+                    value = token.slice(2, -2);
+                } else if (token.startsWith("~~")) {
+                    element = document.createElement("del");
+                    value = token.slice(2, -2);
+                } else if (token.startsWith("`")) {
+                    element = document.createElement("code");
+                    value = token.slice(1, -1);
+                } else {
+                    element = document.createElement("em");
+                    value = token.slice(1, -1);
+                }
+                element.textContent = value;
+                parent.appendChild(element);
+            }
             lastIndex = match.index + token.length;
         }
 
@@ -261,12 +329,19 @@
         let paragraphLines = [];
         let listStack = [];
         let codeLines = null;
+        let codeFence = null;
         const lines = markdown.replace(/\r\n?/g, "\n").split("\n");
 
         function flushParagraph() {
             if (!paragraphLines.length) return;
             const paragraph = document.createElement("p");
-            appendInlineMarkdown(paragraph, paragraphLines.join(" "));
+            paragraphLines.forEach((line, index) => {
+                appendInlineMarkdown(paragraph, line.text);
+                if (index < paragraphLines.length - 1) {
+                    if (line.hardBreak) paragraph.appendChild(document.createElement("br"));
+                    else paragraph.appendChild(document.createTextNode(" "));
+                }
+            });
             fragment.appendChild(paragraph);
             paragraphLines = [];
         }
@@ -275,8 +350,9 @@
             listStack = [];
         }
 
-        function createList(type, indent, parentItem = null) {
+        function createList(type, indent, parentItem = null, start = 1) {
             const list = document.createElement(type);
+            if (type === "ol" && start !== 1) list.start = start;
             if (parentItem) parentItem.appendChild(list);
             else fragment.appendChild(list);
             const entry = { type, indent, list, lastItem: null };
@@ -296,7 +372,8 @@
             return /^\s*\|.*\|\s*$/.test(line);
         }
 
-        function parseTableCells(line) {
+        function parseTableCells(line, separator = "|") {
+            if (separator === "\t") return line.trim().split(/\t+/).map(cell => cell.trim());
             return line.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map(cell => cell.trim());
         }
 
@@ -304,20 +381,37 @@
             return isTableRow(line) && parseTableCells(line).every(cell => /^:?-{3,}:?$/.test(cell));
         }
 
-        function renderTable(tableLines) {
+        function isHorizontalRule(line) {
+            const marker = line.trim();
+            return /^(?:\*\s*){3,}$/.test(marker) || /^(?:-\s*){3,}$/.test(marker) || /^(?:_\s*){3,}$/.test(marker);
+        }
+
+        function isTabSeparatedRow(line) {
+            return line.includes("\t") && line.trim().split(/\t+/).length > 1;
+        }
+
+        function renderTable(tableLines, separator = "|") {
             const dataRows = tableLines.filter(row => !isTableSeparator(row));
             if (!dataRows.length) return;
 
-            const headerCells = parseTableCells(dataRows[0]);
+            const headerCells = parseTableCells(dataRows[0], separator);
+            const separatorRow = tableLines.find(isTableSeparator);
+            const alignments = separatorRow
+                ? parseTableCells(separatorRow).map(cell =>
+                    cell.startsWith(":") && cell.endsWith(":") ? "center" :
+                        cell.endsWith(":") ? "right" : cell.startsWith(":") ? "left" : ""
+                )
+                : [];
             const wrapper = document.createElement("div");
             wrapper.className = "notes-table-scroll";
             const table = document.createElement("table");
             table.className = "notes-table";
             const thead = document.createElement("thead");
             const headerRow = document.createElement("tr");
-            headerCells.forEach(text => {
+            headerCells.forEach((text, index) => {
                 const cell = document.createElement("th");
                 appendInlineMarkdown(cell, text);
+                if (alignments[index]) cell.style.textAlign = alignments[index];
                 headerRow.appendChild(cell);
             });
             thead.appendChild(headerRow);
@@ -325,7 +419,7 @@
 
             const tbody = document.createElement("tbody");
             dataRows.slice(1).forEach(row => {
-                const cells = parseTableCells(row);
+                const cells = parseTableCells(row, separator);
                 const tableRow = document.createElement("tr");
                 if (cells.length === 1 && headerCells.length > 1) {
                     const cell = document.createElement("td");
@@ -336,6 +430,7 @@
                     for (let index = 0; index < headerCells.length; index++) {
                         const cell = document.createElement("td");
                         appendInlineMarkdown(cell, cells[index] || "");
+                        if (alignments[index]) cell.style.textAlign = alignments[index];
                         tableRow.appendChild(cell);
                     }
                 }
@@ -349,43 +444,59 @@
         for (let lineIndex = 0; lineIndex < lines.length; lineIndex++) {
             const line = lines[lineIndex];
             if (codeLines !== null) {
-                if (/^```/.test(line.trim())) {
+                const closingFence = line.trim().match(/^(`+|~+)\s*$/);
+                if (closingFence && closingFence[1][0] === codeFence[0] && closingFence[1].length >= codeFence.length) {
                     appendCodeBlock(codeLines);
                     codeLines = null;
+                    codeFence = null;
                 } else {
                     codeLines.push(line);
                 }
                 continue;
             }
 
-            if (/^```/.test(line.trim())) {
+            const openingFence = line.match(/^\s*(`{3,}|~{3,})/);
+            if (openingFence) {
                 flushParagraph();
                 closeList();
                 codeLines = [];
+                codeFence = openingFence[1];
                 continue;
             }
 
-            if (isTableRow(line) && (isTableSeparator(line) || isTableSeparator(lines[lineIndex + 1] || ""))) {
+            const tableSeparator = isTableRow(line) ? "|" : isTabSeparatedRow(line) ? "\t" : null;
+            if (tableSeparator) {
                 flushParagraph();
                 closeList();
                 const tableLines = [];
-                while (lineIndex < lines.length && isTableRow(lines[lineIndex])) {
+                while (lineIndex < lines.length && (
+                    tableSeparator === "|"
+                        ? isTableRow(lines[lineIndex])
+                        : isTabSeparatedRow(lines[lineIndex])
+                )) {
                     tableLines.push(lines[lineIndex]);
                     lineIndex++;
                 }
                 lineIndex--;
-                renderTable(tableLines);
+                if (tableLines.length > 1 || (tableSeparator === "|" && isTableSeparator(tableLines[0]))) {
+                    renderTable(tableLines, tableSeparator);
+                    continue;
+                }
+            }
+
+            if (/^\s*\|/.test(line) && isTableSeparator(line)) {
                 continue;
             }
 
-            const heading = line.match(/^(#{1,5})\s*(.+)$/);
+            const heading = line.match(/^(#{1,6})[ \t]*(.+?)[ \t]*#*[ \t]*$/);
+            const setextHeading = line.trim() && (lines[lineIndex + 1] || "").match(/^ {0,3}(=+|-+)\s*$/);
             const numberedHeading = line.match(/^(\d+)\.\s+([A-Z][A-Z &]+)$/);
-            const listItem = line.match(/^([ \t]*)([-*]|\d+\.)\s+(.+)$/);
+            const listItem = line.match(/^([ \t]*)([-*+]|\d+[.)])\s+(.+)$/);
             const quote = line.match(/^>\s?(.*)$/);
 
             if (!line.trim()) {
                 flushParagraph();
-                const nextListItem = (lines[lineIndex + 1] || "").match(/^([ \t]*)([-*]|\d+\.)\s+(.+)$/);
+                const nextListItem = (lines[lineIndex + 1] || "").match(/^([ \t]*)([-*+]|\d+[.)])\s+(.+)$/);
                 const nextIndent = nextListItem
                     ? nextListItem[1].replace(/\t/g, "    ").length
                     : -1;
@@ -401,6 +512,13 @@
                 const element = document.createElement(`h${headingLevel}`);
                 appendInlineMarkdown(element, heading[2]);
                 fragment.appendChild(element);
+            } else if (setextHeading) {
+                flushParagraph();
+                closeList();
+                const element = document.createElement(setextHeading[1].startsWith("=") ? "h2" : "h3");
+                appendInlineMarkdown(element, line.trim());
+                fragment.appendChild(element);
+                lineIndex++;
             } else if (numberedHeading) {
                 flushParagraph();
                 closeList();
@@ -423,13 +541,14 @@
                     const parentItem = currentList && currentList.indent < indentation
                         ? currentList.lastItem
                         : null;
-                    currentList = createList(listType, indentation, parentItem);
+                    currentList = createList(listType, indentation, parentItem, listType === "ol" ? parseInt(listItem[2], 10) : 1);
                 } else if (!currentList || currentList.indent < indentation) {
                     const parentItem = currentList ? currentList.lastItem : null;
-                    currentList = createList(listType, indentation, parentItem);
+                    currentList = createList(listType, indentation, parentItem, listType === "ol" ? parseInt(listItem[2], 10) : 1);
                 }
 
                 const item = document.createElement("li");
+                if (listType === "ol") item.value = parseInt(listItem[2], 10);
                 appendInlineMarkdown(item, listItem[3]);
                 currentList.list.appendChild(item);
                 currentList.lastItem = item;
@@ -462,13 +581,15 @@
                     blockquote.appendChild(paragraph);
                 }
                 fragment.appendChild(blockquote);
-            } else if (/^---+$/.test(line.trim())) {
+            } else if (isHorizontalRule(line)) {
                 flushParagraph();
                 closeList();
                 fragment.appendChild(document.createElement("hr"));
             } else {
                 closeList();
-                paragraphLines.push(line.trim());
+                const hardBreak = /(?: {2,}|\\)$/.test(line);
+                const paragraphText = line.replace(/(?: {2,}|\\)$/, "").trim();
+                paragraphLines.push({ text: paragraphText, hardBreak });
             }
         }
 

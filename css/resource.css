@@ -223,7 +223,9 @@
 }
 
 .class-notes-viewer .notes-content h3,
-.class-notes-viewer .notes-content h4 {
+.class-notes-viewer .notes-content h4,
+.class-notes-viewer .notes-content h5,
+.class-notes-viewer .notes-content h6 {
     margin: 28px 0 10px;
     color: var(--course-ink);
     font-family: "Playfair Display", Georgia, serif;

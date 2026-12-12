@@ -1,7 +1,7 @@
 # Operating System
 - It is the master control program that manages the resources of the computer system and its overall operations.
 - It acts as an interface between the hardware and the user or an application program.
-- Exaples: MS-DOS, Microsoft Windows, Mac OS, Linux.
+- Examples: MS-DOS, Microsoft Windows, Mac OS, Linux.
 - Functions:
     - It creates user interface where we can interact.
     - It loads programs into computer's memory
