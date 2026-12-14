@@ -7,18 +7,18 @@
 	- The device that collects the input and sends it to the computer is called an input device.
 	- Examples: keyboard, pointing devices, scanners, web camera, digital camera, audio and video input devices.
 	- Functions:
-		-	It accepts data from the outside world.
-		-	It converts this data into the binary form.
-		-	It sends data in binary form to the CPU for further processing.
+		- It accepts data from the outside world.
+		- It converts this data into the binary form.
+		- It sends data in binary form to the CPU for further processing.
 
 2. OUTPUT DEVICES
 	- Output means the final result as meaningful information in the form of text, graphics, audio and video for the user after processing.
 	- The device that supplies information and sends results to the outside world is called an output device.
 	- Examples: monitors, printers, speakers, etc.
 	- Functions:
-		-	It accepts data in binary form after processing.
-		-	It converts binary coded data into human readable form.
-		-	It supplies the converted results to the outside world.
+		- It accepts data in binary form after processing.
+		- It converts binary coded data into human readable form.
+		- It supplies the converted results to the outside world.
 
 3. MICROPROCESSOR
 	- It is called the brain of the computer system because it is the centre for all the processing activities.
@@ -76,7 +76,7 @@
 	- Translator Program: It is a computer program that converts programming instructions written in human-convenient form into machine language that computers understand and process.
 		- Assembler: It translates the assembly language program into a machine language program.
 		- Compiler: It translates a high level language program into machine code in a single operation. Examples: C, C++, FORTRAN, etc.
-		-Interpreter: It translates and executes a high level language program, line by line. Examples: BASIC.
+		- Interpreter: It translates and executes a high level language program, line by line. Examples: BASIC.
 
 2. APPLICATION SOFTWARE
 	It is a set of programs designed for the end user for a variety of tasks.

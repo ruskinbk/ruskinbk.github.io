@@ -36,12 +36,18 @@
 - Mobile OS
     - It is built for portable devices with touchscreens, and strict battery management.
     - Uses: Smartphones and tablets.
-    -Examples: Android, iOS.
+    - Examples: Android, iOS.
 
 ## Some examples of Operating System
 - MS-DOS: 
     - Developed by Microsoft.
     - Used by IBM PC and IBM Compatible till mid 1990.
+    - It is a single-user, single tasking operating system.
+    - Features: 
+        - It is text-oriented and command-based.
+        - It is machine independent.
+        - It supports both hard disk and floppy disk drives.
+        - It supports flexible file allocation.
 - Microsoft Windows XP:
     - XP stands fo experience.
     - Developed by Microsoft for general-purpose computers.
@@ -60,3 +66,25 @@
 - Windows 11:
     - Available for general availability on October 5, 2021.
     - Examples: Android, iOS.
+
+## User Interface
+It is a program that controls the display for the user and enables the user to interact with the system.
+
+|-----------------------------|-------------------------------------|
+| CUI                        | GUI                                      |
+| CUI stands for Character User Interface. | GUI stands for Graphical User Interface.|
+| It is a way of interacting the computer system by typing commands to perform specific tasks. | It is a way of interacting the computer system by the use of symbols, visual metaphors, and pointing devices. |
+| Example: MS-DOS | Example: Windows 2007 |
+|-----------------------------|-------------------------------------|
+
+## Booting
+The process of starting or resetting the computer is called booting. The computer can be booted in one of the two ways:
+
+|-----------------------------|-------------------------------------|
+| Cold Booting                | Warm Booting                        |
+| It refers to the start-up of a computer from a powered-down, or off state. | It refers to the restarting of a computer that is already turned on via the operating system. |
+| It is also called hard boot. | It is also called soft boot. |
+|-----------------------------|-------------------------------------|
+
+## Directory
+It is a table of contents for a disk.
