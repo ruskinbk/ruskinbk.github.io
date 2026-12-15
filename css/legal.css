@@ -1,0 +1,142 @@
+.legal-main {
+    min-height: 70vh;
+    padding: 132px 0 64px;
+}
+
+.legal-document {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: clamp(1.25rem, 4vw, 3rem);
+    border: 1px solid rgba(212, 160, 23, 0.18);
+    border-radius: 18px;
+    background: var(--card-bg);
+}
+
+.legal-document h1 {
+    margin-bottom: 0.75rem;
+    color: var(--text-light);
+    font-size: clamp(2rem, 6vw, 3rem);
+}
+
+.legal-document h2 {
+    margin: 2rem 0 0.75rem;
+    color: var(--text-light);
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(1.2rem, 3vw, 1.5rem);
+}
+
+.legal-document p,
+.legal-document li {
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+.legal-document p + p {
+    margin-top: 0.9rem;
+}
+
+.legal-document ul {
+    display: grid;
+    gap: 0.55rem;
+    margin: 0.75rem 0 1rem;
+    padding-left: 1.4rem;
+}
+
+.legal-document a {
+    color: var(--secondary-color);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    overflow-wrap: anywhere;
+}
+
+.legal-document a:hover,
+.legal-document a:focus-visible {
+    color: var(--text-light);
+}
+
+.legal-updated {
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.legal-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 0.75rem;
+}
+
+.legal-footer-links a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    color: var(--text-muted);
+}
+
+.error-main {
+    min-height: 75vh;
+    display: grid;
+    place-items: center;
+    padding: 132px 24px 64px;
+    text-align: center;
+}
+
+.error-content {
+    max-width: 680px;
+}
+
+.error-code {
+    display: block;
+    color: var(--primary-color);
+    font-size: clamp(5rem, 20vw, 9rem);
+    font-weight: 800;
+    letter-spacing: -0.08em;
+    line-height: 1;
+}
+
+.error-content h1 {
+    margin: 1rem 0 0.75rem;
+    color: var(--text-light);
+    font-size: clamp(1.8rem, 5vw, 2.5rem);
+}
+
+.error-content p {
+    margin-bottom: 1.5rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+.error-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.error-actions .cta-button {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.error-actions .cta-button:focus-visible,
+.legal-footer-links a:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .legal-main {
+        padding-top: 108px;
+    }
+
+    .error-actions {
+        flex-direction: column;
+    }
+
+    .error-actions .cta-button {
+        width: 100%;
+    }
+}

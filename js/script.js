@@ -35,27 +35,50 @@ if (cursor && cursorDot && window.matchMedia('(hover: hover) and (pointer: fine)
 
 // Scroll Progress Bar
 const scrollProgress = document.querySelector('.scroll-progress-bar');
+const navLinks = document.querySelectorAll('.nav-menu .nav-link');
+const navSections = document.querySelectorAll('section[id]');
+const parallaxShapes = window.matchMedia('(hover: hover) and (pointer: fine)').matches
+    ? document.querySelectorAll('.gradient-shape')
+    : [];
+let scrollDepth = 0;
+let scrollFramePending = false;
+let activeSectionId = '';
 
 window.addEventListener('scroll', () => {
-    const scrollTop = window.pageYOffset;
-    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    const scrollPercent = (scrollTop / docHeight) * 100;
-    if (scrollProgress) {
-        scrollProgress.style.width = `${scrollPercent}%`;
-    }
-});
+    if (scrollFramePending) return;
+    scrollFramePending = true;
 
-// Parallax effect for background shapes
-window.addEventListener('scroll', () => {
-    const scrolled = window.pageYOffset;
-    const shapes = document.querySelectorAll('.gradient-shape');
-    
-    shapes.forEach((shape, index) => {
-        const rate = (index + 1) * 0.5;
-        const yPos = -(scrolled * rate);
-        shape.style.transform = `translateY(${yPos}px)`;
+    window.requestAnimationFrame(() => {
+        scrollFramePending = false;
+        const scrollTop = window.scrollY;
+        const docHeight = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        const scrollPercent = Math.min(100, (scrollTop / docHeight) * 100);
+        scrollDepth = Math.max(scrollDepth, scrollPercent);
+
+        if (scrollProgress) {
+            scrollProgress.style.transform = `scaleX(${scrollPercent / 100})`;
+        }
+
+        let currentSection = '';
+        navSections.forEach(section => {
+            if (scrollTop >= section.offsetTop - 200) {
+                currentSection = section.id;
+            }
+        });
+
+        if (currentSection !== activeSectionId) {
+            activeSectionId = currentSection;
+            navLinks.forEach(link => {
+                const targetId = link.getAttribute('href')?.split('#').pop();
+                link.classList.toggle('active', targetId === currentSection);
+            });
+        }
+
+        parallaxShapes.forEach((shape, index) => {
+            shape.style.transform = `translateY(${-scrollTop * (index + 1) * 0.5}px)`;
+        });
     });
-});
+}, { passive: true });
 
 // Mobile menu toggle
 const hamburger = document.querySelector('.hamburger');
@@ -151,7 +174,6 @@ if (themeToggle) {
 }
 
 // Close menu when link is clicked (mobile only)
-const navLinks = document.querySelectorAll('.nav-menu .nav-link');
 const isMobileOpen = () => window.innerWidth <= 768 && window.getComputedStyle(navMenu).display !== 'none';
 
 navLinks.forEach(link => {
@@ -396,29 +418,17 @@ document.querySelectorAll('.service-card').forEach(card => {
     observer.observe(card);
 });
 
-// Navigation active state on scroll
-window.addEventListener('scroll', () => {
-    let current = '';
-    const sections = document.querySelectorAll('section');
-
-    sections.forEach(section => {
-        const sectionTop = section.offsetTop;
-        const sectionHeight = section.clientHeight;
-        if (pageYOffset >= sectionTop - 200) {
-            current = section.getAttribute('id');
-        }
-    });
-
-    navLinks.forEach(link => {
-        const href = link.getAttribute('href');
-        if (!href) return;
-
-        link.classList.remove('active');
-        if (href.slice(1) === current) {
-            link.classList.add('active');
-        }
-    });
-});
+const toolsMarquee = document.querySelector('.tools-marquee');
+if (toolsMarquee) {
+    if ('IntersectionObserver' in window) {
+        const marqueeObserver = new IntersectionObserver(([entry]) => {
+            toolsMarquee.classList.toggle('is-visible', entry.isIntersecting);
+        }, { rootMargin: '100px 0px' });
+        marqueeObserver.observe(toolsMarquee);
+    } else {
+        toolsMarquee.classList.add('is-visible');
+    }
+}
 
 // Add active state styling to nav links
 const style2 = document.createElement('style');
@@ -437,13 +447,6 @@ document.querySelectorAll('.cta-button').forEach(button => {
         // Log CTA clicks for analytics (can be replaced with Google Analytics)
         console.log('CTA Clicked:', this.textContent);
     });
-});
-
-// Add scroll tracking for page engagement
-let scrollDepth = 0;
-window.addEventListener('scroll', () => {
-    const scrollPercent = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
-    scrollDepth = Math.max(scrollDepth, scrollPercent);
 });
 
 // Track time on page
