@@ -87,4 +87,116 @@ The process of starting or resetting the computer is called booting. The compute
 |-----------------------------|-------------------------------------|
 
 ## Directory
-It is a table of contents for a disk.
+It is a table of contents for a disk. It lets the user arrange the files in convenient categories. The type of arrangement in which directories contain other directories or sub-directories is known as a multilevel or hierarchical directory system.
+
+The first level in a multilevel directory is the root directory which is created automatically when you format the disk. Root directory is the parent of all directories. The root directory is indicated by a backlash (`\`). The directories within a directory are called subdirectories. 
+The directory the user is in, at any point of time is called the working directory.
+
+## File 
+A file is a collection of related information stored in the computer. Each file is made up of two parts: filename and extension.
+
+### Documents & Text
+|--------------|------------------|-------------------|
+| Extension	|Full Form / File Type	|Common Program |
+|.txt	|Plain Text File	|Notepad, TextEdit|
+|.doc / .docx	|Microsoft Word Document	|Microsoft Word, Google Docs|
+|.pdf	|Portable Document Format	|Adobe Acrobat, Web Browsers|
+|.rtf	|Rich Text Format	|WordPad, Microsoft Word|
+|.odt	|OpenDocument Text	|LibreOffice Writer|
+|.md	|Markdown File	|Text Editors, GitHub|
+|--------------|------------------|-------------------|
+
+### Spreadsheets & Presentations
+
+|--------------|------------------|-------------------|
+| Extension	| Full Form / File Type	| Common Program| 
+| .xls / .xlsx	| Microsoft Excel Spreadsheet	| Microsoft Excel, Google Sheets| 
+| .csv	| Comma-Separated Values	| Excel, Databases, Text Editors| 
+| .ppt / .pptx	| Microsoft PowerPoint Presentation	| Microsoft PowerPoint, Google Slides |
+| .ods	| OpenDocument Spreadsheet	| LibreOffice Calc| 
+|--------------|------------------|-------------------|
+
+### Images & Graphics
+
+|--------------|------------------|-------------------|
+| Extension	| Full Form / File Type	| Notes| 
+| .jpg / .jpeg	| Joint Photographic Experts Group	| Standard compressed photos| 
+| .png	| Portable Network Graphics	| Lossless images; supports transparency| 
+| .gif	| Graphics Interchange Format	| Simple animations and graphics| 
+| .webp	| Web Picture Format	| Modern, smaller web images| 
+| .svg	| Scalable Vector Graphics	| Vector graphics that scale without blurring| 
+| .bmp	| Bitmap Image File	| Uncompressed raster images| 
+| .psd	| Photoshop Document	| Adobe Photoshop project file| 
+|--------------|------------------|-------------------|
+
+### Audio & Video
+
+|--------------|------------------|-------------------|
+| Extension	| Full Form / File Type	| Notes|
+|.mp3	|MPEG Audio Layer 3	|Most common compressed audio format|
+|.wav	|Waveform Audio File	|Uncompressed, high-quality audio|
+|.aac / .|m4a	Advanced Audio Coding	|Standard audio for Apple devices and streaming|
+|.mp4	|MPEG-4 Video	|Universal standard for video playback|
+|.mov	|Apple QuickTime Movie	|High-quality video, common on macOS/iOS|
+|.avi	|Audio Video Interleave	|Older Windows video format|
+|.mkv	|Matroska Video	|Container format supporting multiple audio/subtitle tracks|
+|--------------|------------------|-------------------|
+
+### Web & Programming
+
+|--------------|------------------|-------------------|
+| Extension	| Full Form / File Type	| Used For| 
+| .html / .htm	| HyperText Markup Language	| Structure of web pages| 
+| .css	| Cascading Style Sheets	| Styling and layout of web pages| 
+| .js	| JavaScript	| Interactive web scripts| 
+| .json	| JavaScript Object Notation	| Structured data exchange and configs| 
+| .xml	| eXtensible Markup Language	| Data storage and transport| 
+| .py	| Python Script	| Python source code| 
+| .c / .cpp	| C / C++ Source File	| C and C++ programming| 
+| .java	| Java Source File	| Java programming| 
+| .php	| PHP Script	| Server-side web development| 
+|--------------|------------------|-------------------|
+
+### Compressed Archives & Disk Images
+
+|--------------|------------------|-------------------|
+| Extension	| Full Form / File Type	| Notes| 
+| .zip	| ZIP Archive	| Most common compressed folder format|
+| .rar	| Roshal Archive	| Compressed archive (requires WinRAR/7-Zip)| 
+| .7z	| 7-Zip Archive	| High-compression archive format| 
+| .tar / .gz	| Tape Archive / Gzip	| Common compression formats on Linux/Unix| 
+| .iso	| ISO Disc Image	| Exact digital copy of an optical disc (CD/DVD)| 
+|--------------|------------------|-------------------|
+
+### Executables & System Files
+
+|--------------|------------------|-------------------|
+| Extension	| Full Form / File Type	| Platform| 
+| .exe	| Executable File	| Windows programs and installers| 
+| .msi	| Microsoft Installer	| Windows installation packages| 
+| .bat	| Batch File	| Windows command-line script| 
+| .dll	| Dynamic Link Library	| Shared Windows system/program code| 
+| .dmg	| Apple Disk Image	| macOS software installers| 
+| .apk	| Android Package Kit	| Android app installers| 
+| .sh	| Shell Script	| Linux/macOS terminal script| 
+|--------------|------------------|-------------------|
+
+The rules that govern filenames in DOS are listed below:
+- Filenames can have a maximum of eight characters from A to Z or 1-9 or special characters such as $&#@!%'()-{}_~.
+- Filenames should not contain any blank character (space) and any of the following characters: ?/\[]:|<>=.
+- Each extension can contain a maximum of three characters.
+- Files with extensions .EXE, .COM and .BAT are called executable files and should be used only for a very specific purpose.
+
+## Wildcard Characters:
+These are special characters which are used for substituting one character or set of characters. The most commonly used wildcard characters are asterisk (`*`) and question mark (`?`).
+
+## DOS COMMANDS
+Command is an instruction to a computer program that, when issued by the user, causes an action to be carried out. MS-DOS command can have up to three parts - a command name, parameter and switch. MS-DOS command uses the following syntax: `Command [option]`
+
+The overall set of commands available in DOS can be divided into two types: 
+- Internal/Resident Commands 
+    - They are most commonly used commands which are stored in the command interpreter file(command.com).
+    - Some of the internal commands are: CHDIR(CD), CLS, COPY, DATE, TIME, DEL, DIR, MKDIR(MD), PATH, PROMPT, REN, RMDIR, TYPE, VER, VOL.
+- External Commands
+    - They are stored on the system disk as program files which must be read before execution.
+    - Some of the external commands are: ATTRIB, BACKUP, CHKDSK, DISKCOMP, DISKCOPY, FORMAT, LABEL, MORE, SYS, TREE, XCOPY.

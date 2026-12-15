@@ -153,17 +153,7 @@ Compare two values and return True or False.
 | <=	| Less than or equal to	| 5 <= 2 gives False |
 |-----------|-----------------------------------|-------------------|
 
-#### 3. Logical Operators
-Combine conditional statements.
-
-|-----------|-----------------------------------|-------------------|
-| Operator	| Description	Example |
-| and	| Returns True if both statements are true	| (5 > 2) and (5 < 10) gives True |
-| or	| Returns True if one of the statements is true	| (5 > 10) or (5 < 10) gives True |
-| not	| Reverses the result, returns False if the result is true	| not(5 > 10) gives True |
-|-----------|-----------------------------------|-------------------|
-
-#### 4. Assignment Operators
+#### 3. Assignment Operators
 Assign values to variables.
 
 |-----------|-----------------------------------|-------------------|
@@ -174,6 +164,22 @@ Assign values to variables.
 | *=	| Multiply and assign | (x = x * y)	x *= 2 |
 | /=	| Divide and assign | (x = x / y)	x /= 4 |
 |-----------|-----------------------------------|-------------------|
+
+#### 4. Bitwise Operators
+
+#### 5. Logical Operators
+Combine conditional statements.
+
+|-----------|-----------------------------------|-------------------|
+| Operator	| Description	Example |
+| and	| Returns True if both statements are true	| (5 > 2) and (5 < 10) gives True |
+| or	| Returns True if one of the statements is true	| (5 > 10) or (5 < 10) gives True |
+| not	| Reverses the result, returns False if the result is true	| not(5 > 10) gives True |
+|-----------|-----------------------------------|-------------------|
+
+#### 6. Membership Operators
+
+#### 7. Operators Precedence
 
 ```
 # Example demonstrating various operators
