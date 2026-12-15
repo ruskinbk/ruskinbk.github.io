@@ -23,9 +23,14 @@
     <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon.png?v=2">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://api.iconify.design">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/home-critical.min.css">
+    <link rel="preload" href="css/home-deferred.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="css/home-deferred.min.css"></noscript>
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
     
     <!-- Schema markup for SEO -->
     <script type="application/ld+json">
@@ -52,6 +57,7 @@
     </script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8667672980739095"
      crossorigin="anonymous"></script>
+    <script defer src="js/script.js"></script>
 </head>
 <body>
     <!-- Scroll Progress Bar -->
@@ -147,13 +153,14 @@
         </div>
     </nav>
 
+    <main id="main-content">
     <!-- Home Section -->
     <section id="home" class="about">
         <div class="container">
             <div class="about-content">
                 <div class="about-text">
                     <h1>Hi ! <br> I'm <strong>Ruskin BK</strong></h1>
-                    <h3 id="professional-role">Graphic Designer</h3>
+                    <h2 id="professional-role">Graphic Designer</h2>
                     <div class="home-actions">
                         <a href="#contact" class="cta-button">Hire Me</a>
                         <a href="assets/documents/resume.pdf" class="cta-button secondary" download>Download CV</a>
@@ -167,7 +174,7 @@
                     </div>
                 </div>
                 <div class="about-image">
-                    <img src="assets/images/image.png" alt="Ruskin BK - Graphic Designer" class="profile-image">
+                    <img src="assets/images/image.webp" width="720" height="960" alt="Ruskin BK - Graphic Designer" class="profile-image" fetchpriority="high" decoding="async">
                 </div>
             </div>
         </div>
@@ -178,7 +185,7 @@
         <div class="container">
             <div class="about-story">
                 <div class="about-story-visual">
-                    <img src="assets/images/story.png" alt="Ruskin BK" class="about-story-image">
+                    <img src="assets/images/story.webp" width="720" height="720" alt="Ruskin BK" class="about-story-image" loading="lazy" decoding="async">
                     <h2 class="about-story-label"><span class="section-badge"><span class="section-badge-dot" aria-hidden="true"></span>About me</span></h2>
                 </div>
                 <div class="about-story-copy">
@@ -261,34 +268,34 @@
             <div class="tools-marquee" role="region" aria-label="Design and creative tools">
                 <div class="tools-track">
                     <ul class="tools-group">
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-photoshop.svg" alt="" aria-hidden="true"></span><span class="tool-name">Adobe Photoshop</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-lightroom.svg" alt="" aria-hidden="true"></span><span class="tool-name">Adobe Lightroom</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-illustrator.svg" alt="" aria-hidden="true"></span><span class="tool-name">Adobe Illustrator</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-after-effects.svg" alt="" aria-hidden="true"></span><span class="tool-name">Adobe After Effects</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-premiere.svg" alt="" aria-hidden="true"></span><span class="tool-name">Adobe Premiere Pro</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo figma-logo" src="https://api.iconify.design/logos/figma.svg" alt="" aria-hidden="true"></span><span class="tool-name">Figma</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://raw.githubusercontent.com/JabberShare/awesome-dashboard-icons/main/icons/capcut.svg" alt="" aria-hidden="true"></span><span class="tool-name">CapCut</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/simple-icons/canva.svg" alt="" aria-hidden="true"></span><span class="tool-name">Canva</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/html-5.svg" alt="" aria-hidden="true"></span><span class="tool-name">HTML</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/css-3.svg" alt="" aria-hidden="true"></span><span class="tool-name">CSS</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/javascript.svg" alt="" aria-hidden="true"></span><span class="tool-name">JavaScript</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/python.svg" alt="" aria-hidden="true"></span><span class="tool-name">Python</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/simple-icons/github.svg" alt="" aria-hidden="true"></span><span class="tool-name">GitHub</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/adobe-photoshop.svg" alt="" aria-hidden="true"></span><span class="tool-name">Adobe Photoshop</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/adobe-lightroom.svg" alt="" aria-hidden="true"></span><span class="tool-name">Adobe Lightroom</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/adobe-illustrator.svg" alt="" aria-hidden="true"></span><span class="tool-name">Adobe Illustrator</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/adobe-after-effects.svg" alt="" aria-hidden="true"></span><span class="tool-name">Adobe After Effects</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/adobe-premiere.svg" alt="" aria-hidden="true"></span><span class="tool-name">Adobe Premiere Pro</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo figma-logo" src="https://api.iconify.design/logos/figma.svg" alt="" aria-hidden="true"></span><span class="tool-name">Figma</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://raw.githubusercontent.com/JabberShare/awesome-dashboard-icons/main/icons/capcut.svg" alt="" aria-hidden="true"></span><span class="tool-name">CapCut</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/simple-icons/canva.svg" alt="" aria-hidden="true"></span><span class="tool-name">Canva</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/html-5.svg" alt="" aria-hidden="true"></span><span class="tool-name">HTML</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/css-3.svg" alt="" aria-hidden="true"></span><span class="tool-name">CSS</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/javascript.svg" alt="" aria-hidden="true"></span><span class="tool-name">JavaScript</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/python.svg" alt="" aria-hidden="true"></span><span class="tool-name">Python</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/simple-icons/github.svg" alt="" aria-hidden="true"></span><span class="tool-name">GitHub</span></li>
                     </ul>
                     <ul class="tools-group" aria-hidden="true">
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-photoshop.svg" alt=""></span><span class="tool-name">Adobe Photoshop</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-lightroom.svg" alt=""></span><span class="tool-name">Adobe Lightroom</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-illustrator.svg" alt=""></span><span class="tool-name">Adobe Illustrator</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-after-effects.svg" alt=""></span><span class="tool-name">Adobe After Effects</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/adobe-premiere.svg" alt=""></span><span class="tool-name">Adobe Premiere Pro</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo figma-logo" src="https://api.iconify.design/logos/figma.svg" alt=""></span><span class="tool-name">Figma</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://raw.githubusercontent.com/JabberShare/awesome-dashboard-icons/main/icons/capcut.svg" alt=""></span><span class="tool-name">CapCut</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/simple-icons/canva.svg" alt=""></span><span class="tool-name">Canva</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/html-5.svg" alt=""></span><span class="tool-name">HTML</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/css-3.svg" alt=""></span><span class="tool-name">CSS</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/javascript.svg" alt=""></span><span class="tool-name">JavaScript</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/logos/python.svg" alt=""></span><span class="tool-name">Python</span></li>
-                        <li class="tool-item"><span class="tool-icon"><img class="tool-logo" src="https://api.iconify.design/simple-icons/github.svg" alt=""></span><span class="tool-name">GitHub</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/adobe-photoshop.svg" alt=""></span><span class="tool-name">Adobe Photoshop</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/adobe-lightroom.svg" alt=""></span><span class="tool-name">Adobe Lightroom</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/adobe-illustrator.svg" alt=""></span><span class="tool-name">Adobe Illustrator</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/adobe-after-effects.svg" alt=""></span><span class="tool-name">Adobe After Effects</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/adobe-premiere.svg" alt=""></span><span class="tool-name">Adobe Premiere Pro</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo figma-logo" src="https://api.iconify.design/logos/figma.svg" alt=""></span><span class="tool-name">Figma</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://raw.githubusercontent.com/JabberShare/awesome-dashboard-icons/main/icons/capcut.svg" alt=""></span><span class="tool-name">CapCut</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/simple-icons/canva.svg" alt=""></span><span class="tool-name">Canva</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/html-5.svg" alt=""></span><span class="tool-name">HTML</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/css-3.svg" alt=""></span><span class="tool-name">CSS</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/javascript.svg" alt=""></span><span class="tool-name">JavaScript</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/logos/python.svg" alt=""></span><span class="tool-name">Python</span></li>
+                        <li class="tool-item"><span class="tool-icon"><img loading="lazy" decoding="async" class="tool-logo" src="https://api.iconify.design/simple-icons/github.svg" alt=""></span><span class="tool-name">GitHub</span></li>
                     </ul>
                 </div>
             </div>
@@ -420,7 +427,7 @@
                     </div>
                     <div class="form-row">
                         <div class="form-group">
-                            <select id="service" name="Service" required>
+                            <select id="service" name="Service" aria-label="Service" required>
                                 <option value="">Select a Service...</option>
                                 <option value="web-development">Web Development</option>
                                 <option value="app-development">App Development</option>
@@ -453,6 +460,8 @@
         </div>
     </section>
 
+    </main>
+
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
@@ -462,13 +471,13 @@
                     <p>My journey brings together web development, data science, and graphic design. After building websites, exploring data, and creating brand and marketing visuals, I now work as a freelance designer, teach computer skills at New Everest Academy, and lead Brahmanda Atelier Studios. I enjoy bringing creativity and technology together to make thoughtful digital experiences.</p>
                 </div>
                 <div class="footer-section">
-                    <h4>Insights</h4>
+                    <h3>Insights</h3>
                     <ul id="footer-recent-blogs" aria-label="Recent insights">
                         <li><a href="blogs.html">View all articles</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Services</h4>
+                    <h3>Services</h3>
                     <ul>
                         <li><a href="index.html#service-web-development">Web Development</a></li>
                         <li><a href="index.html#service-app-development">App Development</a></li>
@@ -481,7 +490,7 @@
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Quick Links</h4>
+                    <h3>Quick Links</h3>
                     <ul>
                         <li><a href="index.html#home">Home</a></li>
                         <li><a href="index.html#about">About</a></li>
@@ -511,7 +520,5 @@
         </div>
     </footer>
 
-    <script src="js/medium-articles-data.js"></script>
-    <script src="js/script.js"></script>
 </body>
 </html>

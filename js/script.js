@@ -168,90 +168,6 @@ navLinks.forEach(link => {
     });
 });
 
-// Portfolio filter
-const filterButtons = document.querySelectorAll('.filter-btn');
-const portfolioItems = document.querySelectorAll('.showcase-item');
-
-filterButtons.forEach(button => {
-    button.addEventListener('click', () => {
-        // Remove active class from all buttons
-        filterButtons.forEach(btn => btn.classList.remove('active'));
-        // Add active class to clicked button
-        button.classList.add('active');
-
-        const filterValue = button.getAttribute('data-filter');
-
-        portfolioItems.forEach(item => {
-            if (filterValue === 'all') {
-                item.style.display = 'block';
-                // Trigger animation
-                setTimeout(() => {
-                    item.style.animation = 'none';
-                    setTimeout(() => {
-                        item.style.animation = '';
-                    }, 10);
-                }, 10);
-            } else {
-                if (item.getAttribute('data-category') === filterValue) {
-                    item.style.display = 'block';
-                    // Trigger animation
-                    setTimeout(() => {
-                        item.style.animation = 'none';
-                        setTimeout(() => {
-                            item.style.animation = '';
-                        }, 10);
-                    }, 10);
-                } else {
-                    item.style.display = 'none';
-                }
-            }
-        });
-    });
-});
-
-// Resource manager
-const resourceForm = document.getElementById('resource-form');
-const resourceList = document.getElementById('resource-list');
-const clearFormButton = document.getElementById('clear-form');
-const resourceTitleInput = document.getElementById('resource-title');
-const resourceCategoryInput = document.getElementById('resource-category');
-const resourceTypeInput = document.getElementById('resource-type');
-const resourceLinkInput = document.getElementById('resource-link');
-const resourceContentInput = document.getElementById('resource-content');
-let editingResourceId = null;
-
-const defaultResources = [
-    {
-        id: Date.now().toString(),
-        title: 'Class 10 Math Revision Notes',
-        category: 'School',
-        type: 'PDF',
-        link: '#contact',
-        content: 'A short revision guide for important math formulas and practice questions.'
-    },
-    {
-        id: (Date.now() + 1).toString(),
-        title: 'Literature Blog: Poetry Summary',
-        category: 'Literature',
-        type: 'Blog',
-        link: '#contact',
-        content: 'A simple blog explaining themes, symbols, and key ideas in a poem.'
-    }
-];
-
-const getResources = () => {
-    const stored = localStorage.getItem('study-resources');
-    if (!stored) {
-        localStorage.setItem('study-resources', JSON.stringify(defaultResources));
-        return defaultResources;
-    }
-    try {
-        return JSON.parse(stored);
-    } catch (error) {
-        return defaultResources;
-    }
-};
-
 const footerRecentBlogs = document.getElementById('footer-recent-blogs');
 
 const renderFooterRecentBlogs = () => {
@@ -267,15 +183,7 @@ const renderFooterRecentBlogs = () => {
         ).slice(0, 7)
         : [];
 
-    if (!recentArticles.length) {
-        const emptyItem = document.createElement('li');
-        const link = document.createElement('a');
-        link.href = 'blogs.html';
-        link.textContent = 'View all articles';
-        emptyItem.append(link);
-        footerRecentBlogs.replaceChildren(emptyItem);
-        return;
-    }
+    if (!recentArticles.length) return;
 
     const items = recentArticles.map(article => {
         const item = document.createElement('li');
@@ -291,103 +199,31 @@ const renderFooterRecentBlogs = () => {
     footerRecentBlogs.replaceChildren(...items);
 };
 
-renderFooterRecentBlogs();
+if (footerRecentBlogs) {
+    const loadRecentArticles = () => {
+        if (window.mediumArticlesData || footerRecentBlogs.dataset.loading) return;
+        footerRecentBlogs.dataset.loading = 'true';
+        const script = document.createElement('script');
+        script.src = 'js/medium-articles-data.js';
+        script.async = true;
+        script.onload = renderFooterRecentBlogs;
+        document.head.append(script);
+    };
 
-const saveResources = (resources) => {
-    localStorage.setItem('study-resources', JSON.stringify(resources));
-};
-
-const renderResources = () => {
-    if (!resourceList) return;
-    const resources = getResources();
-    if (!resources.length) {
-        resourceList.innerHTML = '<p class="resource-item">No resources yet. Add the first one above.</p>';
-        return;
-    }
-
-    resourceList.innerHTML = resources.map(resource => `
-        <article class="resource-item">
-            <h4>${resource.title}</h4>
-            <p>${resource.content}</p>
-            <div class="meta">
-                <span>${resource.category}</span>
-                <span>${resource.type}</span>
-            </div>
-            <div class="resource-actions">
-                ${resource.link ? `<a href="${resource.link}" class="blog-link" target="_blank" rel="noopener">Open</a>` : ''}
-                <button type="button" data-edit="${resource.id}">Edit</button>
-                <button type="button" data-delete="${resource.id}">Delete</button>
-            </div>
-        </article>
-    `).join('');
-};
-
-const resetResourceForm = () => {
-    if (resourceForm) resourceForm.reset();
-    editingResourceId = null;
-};
-
-if (resourceForm) {
-    resourceForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-
-        const resources = getResources();
-        const newResource = {
-            id: editingResourceId || `${Date.now()}`,
-            title: resourceTitleInput.value.trim(),
-            category: resourceCategoryInput.value,
-            type: resourceTypeInput.value,
-            link: resourceLinkInput.value.trim(),
-            content: resourceContentInput.value.trim()
-        };
-
-        if (editingResourceId) {
-            const index = resources.findIndex(item => item.id === editingResourceId);
-            if (index !== -1) resources[index] = newResource;
-        } else {
-            resources.unshift(newResource);
-        }
-
-        saveResources(resources);
-        renderResources();
-        resetResourceForm();
-        showNotification(editingResourceId ? 'Resource updated' : 'Resource saved');
-    });
-}
-
-if (clearFormButton) {
-    clearFormButton.addEventListener('click', resetResourceForm);
-}
-
-if (resourceList) {
-    resourceList.addEventListener('click', (e) => {
-        const editButton = e.target.closest('[data-edit]');
-        const deleteButton = e.target.closest('[data-delete]');
-
-        if (editButton) {
-            const resource = getResources().find(item => item.id === editButton.getAttribute('data-edit'));
-            if (resource) {
-                editingResourceId = resource.id;
-                resourceTitleInput.value = resource.title;
-                resourceCategoryInput.value = resource.category;
-                resourceTypeInput.value = resource.type;
-                resourceLinkInput.value = resource.link;
-                resourceContentInput.value = resource.content;
-                resourceTitleInput.focus();
+    if ('IntersectionObserver' in window) {
+        const articleObserver = new IntersectionObserver((entries, observer) => {
+            if (entries.some(entry => entry.isIntersecting)) {
+                observer.disconnect();
+                loadRecentArticles();
             }
-        }
-
-        if (deleteButton) {
-            const id = deleteButton.getAttribute('data-delete');
-            const updatedResources = getResources().filter(item => item.id !== id);
-            saveResources(updatedResources);
-            renderResources();
-            showNotification('Resource deleted');
-        }
-    });
+        }, { rootMargin: '400px' });
+        articleObserver.observe(footerRecentBlogs);
+    } else if ('requestIdleCallback' in window) {
+        window.requestIdleCallback(loadRecentArticles, { timeout: 3000 });
+    } else {
+        window.setTimeout(loadRecentArticles, 1500);
+    }
 }
-
-renderResources();
 
 // Contact form submission
 const contactForm = document.querySelector('.contact-form');
@@ -558,30 +394,6 @@ document.querySelectorAll('.service-card').forEach(card => {
     card.style.transform = 'translateY(20px)';
     card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
     observer.observe(card);
-});
-
-// Observe testimonial cards
-document.querySelectorAll('.testimonial-card').forEach(card => {
-    card.style.opacity = '0';
-    card.style.transform = 'translateY(20px)';
-    card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-    observer.observe(card);
-});
-
-// Observe benefit items
-document.querySelectorAll('.benefit-item').forEach(item => {
-    item.style.opacity = '0';
-    item.style.transform = 'translateY(20px)';
-    item.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-    observer.observe(item);
-});
-
-// Observe process steps
-document.querySelectorAll('.process-step').forEach(step => {
-    step.style.opacity = '0';
-    step.style.transform = 'translateY(20px)';
-    step.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-    observer.observe(step);
 });
 
 // Navigation active state on scroll
