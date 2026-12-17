@@ -23,6 +23,7 @@
     const isClassEightComputer = grade === "8" && subject === "computer";
     const isClassTenEnglish = grade === "10" && subject === "english";
     const isClassTenNepali = grade === "10" && subject === "nepali";
+    const isClassTenSocialStudies = grade === "10" && subject === "social-studies";
     const isClassNineNepali = grade === "9" && subject === "nepali";
     const isClassNineComputer = grade === "9" && subject === "computer";
     const isClassEightMathematics = grade === "8" && subject === "mathematics";
@@ -51,6 +52,8 @@
     const notesQuestionBank = notesViewer.querySelector("#notes-question-bank");
     const notesPrevious = notesViewer.querySelector(".notes-previous");
     const notesNext = notesViewer.querySelector(".notes-next");
+    const notesActivitiesOption = notesViewer.querySelector("#notes-activities-option");
+    const notesPracticeQuestionsOption = notesViewer.querySelector("#notes-practice-questions-option");
     const pastQuestionGrade = pastQuestionViewer.querySelector("#past-question-grade");
     const pastQuestionSubject = pastQuestionViewer.querySelector("#past-question-subject");
     const pastQuestionContent = pastQuestionViewer.querySelector("#past-question-content");
@@ -132,9 +135,24 @@
         { id: "unit17", title: "Countries and Towns", notesPath: notesFilePath("unit17") },
         { id: "unit18", title: "Media and Entertainment", notesPath: notesFilePath("unit18") }
     ];
+    const classTenSocialStudiesChapters = [
+        { id: "1samaj", title: "सामाजिकीकरण" },
+        { id: "2bikas", title: "मानव विकास सूचकाङ्क (Human Development Index - HDI)" },
+        { id: "3mulyamanyeta", title: "हाम्रा राष्ट्रिय सम्पदा" },
+        { id: "4samasya", title: "मानव बेचबिखन : एक गम्भीर सामाजिक समस्या" },
+        { id: "5nagarik", title: "व्यवस्थापिका" },
+        { id: "6prithivi", title: "हावापानीमा प्रभाव पार्ने तत्त्वहरू" },
+        { id: "7bigat", title: "वि.सं. २००७ सालको क्रान्ति र दिल्ली सम्झौता" },
+        { id: "8aarthik", title: "उर्जा र विकास" },
+        { id: "9antarastriya", title: "नेपालको परराष्ट्र नीति" },
+        { id: "10janasankhya", title: "नेपालको जनसङ्ख्याको आकार र वृद्धिदर" }
+    ].map(chapter => ({
+        ...chapter,
+        notesPath: `classes/class-10/notes/social/${chapter.id}.md`
+    }));
 
     function notesFilePath(chapterId) {
-        return `data/notes/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}/${encodeURIComponent(chapterId)}.md`;
+        return `classes/class-${encodeURIComponent(grade)}/notes/${encodeURIComponent(subject)}/${encodeURIComponent(chapterId)}.md`;
     }
 
     function fallbackChapters() {
@@ -177,7 +195,7 @@
             return [{
                 id: "formula",
                 title: "Mathematics Formula Sheet",
-                notesPath: "data/notes/class-8/math/formula.md"
+                notesPath: "classes/class-8/notes/math/formula.md"
             }];
         }
         if (isClassNineComputer) {
@@ -194,6 +212,7 @@
         }
         if (isClassTenComputer) return classTenComputerChapters;
         if (isClassTenEnglish) return classTenEnglishChapters;
+        if (isClassTenSocialStudies) return classTenSocialStudiesChapters;
         if (isClassTenNepali) {
             return classTenNepaliChapters.map(chapter => ({
                 ...chapter,
@@ -220,11 +239,11 @@
                 { id: "bhabishya_nirman", title: "भविष्य निर्माण" }
             ].map(chapter => ({
                 ...chapter,
-                notesPath: `data/notes/class-9/nepali/${chapter.id}.md`
+                notesPath: `classes/class-9/notes/nepali/${chapter.id}.md`
             }));
         }
 
-        const url = `data/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}.json`;
+        const url = `classes/class-${encodeURIComponent(grade)}/data/${encodeURIComponent(subject)}.json`;
         let response;
         try {
             response = await fetch(url);
@@ -766,10 +785,7 @@
         notesViewer.setAttribute("aria-label", `Class ${grade} ${title} ${resourceName.toLowerCase()}`);
         notesGrade.textContent = grade === "10" ? "SEE Class 10" : `Class ${grade}`;
         notesSubject.textContent = title;
-        notesViewer.classList.toggle("is-classroom-activities", isActivities);
-        notesViewer.querySelector(".notes-chapters > p").innerHTML = isActivities
-            ? '<i class="fas fa-list" aria-hidden="true"></i> Activities &amp; Projects'
-            : '<i class="fas fa-list" aria-hidden="true"></i> Chapters';
+        notesViewer.classList.remove("is-classroom-activities");
         notesContent.replaceChildren();
         appendText(notesContent, "p", `Loading ${resourceName.toLowerCase()} chapter list...`);
         document.getElementById("notes-back-to-resources").href =
@@ -779,12 +795,21 @@
         notesQuestionBank.innerHTML = '<i class="fas fa-clipboard-list" aria-hidden="true"></i> Question Bank';
         notesViewer.querySelector("#notes-back-to-resources").focus();
 
-        if (isActivities) {
-            notesChapterList.replaceChildren();
+        async function showClassroomActivities() {
+            notesPracticeQuestionsOption.classList.remove("is-active");
+            notesPracticeQuestionsOption.removeAttribute("aria-current");
+            notesChapterList.querySelectorAll("button").forEach(button => {
+                button.classList.remove("is-active");
+                button.removeAttribute("aria-current");
+            });
+            notesActivitiesOption.classList.add("is-active");
+            notesActivitiesOption.setAttribute("aria-current", "page");
             notesExerciseLink.hidden = true;
             notesViewer.querySelector(".notes-chapter-pagination").hidden = true;
+            notesContent.replaceChildren();
+            appendText(notesContent, "p", "Loading classroom activities...");
             const requestId = ++activeNoteRequest;
-            const activityPath = `data/classroom-activities/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}.md`;
+            const activityPath = `classes/class-${encodeURIComponent(grade)}/data/class-activity/${encodeURIComponent(subject)}.md`;
             try {
                 const markdown = await loadMarkdown(activityPath);
                 if (requestId !== activeNoteRequest) return;
@@ -801,6 +826,66 @@
                 appendText(notesContent, "h2", "Classroom Activities could not be loaded");
                 appendText(notesContent, "p", error.message);
             }
+        }
+
+        async function showPracticeQuestions() {
+            notesActivitiesOption.classList.remove("is-active");
+            notesActivitiesOption.removeAttribute("aria-current");
+            notesChapterList.querySelectorAll("button").forEach(button => {
+                button.classList.remove("is-active");
+                button.removeAttribute("aria-current");
+            });
+            notesPracticeQuestionsOption.classList.add("is-active");
+            notesPracticeQuestionsOption.setAttribute("aria-current", "page");
+            notesExerciseLink.hidden = true;
+            notesViewer.querySelector(".notes-chapter-pagination").hidden = true;
+            notesContent.replaceChildren();
+            appendText(notesContent, "p", "Loading practice questions...");
+
+            const requestId = ++activeNoteRequest;
+            const practicePath = `classes/class-${encodeURIComponent(grade)}/data/practice-questions/${encodeURIComponent(subject)}.md`;
+            try {
+                const markdown = await loadMarkdown(practicePath);
+                if (requestId !== activeNoteRequest) return;
+                notesContent.replaceChildren();
+                if (markdown) {
+                    renderMarkdown(markdown);
+                } else {
+                    appendText(notesContent, "h2", "Practice Questions");
+                    appendText(notesContent, "p", `Practice questions for Class ${grade} ${title} are being prepared.`);
+                }
+            } catch (error) {
+                if (!(error instanceof Error) || requestId !== activeNoteRequest) return;
+                notesContent.replaceChildren();
+                appendText(notesContent, "h2", "Practice Questions could not be loaded");
+                appendText(notesContent, "p", error.message);
+            }
+        }
+
+        notesActivitiesOption.classList.remove("is-active");
+        notesActivitiesOption.removeAttribute("aria-current");
+        notesActivitiesOption.onclick = () => void showClassroomActivities();
+        notesPracticeQuestionsOption.classList.remove("is-active");
+        notesPracticeQuestionsOption.removeAttribute("aria-current");
+        notesPracticeQuestionsOption.onclick = () => void showPracticeQuestions();
+        notesChapterList.onclick = event => {
+            const button = event.target.closest("button[data-note]");
+            if (button) {
+                notesActivitiesOption.classList.remove("is-active");
+                notesActivitiesOption.removeAttribute("aria-current");
+                notesPracticeQuestionsOption.classList.remove("is-active");
+                notesPracticeQuestionsOption.removeAttribute("aria-current");
+                notesViewer.querySelector(".notes-chapter-pagination").hidden = false;
+            }
+        };
+
+        if (isActivities) {
+            try {
+                initializeChapterNavigation(await loadNoteChapters());
+            } catch (error) {
+                if (!(error instanceof Error)) throw error;
+            }
+            void showClassroomActivities();
             return;
         }
 
@@ -825,11 +910,6 @@
                 { id: "pabson_finalterm", title: "PABSON Final Terminal Examination" }
             ];
         }
-        if (grade === "10" && subject === "computer") {
-            return [
-                { id: "practice-questions", title: "Practice Question Bank", solutionsId: "solutions" }
-            ];
-        }
         return [];
     }
 
@@ -843,7 +923,7 @@
         pastQuestionContent.replaceChildren();
         appendText(pastQuestionContent, "p", "Loading question paper...");
         const paperPath =
-            `data/past-question-papers/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}/${encodeURIComponent(paper.id)}.md`;
+            `classes/class-${encodeURIComponent(grade)}/data/past-question-papers/${encodeURIComponent(subject)}/${encodeURIComponent(paper.id)}.md`;
 
         try {
             const markdown = await loadMarkdown(paperPath);
@@ -858,7 +938,7 @@
             renderMarkdown(markdown, pastQuestionContent);
             if (paper.solutionsId) {
                 const solutionPath =
-                    `data/past-question-papers/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}/${encodeURIComponent(paper.solutionsId)}.md`;
+                    `classes/class-${encodeURIComponent(grade)}/data/past-question-papers/${encodeURIComponent(subject)}/${encodeURIComponent(paper.solutionsId)}.md`;
                 addSolutionsToggle(pastQuestionContent, requestId, solutionPath);
             }
         } catch (error) {

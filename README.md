@@ -4,7 +4,12 @@
 
 - HTML pages and `CNAME` stay at the repository root for GitHub Pages.
 - `assets/images/` contains site images and the favicon.
-- `assets/documents/` contains the downloadable CV.
+- `assets/documents/` contains personal downloads such as the CV.
+- `classes/class-N/` keeps each grade's learning content together:
+  - `data/` contains subject JSON, `practice-questions/`, `class-activity/`, and `past-question-papers/`.
+  - `documents/` contains book PDFs and other class documents.
+  - `notes/` contains subject and chapter Markdown files.
+- `assets/documents/resume.pdf` is the personal CV download.
 - `css/` and `js/` contain stylesheets and browser scripts.
 - `scripts/` contains the Medium article feed updater.
 

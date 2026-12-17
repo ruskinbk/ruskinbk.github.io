@@ -52,7 +52,7 @@
       "resources": {
         "book": {
           "title": "Open Chapter Book",
-          "url": "assets/documents/class-9/computer/book/1 Computer System.pdf"
+          "url": "classes/class-9/documents/computer/book/1 Computer System.pdf"
         }
       }
     },
@@ -62,7 +62,7 @@
       "resources": {
         "book": {
           "title": "Open Chapter Book",
-          "url": "assets/documents/class-9/computer/book/2 Number System.pdf"
+          "url": "classes/class-9/documents/computer/book/2 Number System.pdf"
         }
       }
     },
@@ -72,7 +72,7 @@
       "resources": {
         "book": {
           "title": "Open Chapter Book",
-          "url": "assets/documents/class-9/computer/book/3 Block Programming.pdf"
+          "url": "classes/class-9/documents/computer/book/3 Block Programming.pdf"
         }
       }
     },
@@ -82,7 +82,7 @@
       "resources": {
         "book": {
           "title": "Open Chapter Book",
-          "url": "assets/documents/class-9/computer/book/4 Web Technology.pdf"
+          "url": "classes/class-9/documents/computer/book/4 Web Technology.pdf"
         }
       }
     },
@@ -92,7 +92,7 @@
       "resources": {
         "book": {
           "title": "Open Chapter Book",
-          "url": "assets/documents/class-9/computer/book/5 Internet and Social Media.pdf"
+          "url": "classes/class-9/documents/computer/book/5 Internet and Social Media.pdf"
         }
       }
     },
@@ -102,7 +102,7 @@
       "resources": {
         "book": {
           "title": "Open Chapter Book",
-          "url": "assets/documents/class-9/computer/book/6 Cyber Security and Digital Citizenship.pdf"
+          "url": "classes/class-9/documents/computer/book/6 Cyber Security and Digital Citizenship.pdf"
         }
       }
     },
@@ -112,7 +112,7 @@
       "resources": {
         "book": {
           "title": "Open Chapter Book",
-          "url": "assets/documents/class-9/computer/book/7 Concept of Programming.pdf"
+          "url": "classes/class-9/documents/computer/book/7 Concept of Programming.pdf"
         }
       }
     }

@@ -92,7 +92,7 @@
         openPdfViewer(link.dataset.pdfUrl, link.dataset.chapterTitle);
     });
 
-    fetch(`data/class-${encodeURIComponent(grade)}/${encodeURIComponent(subject)}.json`)
+    fetch(`classes/class-${encodeURIComponent(grade)}/data/${encodeURIComponent(subject)}.json`)
         .then(response => {
             if (!response.ok) throw new Error("Subject resources could not be loaded.");
             return response.json();

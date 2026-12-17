@@ -23,7 +23,7 @@
 
 .resource-options {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 14px;
 }
 
@@ -124,13 +124,33 @@
     grid-template-columns: minmax(250px, 310px) minmax(0, 1fr);
 }
 
-.class-notes-viewer.is-classroom-activities .notes-reader-layout {
-    grid-template-columns: minmax(0, 1fr);
-}
-
-.class-notes-viewer.is-classroom-activities .notes-chapters,
 .class-notes-viewer .notes-chapter-pagination[hidden] {
     display: none;
+}
+
+.class-notes-viewer .notes-activities-option {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 9px;
+    margin: 0 0 8px;
+    padding: 13px 15px;
+    border: 0;
+    border-radius: 2px;
+    background: transparent;
+    color: var(--course-ink);
+    cursor: pointer;
+    font: 400 14px/1.5 "DM Sans", sans-serif;
+    text-align: left;
+}
+
+.class-notes-viewer .notes-activities-option:hover {
+    background: rgba(180, 154, 112, .14);
+}
+
+.class-notes-viewer .notes-activities-option.is-active {
+    background: var(--course-ink);
+    color: var(--course-paper);
 }
 
 .question-paper-list {
