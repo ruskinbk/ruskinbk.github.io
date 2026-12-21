@@ -26,6 +26,7 @@
     const isClassTenSocialStudies = grade === "10" && subject === "social-studies";
     const isClassNineNepali = grade === "9" && subject === "nepali";
     const isClassNineComputer = grade === "9" && subject === "computer";
+    const isClassSevenComputer = grade === "7" && subject === "computer";
     const isClassEightMathematics = grade === "8" && subject === "mathematics";
 
     document.title = `Class ${grade} ${title} Resources | RuskinBK`;
@@ -96,6 +97,26 @@
         { id: "5internet", title: "Internet and Social Media" },
         { id: "6cybersec", title: "Cyber Security and Digital Citizenship" },
         { id: "7progpython", title: "Concept of Programming" }
+    ];
+    const classSevenComputerChapters = [
+        { id: "1fundamentals", title: "Computer Fundamentals" },
+        { id: "2history", title: "History of Computer" },
+        { id: "3generation", title: "Generations of Computer" },
+        { id: "4hardware_software", title: "Computer Hardware and Software" },
+        { id: "5classification", title: "Classification of Computer" },
+        { id: "6os", title: "Operating System" },
+        { id: "7word", title: "Microsoft Word" },
+        { id: "8excel", title: "Microsoft Excel" },
+        { id: "9ppt", title: "Microsoft PowerPoint" },
+        { id: "10ict", title: "ICT" },
+        { id: "11virus", title: "Computer Virus" },
+        { id: "12network", title: "Computer Network" },
+        { id: "13network", title: "Computer Network" },
+        { id: "14numbersys", title: "Number System" },
+        { id: "15photoshop", title: "Adobe Photoshop" },
+        { id: "16multimedia", title: "Multimedia" },
+        { id: "17progtools", title: "Programming Tools" },
+        { id: "18qbasic", title: "QBASIC Programming" }
     ];
     const classTenNepaliChapters = [
         { id: "1ujyalo_yatra", title: "उज्यालो यात्रा" },
@@ -200,6 +221,12 @@
         }
         if (isClassNineComputer) {
             return classNineComputerChapters.map(chapter => ({
+                ...chapter,
+                notesPath: notesFilePath(chapter.id)
+            }));
+        }
+        if (isClassSevenComputer) {
+            return classSevenComputerChapters.map(chapter => ({
                 ...chapter,
                 notesPath: notesFilePath(chapter.id)
             }));
