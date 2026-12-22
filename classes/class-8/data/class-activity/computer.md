@@ -33,3 +33,5 @@ Imagine that you are going to develop a website that helps people manage differe
 - You may use colours, borders and diagrams to make your proposal attractive.
 
 Here is the demo proposal:
+
+[View the demo proposal](https://docs.google.com/document/d/140vdOjvSIR-ap_S-aoPTDlXaN7ZtI9tv7ku0uwiCSdw/edit?tab=t.0)
