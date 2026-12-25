@@ -1,11 +1,11 @@
-Work and Leisure
+# Work and Leisure
 As mentioned earlier, there are two parts under Work and Leisure, and we will be solving some exercises from Reading Part I, which is titled “Cabbage White.”
 
 Cabbage White
 
 This section tells the story of two children, Sarah and Jamie, who go looking for work instead of attending school and end up taking a job pulling caterpillars off a farmer’s cabbage patch. What starts out as a simple task turns into an overwhelming struggle once they realise just how many caterpillars are actually hiding in the field, pushing them to come up with a clever way to finish the job.
 
-A. Match the following meanings in the left column with the correct words in the right.
+## A. Match the following meanings in the left column with the correct words in the right.
 a. to laugh at somebody in an unkind way ➜ mock
 b. very unpleasant ➜ hideous
 c. to twist and turn body or part of it with quick, short movements ➜ wriggle
@@ -15,7 +15,7 @@ f. to ask for something in a serious and emotional way ➜ plead
 g. to make a facial expression indicating disapproval ➜ frown
 h. to argue or disagree strongly with somebody ➜ dispute
 
-B. The word tiptoe refers to the way of walking with one’s heels off the ground, in order to make them taller or to move very quietly. Consult a dictionary and find the meanings of the following words related to walking.
+## B. The word tiptoe refers to the way of walking with one’s heels off the ground, in order to make them taller or to move very quietly. Consult a dictionary and find the meanings of the following words related to walking.
 sneak ➜ to move quietly and secretly to avoid being seen or heard
 stroll ➜ to walk in a relaxed, unhurried way, often just for pleasure
 lurch ➜ to walk in a sudden, unsteady way, as if about to fall
@@ -23,19 +23,13 @@ stagger ➜ to walk unsteadily from side to side, often because of tiredness or 
 stride ➜ to walk with long, confident, purposeful steps
 stumble ➜ to trip or lose balance briefly while walking, usually over something in the way
 
-C. Answer these questions.
+## C. Answer these questions.
 a. Why do you think the man frowned his face when Sarah and Jamie gave him their school card?
 Ans: The man likely frowned because he was uneasy about seeing two children looking for work instead of being in school, and he may have felt that their place should have been in the classroom rather than in his field.
 
 b. Why were Sarah and Jamie looking for a job instead of going to school?
 Ans: They were most likely looking for work because of financial difficulty at home, needing to earn some money to help support themselves or their family rather than attend school that day.
 
-More Read
-Growth and Depreciation Class 10 Mathematics
-Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
- Information and Communication Technology Class 10 Science Notes | Chapter 13
 c. Why was the man ready to give them work in his farm?
 Ans: The man agreed to hire them because he needed extra hands to clear the caterpillars off his cabbage crop, and the two children seemed willing and available to take on the task.
 
@@ -57,13 +51,7 @@ Ans: Not entirely. While they may have felt some relief once the caterpillars we
 i. Why did they run away from the farm secretly?
 Ans: They likely slipped away quietly because they no longer wanted to continue with such a demanding job, choosing to leave rather than face more of the same exhausting work.
 
-More Read
-Universe Class 10 Science Notes
-Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
- Ghar Ko Maya Class 10 Nepali Exercise | Chapter 14 Full Notes
-D. Read the story and write ‘True’ for true statements, and ‘False’ for false ones. If the information is not given in the text write ‘Not Given’.
+## D. Read the story and write ‘True’ for true statements, and ‘False’ for false ones. If the information is not given in the text write ‘Not Given’.
 a. Sarah and Jamie’s parents were unable to work to support the family.
 ➜ Not Given
 
@@ -82,10 +70,10 @@ e. Sarah’s idea finally worked to finish off their job.
 f. They were caught by the farm owner while running away.
 ➜ False
 
-Grammar I: Modal Verbs
+# Grammar I: Modal Verbs
 You should pay attention to the grammar questions solved below because modal verb questions like these will come in your SEE Examinations.
 
-A. Read the story and tell what the underlined modal verbs are used for.
+## A. Read the story and tell what the underlined modal verbs are used for.
 All he could see on the clear water was a little fish.
 ➜ “could” indicates ability
 
@@ -107,7 +95,7 @@ But I must play a trick on the octopus.
 The poor Heron had to be content for breakfast on a tiny snail.
 ➜ “had to” expresses obligation or necessity
 
-B. Complete the sentences below with the correct words given below (could, can’t, must, may, should, might, would).
+## B. Complete the sentences below with the correct words given below (could, can’t, must, may, should, might, would).
 a. This ……… be Safal’s coat. It is too small for him.
 ➜ can’t
 
@@ -129,7 +117,7 @@ f. Sanam has been working in the field all day. She ……… be tired.
 g. The film is really wonderful. You ……… see it at least once.
 ➜ should
 
-C. Complete the sentences below with must or can’t in the blank spaces.
+## C. Complete the sentences below with must or can’t in the blank spaces.
 a. The man is looking around. He ……… be lost.
 ➜ must
 
@@ -151,7 +139,7 @@ f. This ……… be Sumana’s book. There is a stamp of the library on it.
 g. He ……… have had hard times. He has lost his job and has to support his elderly parents.
 ➜ must
 
-Writing I: Job Application
+# Writing I: Job Application
 Reading I was based on how Sarah and Jamie went looking for work. Now, let’s solve the first writing section of this unit, which asks you to write a job application in the correct order and format. Please pay attention to the structure below, since it’s important from an exam point of view.
 
 Write a job application for the position mentioned, following the correct format.
@@ -203,7 +191,7 @@ Yours sincerely,
 # Reading II: Leave This Chanting and Singing
 The poem gently pushes back against the idea of worshipping through empty rituals behind closed temple doors. It suggests that the divine isn’t found through chanting, singing, or repeated prayer alone, but in the sweat and effort of ordinary people doing hard physical work out in the open, like farmers and labourers. It encourages the reader to step outside of formal worship and instead find meaning by joining in the toil of everyday life.
 
-A. Find the words from the poem which have the following meanings.
+## A. Find the words from the poem which have the following meanings.
 a. a small piece of glass or stone threaded with others to make a necklace
 ➜ beads
 
@@ -222,25 +210,19 @@ e. the state of being rescued from danger, evil or pain
 f. a substance that produces a pleasant smell when you burn it
 ➜ incense
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
 g. covered with marks
 ➜ stained
 
 h. hard unpleasant work that makes you very tired
 ➜ toil
 
-B. Find the modern equivalents of the following archaic words used in the poem.
+## B. Find the modern equivalents of the following archaic words used in the poem.
 a. dost ➜ do
 b. thou ➜ you
 c. thine ➜ yours
 d. thy ➜ your
 
-C. Answer the following questions.
+## C. Answer the following questions.
 a. Who is the poem addressed to?
 Ans: The poem is addressed to those who spend their time chanting, singing, and counting prayer beads while shut away inside a temple.
 
@@ -253,12 +235,6 @@ Ans: People try to find god inside temples, in quiet, closed off spaces meant fo
 d. Where, according to the speaker, does the god actually reside?
 Ans: According to the speaker, god is actually present among ordinary working people, such as farmers ploughing fields and labourers building roads.
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
 e. How can people have a glimpse of god?
 Ans: People can catch a glimpse of god by stepping out of their rituals and truly seeing the divine reflected in the honest work of others around them.
 
@@ -268,10 +244,10 @@ Ans: The speaker suggests that god cannot simply lift people out of their strugg
 g. What does the speaker ask people to do in the last stanza?
 Ans: In the final stanza, the speaker urges people to set aside their meditation, flowers, and incense, and instead join god directly in the sweat and toil of everyday labour, without fear of getting their clothes dirty in the process.
 
-Grammar II: Imperative Sentences
+# Grammar II: Imperative Sentences
 Now let’s move on to the Grammar sections of the Work and Leisure unit. You need to pay attention to these sections, as they will appear in your SEE exam.
 
-A. Match the following imperative sentences with their functions.
+## A. Match the following imperative sentences with their functions.
 a. Kindly tell me where the bus park is. ➜ making a request
 b. Go straight and take the first turn on your right. ➜ giving direction
 c. Cook the rice in medium heat until it turns tender. ➜ giving instruction
@@ -282,7 +258,7 @@ g. Put your hands up! ➜ making a command
 h. Get out of here at once. ➜ making an order
 i. Let’s go for a walk. ➜ suggesting
 
-B. Change the following imperative sentences into negative.
+## B. Change the following imperative sentences into negative.
 a. Turn left at the junction.
 ➜ Don’t turn left at the junction.
 
@@ -304,7 +280,7 @@ f. Please help the man get out of the well.
 g. Instruct the people about how they should work.
 ➜ Don’t instruct the people about how they should work.
 
-Writing II: Rules and Regulations
+# Writing II: Rules and Regulations
 In the first writing part of the Work and Leisure unit, we learned how to write a job application. Now, in the second part of writing, we will learn to draft a set of rules and regulations for visitors at a given place. A demo is given below.
 
 Write a set of rules and regulations for the visitors in a library and a hospital.

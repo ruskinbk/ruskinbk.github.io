@@ -5,7 +5,7 @@ Kathmandu-Terai/Madhesh Fast Track
 
 This section describes the Kathmandu-Terai/Madhesh Fast Track, a major highway project connecting Kathmandu to the Terai region of Nepal. It explains the scale of the project, its expected benefits for travel time, fuel savings, tourism, and regional development, along with some of the practical challenges the project faces.
 
-B. Complete the following sentences choosing the best alternatives.
+## B. Complete the following sentences choosing the best alternatives.
 a. The total length of KTFT from Khokana to Nijgadh is ………
 ➜ 72.5 km.
 
@@ -18,13 +18,7 @@ c. The main challenge of the project upon completion is ………
 d. According to the writer, the success of completing the project depends on ………
 ➜ socio-economic benefits.
 
-More Read
-Growth and Depreciation Class 10 Mathematics
-Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
- Information and Communication Technology Class 10 Science Notes | Chapter 13
-C. Answer these questions.
+## C. Answer these questions.
 a. What type of project is Kathmandu-Terai/Madhesh Fast Track?
 Ans: It is a mega highway project considered to be of major strategic importance for Nepal.
 
@@ -40,7 +34,7 @@ Ans: Building complex structures like tall bridges and twin tunnels introduces N
 e. How does the project help the people living in the Eastern Terai?
 Ans: It gives them faster, more reliable access to Kathmandu, which in turn improves their access to healthcare, education, jobs, wider markets, and the Nijgadh International Airport currently under construction nearby.
 
-D. How is KTFT likely to affect the environment? Discuss.
+## D. How is KTFT likely to affect the environment? Discuss.
 Ans: A project of this scale is bound to have both good and bad effects on the surrounding environment, and it’s worth weighing both sides.
 
 Deforestation is a real concern, since clearing land for the highway removes trees and vegetation, which can disturb local ecosystems and increase soil erosion.
@@ -50,16 +44,10 @@ Cutting through forested areas risks fragmenting wildlife habitats and disruptin
 Poor waste management during construction could also lead to pollution of nearby rivers and water sources if not handled carefully.
 That said, most of these impacts can be reduced through proper environmental planning, ongoing monitoring, and sticking closely to environmental regulations throughout the project. Balancing the clear economic benefits of the fast track with responsible environmental practices is really what will determine whether the project ends up being a long term success.
 
-More Read
-Universe Class 10 Science Notes
-Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
- Ghar Ko Maya Class 10 Nepali Exercise | Chapter 14 Full Notes
-Grammar I: Future Tenses (Part I)
+# Grammar I: Future Tenses (Part I)
 You should pay attention to the grammar questions solved below because future tense questions like these will come in your SEE Examinations.
 
-A. Match the sentence halves in A with B to form sentences.
+## A. Match the sentence halves in A with B to form sentences.
 a. Hurry up! ➜ We’re leaving in ten minutes.
 b. Tonight, ➜ they’ll be watching a movie in a theatre.
 c. We will have arrived home ➜ by this time Sunday.
@@ -67,7 +55,7 @@ d. It’s definite. ➜ My friends and I are going to travel next winter.
 e. I think ➜ he will be rich and famous one day.
 f. ➜ I will have arrived at this time next week.
 
-B. Complete the sentences with the correct form of the verb in brackets. Use the future simple, be going to, future perfect or future continuous.
+## B. Complete the sentences with the correct form of the verb in brackets. Use the future simple, be going to, future perfect or future continuous.
 a. As per the schedule, the exam ……… (start) at exactly 11 o’clock.
 ➜ will start
 
@@ -98,7 +86,7 @@ i. If you touch the stove, you ……… (burn) yourself.
 j. Next week at this time we ……… (fly) to Dubai for a trip.
 ➜ will be flying
 
-Writing I: Report Writing
+# Writing I: Report Writing
 Reading I introduced us to the Kathmandu-Terai/Madhesh Fast Track project. Now, let’s solve the first writing section of this unit, which asks you to write a report on a development project in your own community. Please pay attention to how it’s structured, since it’s important from an exam point of view.
 
 There may be different development works ongoing in your community. Study one of them and write a report on it. Take the text in Reading I as a sample.
@@ -131,7 +119,7 @@ We have completed all the exercises of Reading Part I (“Kathmandu-Terai/Madhes
 Contents
 In this well known sonnet, Wordsworth describes crossing Westminster Bridge early one morning and being struck by the quiet beauty of the sleeping city of London below him. He compares the still, majestic skyline to the natural world he usually associates with beauty, valleys, hills, and open skies, expressing genuine surprise at how deeply moved he feels by an urban scene rather than a natural landscape.
 
-A. Consult a dictionary and write the meanings of the following words.
+## A. Consult a dictionary and write the meanings of the following words.
 a. doth ➜ an old fashioned form of “does”
 b. majesty ➜ impressive beauty or grandeur that commands respect
 c. domes ➜ large, rounded, roof-like structures on top of a building
@@ -140,12 +128,12 @@ e. splendor ➜ great and impressive beauty
 f. glideth ➜ an old fashioned form of “glides,” meaning to move smoothly
 g. mighty ➜ very powerful, strong, or impressively large
 
-B. Complete the summary of the poem choosing the correct words/phrases.
+## B. Complete the summary of the poem choosing the correct words/phrases.
 Ans: The poem captures the speaker’s reaction to the view he sees while crossing Westminster Bridge early one morning. Struck by how beautifully the sleeping city blends with the natural world around it, he suggests that anyone who could pass by such a sight without being moved must be lacking in feeling altogether.
 
 He describes the city as if it were wearing a simple but stunning garment made of morning light, with its buildings standing out clearly in the crisp, quiet air, since there’s no haze to soften the view. He finds it striking that sunlight falling on the city can feel just as beautiful as it does over open countryside, and he’s surprised by just how calm and peaceful the busy city feels in that stillness. Below him, the river moves along quietly, and the whole city seems to rest peacefully before the day’s activity begins.
 
-C. Answer these questions.
+## C. Answer these questions.
 a. When was the poem composed?
 Ans: The poem was composed on the third of September, 1802.
 
@@ -155,12 +143,6 @@ Ans: According to the speaker, anyone capable of walking past that view without 
 c. How does the poet describe the beauty of morning?
 Ans: He describes the morning as calm, majestic, and almost sacred in its stillness, with the whole city appearing peaceful and untouched before the day begins.
 
-More Read
-Growth and Depreciation Class 10 Mathematics
-Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
- Information and Communication Technology Class 10 Science Notes | Chapter 13
 d. What does the word ‘garment’ refer to? Who is wearing it?
 Ans: The word refers to the soft morning light draping over the city, and it is the city of London itself that is described as wearing it.
 
@@ -176,26 +158,20 @@ Ans: He paints London as a majestic, almost dreamlike city at peace with itself,
 h. What is the main theme of the poem?
 Ans: The poem is really about finding unexpected beauty and peace in an urban setting, showing that the kind of calm and majesty usually associated with nature can be found in a sleeping city too.
 
-D. Does your city or village look similar to London early in the morning? Tell your friends.
+## D. Does your city or village look similar to London early in the morning? Tell your friends.
 Ans: In many ways, yes. Early in the morning, before the usual traffic and noise take over, our town has a similar kind of quiet stillness to what Wordsworth describes. The streets are nearly empty, the light is soft, and even the busiest roads feel calm for a short while.
 
 We obviously don’t have grand domes or towers like London, but the surrounding hills catch the early sunlight in a way that feels genuinely beautiful, and the nearby river looks especially peaceful before anyone’s out and about. It’s a nice reminder that this kind of quiet, everyday beauty isn’t unique to famous cities, it’s just easier to notice if you actually pay attention to it.
 
-More Read
-Universe Class 10 Science Notes
-Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
- Ghar Ko Maya Class 10 Nepali Exercise | Chapter 14 Full Notes
-Grammar II: Future Tenses (Part II)
+# Grammar II: Future Tenses (Part II)
 Now let’s move on to the Grammar sections of the Nature and Development unit. You need to pay attention to these sections, as they will appear in your SEE exam.
 
-A. Choose the correct answers and complete the text.
+## A. Choose the correct answers and complete the text.
 Ans: My uncle’s family usually comes to stay with us for Dashain, but this Dashain we are going to visit them instead. They live in a village in Kalikot. I can hardly wait. I will have a fantastic time there. School holidays will start on Friday, and we are going to leave the following morning.
 
 At this time next week, I will be trekking to Rara Lake with my cousin, Sunil. He’s an experienced trekker, and I will be practising rock climbing with him every day. On the last day of our visit, Sunil’s dad is going to take us to visit Manma, the district headquarters. I hope by then I will have explored a lot about the life of people in Karnali. I will have got a lot of experience of trekking by the time we get back to Kathmandu after Dashain.
 
-B. Complete each sentence using the correct form of the verb in brackets. Use the future simple, be going to, future continuous, future perfect or future perfect continuous tenses.
+## B. Complete each sentence using the correct form of the verb in brackets. Use the future simple, be going to, future continuous, future perfect or future perfect continuous tenses.
 a. Tennis practice starts at 10, and we plan to play for two hours. By 12 o’clock, ……… (finish).
 ➜ we will have finished
 
@@ -211,7 +187,7 @@ d. Look at those clouds. ……… (rain).
 e. Let’s hurry up. The children are alone at home. By the time we reach home, ……… (stay) alone at home for two hours.
 ➜ the children will have been staying
 
-Writing II: Notice Writing
+# Writing II: Notice Writing
 In the first writing part of the Nature and Development unit, we learned how to write a report. Now, in the second part of writing, we will learn how to write a school notice about an upcoming event. A demo is given below.
 
 Imagine you are the secretary of the Child Club of your school. Write a notice on behalf of your Child Club about a programme that you are going to organize soon.
@@ -240,7 +216,7 @@ For any queries, please contact [Contact Person/Details].
 [Your Name]
 Secretary, Child Club
 
-Project Work: National Pride Projects
+## Project Work: National Pride Projects
 Consult the internet and make a list of the projects of national pride and find out which of them will have direct benefits to you.
 
 Ans: Some of Nepal’s major projects of national pride include the following.

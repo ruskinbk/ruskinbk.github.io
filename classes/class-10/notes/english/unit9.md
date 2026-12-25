@@ -5,7 +5,7 @@ Pratap Malla
 
 This section is a short biography of Pratap Malla, one of the most notable kings of the Kathmandu Valley during the Malla period. It covers how he came to power, his skill in diplomacy that kept his kingdom safe from rival states, and his lasting contributions to art, literature, and architecture, many of which can still be seen in Kathmandu today.
 
-A. Complete the following sentences with the correct words from the text.
+## A. Complete the following sentences with the correct words from the text.
 a. Queen Rajendra Laxmi ruled the country as a ……… because her son Rana Bahadur Shah was too young.
 ➜ regent
 
@@ -18,12 +18,6 @@ c. Many temples had their domes made of ………
 d. As the original trophy was stolen, they made the exact ……… of the Tharu hat.
 ➜ replica
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
 e. Madhav Prasad Ghimire was conferred the title ……… in 2003.
 ➜ Rastrakavi
 
@@ -33,7 +27,7 @@ f. The government honored Jhamak Kumari Ghimire for her contribution to ……�
 g. The British soldiers tried to invade Nepal but the brave Nepali people ……… them away.
 ➜ chased
 
-B. Choose the best alternative.
+## B. Choose the best alternative.
 a. Why did Pratap Malla keep his father in jail?
 ➜ Pratap Malla wanted to be the king soon.
 
@@ -46,13 +40,7 @@ c. Which of the following was not renovated by Pratap Malla?
 d. According to the text, which of the following did not happen during Pratap Malla’s reign?
 ➜ Invasion of Kantipur
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
-C. Answer these questions.
+## C. Answer these questions.
 a. Name two countries that had trade with Kantipur.
 Ans: Kantipur carried out trade with India and China during that period.
 
@@ -68,17 +56,18 @@ Ans: The title fits him reasonably well, since he genuinely supported poetry and
 e. Pratap Malla used to invite the intellectuals at his palace. What does this indicate about his personality as a king?
 Ans: This habit suggests he genuinely valued knowledge, art, and intellectual exchange, and that he saw himself not just as a political ruler but also as a patron who wanted his kingdom to be a centre of learning and culture.
 
-D. Pratap Malla contributed a lot to Nepali culture during his reign. Can you name some of them which still exist?
+## D. Pratap Malla contributed a lot to Nepali culture during his reign. Can you name some of them which still exist?
 Ans: Several of Pratap Malla’s contributions are still visible in the Kathmandu Valley today.
 
 Parts of Hanuman Dhoka Durbar Square, which he helped build and renovate, still stand as an important cultural landmark and UNESCO World Heritage Site.
 Rani Pokhari, the large pond he built in memory of his queen, remains a well known landmark in Kathmandu.
 His patronage of poetry, music, and drama left a lasting mark on Nepali literary and artistic traditions.
 Several temples and structures he renovated, including sites connected to Pashupatinath, continue to stand as places of religious and cultural importance.
-Grammar I: Simple Past and Past Continuous (Part I)
+
+# Grammar I: Simple Past and Past Continuous (Part I)
 You should pay attention to the grammar questions solved below because past tense questions like these will come in your SEE Examinations.
 
-A. Find the second part of each sentence, then change each verb into the correct form.
+## A. Find the second part of each sentence, then change each verb into the correct form.
 a. The alarm went off.
 ➜ Brinda was sleeping when the alarm went off.
 
@@ -94,7 +83,7 @@ d. When the doors opened.
 e. When we woke up.
 ➜ The audience was already rushing into the stadium when we woke up.
 
-B. Complete the sentences. Write in the correct form of each verb.
+## B. Complete the sentences. Write in the correct form of each verb.
 a. When I arrived home, my dad ……… (prepare) snacks for me.
 ➜ was preparing
 
@@ -113,7 +102,7 @@ e. I ……… (walk) along the way when I suddenly saw my grandfather following
 f. We ……… (travel) to Chitwan when the police stopped us on the way.
 ➜ were travelling
 
-C. Make sentences using the words given in the brackets. Use the correct forms of the verbs: simple past or past continuous.
+## C. Make sentences using the words given in the brackets. Use the correct forms of the verbs: simple past or past continuous.
 a. it/begin to snow/while we/return home
 ➜ It began to snow while we were returning home.
 
@@ -141,7 +130,7 @@ h. I/find the lost purse/while I/clean the room
 i. Dipisha/finish her homework/while her brother/watch TV
 ➜ Dipisha finished her homework while her brother was watching TV.
 
-Writing I: Opinion Essay
+# Writing I: Opinion Essay
 Reading I took us through the life and legacy of King Pratap Malla. Now, let’s solve the first writing section of this unit, which asks you to give your opinion on whether studying history is worthwhile. Please pay attention to how it’s structured, since it’s important from an exam point of view.
 
 Some people think studying history is just a waste of time while others think that it is essential. What do you think of these ideas? Write your opinion in about 200 words.
@@ -162,7 +151,7 @@ We have completed all the exercises of Reading Part I (“Pratap Malla”) of th
 Contents
 This section explores the strict, often surprising etiquette that surrounds gifting flowers in Russian culture, where the type, colour, and even the number of flowers given can carry a very specific meaning, from red carnations tied to revolutionary history to white lilies associated with death rather than celebration.
 
-A. Find out the single words for the following meanings.
+## A. Find out the single words for the following meanings.
 a. a strong, usually pleasant smell
 ➜ fragrance
 
@@ -181,12 +170,6 @@ e. the act or process of producing children or baby animals
 f. enclose something in or as if in a capsule
 ➜ encapsulate
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
 g. a type of treatment which involves massaging the body with special fragrant oils
 ➜ aromatherapy
 
@@ -196,10 +179,10 @@ h. causing to be kept away
 i. to be a sign of something that will happen in the future
 ➜ foreshadow
 
-B. Words like gift-giving, heartwarming, cardboard, etc., are compound words. Make a list of such compound words from the text.
+## B. Words like gift-giving, heartwarming, cardboard, etc., are compound words. Make a list of such compound words from the text.
 Gift-giving, heartwarming, cardboard
 
-C. Complete the sentences below with the correct information from the text.
+## C. Complete the sentences below with the correct information from the text.
 a. People do not care which flowers they are receiving as long as ………
 ➜ the flowers are beautiful and they give joy
 
@@ -209,12 +192,6 @@ b. Flowers are gifted worldwide to ………
 c. Following the strict flower etiquette while gifting flowers in Russia ………
 ➜ saves you from offending people
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
 d. Red carnations symbolise ………
 ➜ the bloodshed and sacrifices produced by the Russian Social Democratic Workers’ Party of Bolsheviks
 
@@ -233,7 +210,7 @@ h. Chamomiles have medicinal values, so they can be used for ………
 i. We should not gift a white lily bouquet in a Russian wedding as it symbolises ………
 ➜ death
 
-D. Answer these questions.
+## D. Answer these questions.
 a. Mention any two reasons for which people gift flowers to others.
 Ans: People commonly gift flowers to express love or affection, and to congratulate someone or wish them well on a special occasion.
 
@@ -267,7 +244,7 @@ Ans: The rose and the daisy are two flowers traditionally used for fortune telli
 k. Which flower is mostly used in Russian weddings?
 Ans: The white lily is the flower most commonly associated with Russian weddings, although interestingly, gifting a bouquet of them is considered inappropriate since it also symbolises death.
 
-E. Do you know other flowers that are commonly used for gifting? Write the names of those flowers and the occasions on which they are gifted.
+## E. Do you know other flowers that are commonly used for gifting? Write the names of those flowers and the occasions on which they are gifted.
 Ans: Beyond the flowers mentioned in the text, several others are commonly gifted around the world for different occasions.
 
 Roses are given on occasions tied to romance, such as anniversaries or Valentine’s Day, since they represent love and beauty.
@@ -275,10 +252,11 @@ Sunflowers are often gifted to celebrate happy occasions like graduations, since
 Orchids are usually given for more formal occasions, such as a housewarming or a special congratulations, since they carry a sense of elegance.
 Marigolds are widely used in Nepal itself during festivals like Tihar, symbolising good fortune and used in garlands for both worship and celebration.
 Daisies are often given as a simple, friendly gesture, commonly associated with cheerfulness and new beginnings.
-Grammar II: Simple Past and Past Perfect (Part II)
+
+# Grammar II: Simple Past and Past Perfect (Part II)
 Now let’s move on to the Grammar sections of the History and Culture unit. You need to pay attention to these sections, as they will appear in your SEE exam.
 
-A. Complete the following sentences with the correct form of the verb in the brackets.
+## A. Complete the following sentences with the correct form of the verb in the brackets.
 a. The children ……… (arrive) five minutes ago.
 ➜ arrived
 
@@ -306,15 +284,15 @@ h. I ……… (have) my breakfast before I ……… (go) to work.
 i. The train ……… (leave) before we ……… (reach) the station.
 ➜ had left / reached
 
-B. Complete the story below with the correct form of the verbs given in the brackets.
+## B. Complete the story below with the correct form of the verbs given in the brackets.
 Ans: A young woman walked into a small shop in Birendranagar, Surkhet, and quietly slipped a few food items into her bag while the shopkeeper wasn’t looking. She had deliberately chosen a quiet moment when the street outside was nearly empty, timing it so she could slip away without anyone noticing. When the shopkeeper began checking the items, she handed him a thousand rupee note to pay.
 
 As soon as he opened the cash box to give her change, she suddenly grabbed the cash from inside and bolted out of the shop before he even had time to react. It was only once he checked the box afterward that he realised she had only managed to take about four hundred and fifty rupees, since she had left her own note behind in her hurry. In the end, her hastily planned theft hadn’t gone quite as smoothly as she must have hoped.
 
-Writing II: Story Writing
+# Writing II: Story Writing
 In the first writing part of the History and Culture unit, we learned how to write an opinion essay. Now, in the second part of writing, we will learn how to write short stories based on given outlines or opening lines. Two demos are given below.
 
-A. Write a story using the outline given: The Bat, the Birds, and the Beasts.
+## A. Write a story using the outline given: The Bat, the Birds, and the Beasts.
 
 Long ago, a bitter quarrel broke out between the birds of the sky and the beasts of the land, and both sides gathered their forces, ready for battle. Somewhere in between stood the bat, a strange little creature with wings like a bird but a furry body like a beast, unsure of where he truly belonged.
 
@@ -326,7 +304,7 @@ But both the birds and the beasts remembered how the bat had tried to please bot
 
 The story of the bat reminds us that trying to please everyone by refusing to stand for anything often leaves a person accepted by no one at all, and that honesty about who we are usually serves us far better than convenient loyalty.
 
-B. Write a story that begins with the sentence: “One warm summer afternoon an old owl was dozing when a grasshopper disturbed it with a very raspy song.”
+## B. Write a story that begins with the sentence: “One warm summer afternoon an old owl was dozing when a grasshopper disturbed it with a very raspy song.”
 
 One warm summer afternoon, an old owl was dozing peacefully in the hollow of a tree when a grasshopper’s loud, raspy singing broke through the quiet. Annoyed at being woken up, the owl leaned out and asked the grasshopper, quite sharply, if he could sing somewhere else or at least a little more softly.
 
@@ -338,7 +316,7 @@ Flattered by the compliment, the grasshopper hopped closer, tuning his voice and
 
 The story of the owl and the grasshopper is a reminder that flattery is often more dangerous than it first appears, and that it’s worth staying alert even when someone seems to be showering you with praise.
 
-Project Work: Timeline of a Nepali King
+## Project Work: Timeline of a Nepali King
 Collect information about one of the famous kings of Nepal. Then, write the major events that took place during his reign. Display the events in a timeline on a chart paper.
 
 Ans: Timeline: Major Events During the Reign of King Prithvi Narayan Shah

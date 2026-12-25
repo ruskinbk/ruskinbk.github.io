@@ -5,7 +5,7 @@ The First Olympic Games
 
 This section retells the Greek myth behind the origin of the Olympic Games, tracing the story from Tantalus’s punishment in the underworld to his grandson Pelops, who wins the hand of Princess Hippodamia through a dangerous chariot race, and whose victory feast is said to have inspired the very first Olympic Games.
 
-A. Complete the sentences with the words given below.
+## A. Complete the sentences with the words given below.
 Words to choose from: exquisite, inherited, underworld, embroidered, stew, decreed, mounted, rejoicing, furious, lush
 
 a. We are having ……… for lunch today.
@@ -17,12 +17,6 @@ b. The demon was sent to the ……… for his disobedience to the gods.
 c. The sleeves of his coat were ……… in gold.
 ➜ embroidered
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
 d. Smita was absolutely ………
 ➜ furious
 
@@ -44,13 +38,7 @@ i. The government ……… that the following day would be a holiday on the occ
 j. It was wonderful to spend a week in the ……… green countryside.
 ➜ lush
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
-B. Write if the following statements are true, false or not given based on the information given in the text.
+## B. Write if the following statements are true, false or not given based on the information given in the text.
 a. Tantalus’ father Zeus was also half god and half man.
 ➜ Not Given
 
@@ -72,7 +60,7 @@ f. The Olympic Games were not held for about 1,500 years due to the fear of the 
 g. In every Olympic Games the torch is carried from Greece.
 ➜ True
 
-C. Answer these questions.
+## C. Answer these questions.
 a. Who was Tantalus?
 Ans: Tantalus was a figure from Greek mythology, son of the god Zeus, who was favoured by the gods before betraying their trust.
 
@@ -103,7 +91,7 @@ Ans: The athletic contests held during that victory feast were repeated in the y
 j. How is the Olympic torch lit?
 Ans: The torch is lit in Greece using a concave mirror that focuses sunlight onto it until it catches fire, and the flame is then carried onward to wherever that year’s Games are being held.
 
-D. What is the significance of the Olympic Games in the world today? Discuss.
+## D. What is the significance of the Olympic Games in the world today? Discuss.
 Ans: The Olympic Games hold a lot of significance in today’s world, and their importance goes well beyond just sport.
 
 They celebrate human excellence, showcasing years of dedication and training from athletes who inspire people everywhere to work hard toward their own goals.
@@ -114,10 +102,10 @@ They bring real economic benefits to host countries, driving investment in infra
 They inspire younger generations, teaching values like discipline, teamwork, and fair play through the example set by top athletes.
 Altogether, the Olympics remain one of the few global events that genuinely bring the world together around a shared celebration of effort and achievement.
 
-Grammar I: Present Perfect and Present Perfect Continuous
+# Grammar I: Present Perfect and Present Perfect Continuous
 You should pay attention to the grammar questions solved below because these tense questions will come in your SEE Examinations.
 
-B. Complete the sentences below with present perfect or present perfect continuous tense of the verbs given in the brackets.
+## A. Complete the sentences below with present perfect or present perfect continuous tense of the verbs given in the brackets.
 a. Siddhartha ……… (learn) to drive just in ten years!
 ➜ has learned
 
@@ -148,10 +136,10 @@ i. Finally they ……… (fix) the leakage in their roof.
 j. I am so tired now. I ……… (work) hard lately.
 ➜ have been working
 
-Writing I: Paragraph Writing
+# Writing I: Paragraph Writing
 Reading I retold the myth behind the first Olympic Games. Now, let’s solve the first writing section of this unit, which asks you to study a paragraph about a footballer and then write a similar one about your own favourite player. Please pay attention to how this is structured, since it’s important from an exam point of view.
 
-A. Read the following paragraph about a popular footballer and answer the questions.
+## A. Read the following paragraph about a popular footballer and answer the questions.
 
 a. Which sentence is the topic sentence of the paragraph?
 Ans: The topic sentence is the opening line introducing David Beckham as a footballer who rose to popularity in the late 1990s.
@@ -165,7 +153,7 @@ Ans: The paragraph closes with a line noting that he remains widely loved by fan
 d. Are the topic and concluding sentences similar or different?
 Ans: They are different in focus, the topic sentence introduces his rise to fame, while the concluding sentence reflects on his lasting popularity well after his playing career ended.
 
-B. Write a similar paragraph about your favorite player. Mark the topic, supporting and concluding sentences in your paragraph.
+## B. Write a similar paragraph about your favorite player. Mark the topic, supporting and concluding sentences in your paragraph.
 
 Ans: Topic sentence: Lionel Messi is widely regarded as one of the greatest footballers of his generation.
 
@@ -179,7 +167,7 @@ We have completed all the exercises of Reading Part I (“The First Olympic Game
 Contents
 This section compares different popular sports around the world, looking at how games like football, cricket, baseball, volleyball, basketball, and rugby developed, how they differ from one another, and why certain sports are more popular in certain regions.
 
-B. Choose the correct alternative and answer the questions.
+## A. Choose the correct alternative and answer the questions.
 a. Which two sports are considered the most historically linked in terms of origin?
 ➜ football and hockey
 
@@ -198,13 +186,7 @@ e. In which country did golf originate?
 f. Which two sports share a common historical origin involving bat and ball games?
 ➜ rounders and baseball
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
-C. Answer these questions in short.
+## B. Answer these questions in short.
 a. Mention any two reasons behind the popularity of sports in the world.
 Ans: Sports remain popular worldwide mainly because they promote physical fitness, while also offering entertainment and a shared source of excitement for spectators.
 
@@ -223,16 +205,10 @@ Ans: Basketball was created by Dr. James Naismith, a Canadian physical education
 f. What risk is involved in rugby?
 Ans: Rugby carries a fairly high risk of injury due to its physical, contact heavy nature, with players facing possible fractures, concussions, and sprains during tackles.
 
-Grammar II: Passive Voice (Part III)
+# Grammar II: Passive Voice (Part III)
 Now let’s move on to the Grammar sections of the Games and Sports unit. You need to pay attention to these sections, as they will appear in your SEE exam.
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
-A. Complete the sentences below with the correct alternative from the brackets.
+## A. Complete the sentences below with the correct alternative from the brackets.
 a. This picture is always admired.
 ➜ People always admire this picture.
 
@@ -257,7 +233,7 @@ g. “The tiger should be preserved.”
 h. The bird has built a nest.
 ➜ A nest has been built by the bird.
 
-B. Change the sentences below into passive voice.
+## B. Change the sentences below into passive voice.
 a. People could hear the noise of the explosion from a distance.
 ➜ The noise of the explosion could be heard from a distance.
 
@@ -291,7 +267,7 @@ j. Let the mechanic repair my bike.
 k. People believe that the Mahabharata was fought in the 10th century BCE.
 ➜ It is believed that the Mahabharata was fought in the 10th century BCE.
 
-Writing II: Dialogue Writing
+# Writing II: Dialogue Writing
 In the first writing part of the Games and Sports unit, we learned how to write a descriptive paragraph. Now, in the second part of writing, we will learn how to write a dialogue about an upcoming school event. A demo is given below.
 
 Write a dialogue between you and your friend about the upcoming Sports Day/Week in your school. Include the following points in your dialogue.
@@ -324,7 +300,7 @@ You: Same here. Let’s start practising a bit this weekend so we’re actually 
 
 Friend: Deal. It’s going to be a great week.
 
-Project Work: Sports Pamphlet
+## Project Work: Sports Pamphlet
 Find information about a sport that you like the most. Then prepare a pamphlet about it. Include pictures, drawings and illustrations in the pamphlet.
 
 Ans: Discover the Game of Volleyball

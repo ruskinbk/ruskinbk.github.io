@@ -210,6 +210,9 @@ body.dark-mode.courses-page .class-subject-card:hover { background: rgba(255,255
 .notes-content p { margin: 0 0 12px; }
 .notes-content ul, .notes-content ol { padding-left: 25px; }
 .notes-content ol { list-style: decimal; }
+.notes-content ol.alpha-paren-list { list-style: none; counter-reset: alpha-paren; padding-left: 25px; }
+.notes-content ol.alpha-paren-list > li { counter-increment: alpha-paren; position: relative; }
+.notes-content ol.alpha-paren-list > li::before { content: "(" counter(alpha-paren, lower-alpha) ")"; position: absolute; right: 100%; margin-right: 6px; }
 .notes-content li > ul, .notes-content li > ol { margin: 8px 0; padding-left: 28px; }
 .notes-content li { padding-left: 3px; margin: 8px 0; }
 .notes-content blockquote { margin: 16px 0; padding: 14px 18px; border-left: 3px solid #ff5700; background: #f5f5f5; }

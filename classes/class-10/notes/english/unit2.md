@@ -5,7 +5,7 @@ Battle of the Oranges
 
 This section is a personal account of the writer’s experience at the Battle of the Oranges, a real carnival held in Ivrea, Italy, where teams pelt each other with oranges in the town square. The narrator describes the chaos, the costumes worn by the aranceri (the orange throwing teams), the mess left behind once the battle ends, and her own hesitation to join in compared to a local named Massi who throws himself fully into the celebration.
 
-A. Match the words with their meaning.
+## A. Match the words with their meaning.
 a. mush ➜ a soft, thick mixture with no firm shape
 b. jerk ➜ to move something suddenly and sharply
 c. concussion ➜ a brief loss of consciousness caused by a blow to the head
@@ -13,7 +13,7 @@ d. pulp ➜ the soft, fleshy inside part of a fruit or vegetable
 e. clutch ➜ to grip something firmly
 f. sip ➜ to drink a small amount at a time
 
-B. Write ‘True’ for true statements and ‘False’ for false ones.
+## B. Write ‘True’ for true statements and ‘False’ for false ones.
 a. The tourists are informed to wear a red hat through public notices.
 ➜True
 
@@ -23,12 +23,6 @@ b. Aranceri seems dressed in Doctor Whoesque costumes.
 c. When a cart approaches, aranceri run away from the square.
 ➜ False
 
-More Read
-Growth and Depreciation Class 10 Mathematics
-Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
- Information and Communication Technology Class 10 Science Notes | Chapter 13
 d. The narrator feels bored during the festival period.
 ➜ False
 
@@ -38,7 +32,7 @@ e. The volunteers encourage the visitors to join the battle.
 f. The narrator accepts Massi’s offer.
 ➜ False
 
-C. Answer the following questions.
+## C. Answer the following questions.
 a. What does the red hat symbolize?
 Ans: The red hat stands for taking part in the carnival, and it also works as a symbol of freedom, since it marks the wearer as someone who won’t be pelted with oranges.
 
@@ -51,27 +45,21 @@ Ans: After an hour of battle, the square is left covered in a thick, messy layer
 d. How do aranceri members chase the cart?
 Ans: The aranceri members run after the cart carrying crates of oranges, grabbing as many oranges as they can and stuffing them into their bags and clothing to use in the battle.
 
-More Read
-Universe Class 10 Science Notes
-Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
- Ghar Ko Maya Class 10 Nepali Exercise | Chapter 14 Full Notes
 e. Does Silvia enjoy this carnival?
 Ans: No, Silvia does not seem to enjoy the carnival, since she feels pain from being hit and turns down Massi’s invitation to join in properly.
 
 f. Why does Massi say, “Forget the nets.”?
 Ans: Massi says this because he doesn’t want to hide safely behind the protective nets, he wants to be right in the middle of the action and fully experience the carnival.
 
-D. You might know about some unique festivals like “Battle of the Oranges”. Collect some information about any one of such festivals.
+## D. You might know about some unique festivals like “Battle of the Oranges”. Collect some information about any one of such festivals.
 Ans: One such unique festival celebrated in Nepal is Bisket Jatra, observed in Bhaktapur during the month of Baisakh. The festival is centred around Lord Bhairava and the goddess Bhadrakali, and its biggest highlight is the chariot pulling event, where two huge wooden chariots carrying the deities are dragged through the streets by competing groups of devotees, since pulling the chariot is believed to bring good luck for the year ahead.
 
 Alongside the chariot procession, the festival includes traditional music, dance performances, and other cultural displays that draw large crowds from both Bhaktapur and outside. People dress in their traditional clothing, and the whole town fills with the sound of drums and celebration for several days. The festival is believed to have roots going back centuries, tracing to the Kirat period before later blending into the Hindu traditions of the Kathmandu Valley. It remains one of the best examples of how Nepal’s ancient festivals continue to bring entire communities together every year.
 
-Grammar I: Indirect Speech (Part I)
+# Grammar I: Indirect Speech (Part I)
 You should pay attention to the grammar questions solved below because these types of speech conversion questions will come in your SEE Examinations.
 
-A. Change the following sentences into indirect speech. The beginning of each sentence is given.
+## A. Change the following sentences into indirect speech. The beginning of each sentence is given.
 a. “Are you working tonight?”
 ➜ Agaman asked Timothy if he was working that night.
 
@@ -100,7 +88,7 @@ i. “How many players were shown yellow card by the referee?”
 j. “What magic did the medicine have on the patient?”
 ➜ Sarita wanted to know from Sommaya what magic the medicine had had on the patient.
 
-B. Change the following remarks into reported speech.
+## B. Change the following remarks into reported speech.
 a. Kritika asked me, “Why did you go out last night?”
 ➜ Kritika asked me why I had gone out the night before.
 
@@ -131,7 +119,7 @@ i. “Do you live in Patan?” said the Principal.
 j. Niraj said to Luniva, “Did Phadindra arrive on time?”
 ➜ Niraj asked Luniva if Phadindra had arrived on time.
 
-Writing I: Festival Essay
+# Writing I: Festival Essay
 The Festivals and Celebrations unit has two writing sections. Now, let’s solve the first writing section, which is writing an essay about a festival celebrated in your community. Please pay attention to how the essay is structured, since it’s important from an exam point of view.
 
 Write an essay describing a festival which is celebrated in your community. Include its brief history, people involved, major activities, religious or social importance, duration, and drawbacks, if any.
@@ -153,7 +141,7 @@ Overall, Dashain remains a festival that reflects the culture, faith, and unity 
 # Reading II: Thanksgiving Around the World
 This section looks at how different countries around the world celebrate their own version of a harvest or gratitude festival, from the well known American Thanksgiving to lesser known celebrations in places like Liberia, Ghana, Korea, Brazil, and Barbados.
 
-A. The meanings of some of the words from the text are given below. Find the words and write against the correct meanings.
+## A. The meanings of some of the words from the text are given below. Find the words and write against the correct meanings.
 a. in a way occurring at irregular intervals; not continuous or steady
 ➜ intermittently
 
@@ -172,12 +160,6 @@ e. full of life and energy
 f. a person who is having fun in a noisy way, usually with a group of other people
 ➜ reveller
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
 g. from or in another country; seeming exciting and unusual
 ➜ exotic
 
@@ -190,7 +172,7 @@ i. brightly coloured and likely to attract attention
 j. done quickly and with a lot of activity, but not very well organised
 ➜ haphazardly
 
-B. The following events represent different activities observed during Thanksgiving around the world. Study them carefully and write the names of countries where they are celebrated.
+## B. The following events represent different activities observed during Thanksgiving around the world. Study them carefully and write the names of countries where they are celebrated.
 a. Families gather for a feast in the evening accompanied by dancing and singing.
 ➜ Liberia
 
@@ -200,12 +182,6 @@ b. People wear new clothes and get community blessings.
 c. Palm nut soup, fish and traditional Kpokoi are served.
 ➜ Ghana
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
 d. People return to their hometowns to celebrate the festival.
 ➜ South Korea
 
@@ -218,7 +194,7 @@ f. Parades are taken out in the streets.
 g. Food and wine are offered to the forefathers.
 ➜ South Korea
 
-C. Answer the following questions.
+## C. Answer the following questions.
 a. What is the main feature of American Thanksgiving?
 Ans: The main feature of American Thanksgiving is a big family dinner shared together at home.
 
@@ -240,15 +216,15 @@ Ans: In Barbados, Thanksgiving is celebrated to mark a successful sugarcane harv
 g. What is Homowo marked in Ghana?
 Ans: Homowo in Ghana marks the end of a long period of famine that the people once suffered through.
 
-D. How do people extend their gratitude for food and harvest in your community? Share with your friends.
+## D. How do people extend their gratitude for food and harvest in your community? Share with your friends.
 Ans: In my community, people show their gratitude for food and harvest mainly through a festival called Nwagi, celebrated during the months of Mangsir or Poush once the new rice harvest is ready. Families prepare special dishes using the freshly harvested rice and offer them first to the household goddess before anyone eats, as a way of thanking her for a good harvest.
 
 Beyond this ritual, people also come together to cook large shared meals, and some households organise small feasts inviting neighbours and relatives to join in. Elders often perform simple prayers thanking the land and the deities for the year’s harvest, and in some places, trees are planted as a way of giving something back to the environment that provided the food in the first place.
 
-Grammar II: Indirect Speech (Part II)
+# Grammar II: Indirect Speech (Part II)
 Now let’s move on to the Grammar sections of the Festivals and Celebrations unit. You need to pay attention to these sections, as they will appear in your SEE exam.
 
-A. Rewrite the following sentences choosing the correct alternative from brackets.
+## A. Rewrite the following sentences choosing the correct alternative from brackets.
 a. Sujita asked her mother when her father would come home.
 
 b. She replied that she had never had caviar when I said to her, “Have you ever had caviar?”
@@ -263,7 +239,7 @@ f. The head teacher asked her whether she had filled out the exam form the week 
 
 g. Renuka asked me if I had called her.
 
-B. Nihar Chaudhary interviewed her Social Studies teacher last week. Here is the report prepared by her after the interview. Read it carefully and list out direct questions asked by Nihar.
+## B. Nihar Chaudhary interviewed her Social Studies teacher last week. Here is the report prepared by her after the interview. Read it carefully and list out direct questions asked by Nihar.
 Ans: The direct questions asked by Nihar during the interview are as follows.
 
 What is Ihi?

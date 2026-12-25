@@ -23,6 +23,9 @@
             </div>
         </header>
         <div class="courses-shell subject-shell resource-shell">
+            <div class="learning-switcher" data-switcher="subject" data-target="resource.html">
+                <p class="subject-tabs-loading">Loading subjects...</p>
+            </div>
             <p class="resource-description" id="resource-description">Choose a type of learning resource.</p>
             <section class="resource-section" aria-labelledby="resource-section-title">
                 <h2 class="resource-section-heading" id="resource-section-title">Choose a resource</h2>
@@ -119,6 +122,14 @@
             </div>
         </section>
     </main>
+    <script>
+        window.MathJax = {
+            tex: { inlineMath: [["\\(", "\\)"]], displayMath: [["\\[", "\\]"]] },
+            startup: { typeset: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <script src="js/learning-switcher.js"></script>
     <script src="js/resource.js"></script>
 </body>
 </html>

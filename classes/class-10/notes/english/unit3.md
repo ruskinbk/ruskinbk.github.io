@@ -5,7 +5,7 @@ A Letter from a Patient
 
 This section is a mother’s letter describing her frustration with the way hospital staff treated her and her newborn daughter during a stressful hospital stay. She writes about the lack of empathy shown by the nurses, a gender mix up caused by her daughter being dressed only in a diaper, and her disappointment that healthcare workers, despite doing respected work, did not always treat patients and families with the care that the profession is known for.
 
-A. Match the words with their meanings.
+## A. Match the words with their meanings.
 a. nightmare ➜ a very unpleasant or frightening experience
 
 b. pediatric ➜ relating to the medical care of children
@@ -14,17 +14,11 @@ c. intravenous ➜ into or connected to a vein
 
 d. priority ➜ a thing that is regarded as more important than others
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
 e. medications ➜ treatment or medicine given to a patient
 
 f. confidante ➜ someone you trust enough to share your private thoughts or secrets with
 
-B. Write ‘True’ for true statements and ‘False’ for false ones.
+## B. Write ‘True’ for true statements and ‘False’ for false ones.
 a. The sender of the letter was happy with the service of the health workers.
 ➜ False
 
@@ -40,19 +34,13 @@ d. The staff of the hospital shared their personal feelings with the writer.
 e. The chart was unclear about the patient’s gender.
 ➜ True
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
 f. The author took the mistakes of the health workers normally.
 ➜ False
 
 g. The writer seems to be more sincere in her duty than the hospital staff.
 ➜ True
 
-C. Answer the following questions.
+## C. Answer the following questions.
 a. What was the nightmare for the author?
 Ans: The nightmare for the author was watching her nine week old baby suddenly develop a very high fever and having to be rushed into the hospital for treatment.
 
@@ -77,12 +65,12 @@ Ans: The mix up happened because the baby spent most of her hospital stay dresse
 h. According to the author, how do people perceive the career of health workers?
 Ans: The author feels that people generally see healthcare work as a noble and highly respected profession, but she points out that the way health workers actually behave toward patients and their families can either strengthen or damage that respect.
 
-D. If you become a health worker in the future, what would be your priority? How would you treat your patients and their families?
+## D. If you become a health worker in the future, what would be your priority? How would you treat your patients and their families?
 Ans: If I ever become a health worker, my biggest priority would be treating every patient with genuine care and patience, not just following procedure. I would want my patients and their families to feel heard, so I would take the time to listen properly instead of rushing them, and I would explain things clearly instead of leaving them confused and anxious.
 
 I would try to remember that behind every chart and diagnosis is a real family who is probably scared and tired, the same way the writer of this letter clearly was. Small things like a kind tone, a proper explanation, or simply checking in on someone can make a huge difference to how safe and respected a patient feels. My goal would be to combine good medical skill with real compassion, since I believe that’s what actually makes healthcare work the noble profession people expect it to be.
 
-Grammar I: Indirect Speech (Part I)
+# Grammar I: Indirect Speech (Part I)
 You should pay attention to the grammar questions solved below because these types of speech conversion questions will come in your SEE Examinations.
 
 Change the following sentences into indirect speech. The beginning of each sentence is given.
@@ -107,7 +95,7 @@ f. “Don’t smoke!”
 g. “Don’t make a mess!”
 ➜ My mother told me not to make a mess.
 
-Writing I: Email Writing
+# Writing I: Email Writing
 The letter in Reading I talks about different weaknesses shown by the health care workers in a hospital. Now, let’s solve the first writing section of this unit, which asks you to write an apology email as a hospital staff member. Please pay attention to how the email is structured, since it’s important from an exam point of view.
 
 The letter in Reading I talks about different weaknesses of the health care workers in a hospital. Imagine you are one of the staff of the hospital. Now, write an email to the patient’s mother apologising for your behaviour. Assure her that there will be improvement in the services your hospital provides.
@@ -134,7 +122,7 @@ Hospital Patient Care Team
 # Reading II: A Healthy Diet for a Healthy Life
 This section is based on a speech about the importance of healthy diets and lifestyles across the European Union, touching on childhood obesity, chronic diseases like type 2 diabetes, and how research and innovation funding through Horizon 2020 can help tackle these health challenges.
 
-A. Consult a dictionary or the internet and define the following words/phrases.
+## A. Consult a dictionary or the internet and define the following words/phrases.
 a. Wonderfood ➜ a food item believed to offer exceptional nutritional or health benefits
 
 b. Cardiovascular disease ➜ a group of conditions affecting the heart and blood vessels, such as heart attacks and stroke
@@ -147,17 +135,11 @@ e. Multidisciplinary approach ➜ an approach where experts from different field
 
 f. Economic inequalities ➜ differences in income, wealth, and access to opportunities between people, groups, or countries
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
 g. Neurological disorders ➜ disorders affecting the nervous system, such as Parkinson’s disease or epilepsy
 
 h. Biomarkers ➜ measurable biological indicators used to detect a disease or check how well a treatment is working
 
-B. Complete the sentences below with one of the words in red from the text above.
+## B. Complete the sentences below with one of the words in red from the text above.
 a. The children were especially delighted that there were enough cookies for each of them to have two.
 ➜ delighted
 
@@ -173,12 +155,6 @@ d. Your life changes dramatically if you perform well in your study.
 e. Mr. Gurung is leaving the job because of cardiovascular disease.
 ➜ cardiovascular disease
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
 f. Early diagnosis of a disease helps us to cure it soon.
 ➜ diagnosis
 
@@ -191,7 +167,7 @@ h. The patient may need blood work or other biomarkers to determine his specific
 i. The world looked for different multidisciplinary approaches to find the solution to COVID-19.
 ➜ multidisciplinary
 
-C. Choose the best alternatives to complete the following sentences.
+## C. Choose the best alternatives to complete the following sentences.
 a. The greatest public health challenge at present is
 ➜ obesity.
 
@@ -207,7 +183,7 @@ d. The need behind multidisciplinary approach is
 e. Through this speech, the speaker wants to
 ➜ appeal to the members of EU for collaboration in research and innovation.
 
-D. Answer the following questions.
+## D. Answer the following questions.
 a. What topic is the speaker talking about when she says, “It’s a topic that’s never out of the media…”?
 Ans: She is talking about the topic of healthy diets and healthy lifestyles.
 
@@ -232,7 +208,7 @@ Ans: The speaker hopes the conference leads Horizon 2020 to fund strong research
 h. Do you think that the people of the EU will be benefitted by this conference? If yes, what benefits will they get?
 Ans: Yes, people across the EU stand to benefit, since the conference could lead to better disease prevention knowledge, improved treatments and health services, and new opportunities for competitive European businesses working in this space.
 
-E. Draft a short speech entitled ‘Importance of Exercise for Healthy Life’.
+## E. Draft a short speech entitled ‘Importance of Exercise for Healthy Life’.
 Ans: Good morning everyone,
 
 Today I want to talk about something we all know we should be doing more of, exercise. In a world where most of us spend hours sitting at desks or scrolling on our phones, staying physically active has become more important than ever for both our body and our mind.
@@ -247,10 +223,10 @@ No matter our age, building the habit of staying active is one of the best inves
 
 Thank you.
 
-Grammar II: Indirect Speech (Part II)
+# Grammar II: Indirect Speech (Part II)
 Now let’s move on to the Grammar sections of the Health and Wellness unit. You need to pay attention to these sections, as they will appear in your SEE exam.
 
-A. Circle the correct words to complete these sentences.
+## A. Circle the correct words to complete these sentences.
 a. The doctor told me do/to do some exercise every day.
 ➜ The doctor told me to do some exercise every day.
 
@@ -281,7 +257,7 @@ i. He ordered us we go out / to get out of his way.
 j. The librarian requested them please do not make / not to make a noise.
 ➜ The librarian requested them not to make a noise.
 
-B. Change the following sentences into indirect speech. Use the reporting verbs in brackets.
+## B. Change the following sentences into indirect speech. Use the reporting verbs in brackets.
 a. “Bring some sugar, Punita,” she said. (ask)
 ➜ She asked Punita to bring some sugar.
 
@@ -300,7 +276,7 @@ e. “Keep all the windows open, Nona,” my father said. (warn)
 f. “Go home, Prashun,” Furba said. (tell)
 ➜ Furba told Prashun to go home.
 
-C. Report the following sentences in indirect speech.
+## C. Report the following sentences in indirect speech.
 a. The hermit said, “Don’t idle away your time.”
 ➜ The hermit told me not to idle away my time.
 
@@ -343,7 +319,7 @@ m. The monk said to us, “Give up bad habits.”
 n. Father said to me, “Do not tell a lie.”
 ➜ Father told me not to tell a lie.
 
-Writing II: Speech on Obesity
+# Writing II: Speech on Obesity
 In the first writing part of the Health and Wellness unit, we learned how to write an apology email. Now, in the second part of writing, we will learn how to draft a speech using given guiding questions. A demo is given below.
 
 Obesity has become a matter of concern in recent years. Draft a speech on obesity based on the given guiding questions: What are the primary causes of obesity? What are its consequences? What should an individual do to avoid it?

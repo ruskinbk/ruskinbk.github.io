@@ -12,19 +12,13 @@ Ans: I genuinely enjoy reading in my free time. The last book I read was “The 
 b. Who is your favourite writer? Say something interesting about him or her.
 Ans: My favourite writer is Paulo Coelho. What I find interesting about him is that before becoming one of the most translated living authors in the world, he actually lived as a hippie for a period of his life and was even institutionalised by his own parents, who were trying to steer him away from a writing career.
 
-A. Complete the sentences with the correct words from the text.
+## A. Complete the sentences with the correct words from the text.
 a. She was an ……… example to her followers.
 ➜ inspiring
 
 b. It is claimed that the officers ……… a man to death in a city police station.
 ➜ had tortured
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
 c. Naturally, I ……… the tale a little to make it more interesting.
 ➜ have embroidered
 
@@ -34,7 +28,7 @@ d. The company conducted its own internal ……… into the robbery.
 e. The exhibition is ……… huge crowds.
 ➜ attracting
 
-B. The following sentences depict some of the important events in Paulo Coelho’s life. Put them in chronological order.
+## B. The following sentences depict some of the important events in Paulo Coelho’s life. Put them in chronological order.
 Ans: The events of Coelho’s life fall into the following order.
 
 Coelho developed a strong desire to become a writer.
@@ -45,7 +39,8 @@ He travelled to Santiago de Compostela, an experience that inspired him to write
 He married the artist Christina Oiticica.
 He wrote his best known novel, The Alchemist.
 He established the Paulo Coelho Institute.
-C. Answer the following questions.
+
+## C. Answer the following questions.
 a. Why did Coelho’s parents discourage him from becoming a writer?
 Ans: His parents wanted him to pursue a more stable and conventional career, hoping he would become a lawyer instead of a writer.
 
@@ -55,12 +50,6 @@ Ans: His pilgrimage to Santiago de Compostela in Spain marked a turning point, s
 c. Why is The Alchemist special?
 Ans: The Alchemist is considered special because it gave Coelho his major breakthrough as an internationally recognised author, eventually becoming one of the most translated books ever written by a living author.
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
 d. What are most of his books about?
 Ans: Most of his books carry autobiographical elements and explore themes of spirituality, faith, love, and how society shapes individual lives.
 
@@ -73,15 +62,15 @@ Ans: Critics argue that his books promote a vague, feel-good kind of spiritualit
 g. Write the names of two books that focus on Coelho’s travels.
 Ans: Two of his books centred on travel are Aleph, published in 2010, and Hippie, published in 2018.
 
-D. Which of Paulo Coelho’s books would you most like to read? Give reasons for your choice.
+## D. Which of Paulo Coelho’s books would you most like to read? Give reasons for your choice.
 Ans: Out of Coelho’s body of work, I would most like to read “The Alchemist,” mainly because of how widely praised and internationally recognised it is. Since it draws heavily on his own personal journey toward finding purpose, I’m curious to see how he translates that very individual experience into a story that has resonated with readers across so many different cultures and languages.
 
 I’m also interested in how the book blends simple storytelling with deeper questions about destiny and self discovery, themes that seem to run through much of his other work as well, which makes it feel like a good starting point before exploring his other books.
 
-Grammar I: Articles (Part I)
+# Grammar I: Articles (Part I)
 You should pay attention to the grammar questions solved below because article questions like these will come in your SEE Examinations.
 
-B. Complete the following sentences with the article ‘a’, ‘an’ or ‘the’.
+## B. Complete the following sentences with the article ‘a’, ‘an’ or ‘the’.
 a. Sudip bought ……… expensive guitar yesterday. ……… guitar is beautiful.
 ➜ an / The
 
@@ -112,7 +101,7 @@ i. Rice sells at Rs. 60 ……… kilo.
 j. I met ……… European writer last Monday.
 ➜ a
 
-Writing I: Book Review
+# Writing I: Book Review
 Reading I introduced us to the life of Paulo Coelho. Now, let’s solve the first writing section of this unit, which asks you to write a short review of one of his books. Please pay attention to how it’s structured, since it’s important from an exam point of view.
 
 Read a review of The Alchemist and use it as an example to write your own book review.
@@ -133,7 +122,7 @@ We have completed all the exercises of Reading Part I (Paulo Coelho’s biograph
 Contents
 The poem is narrated from the point of view of a maid describing her demanding daily workload for her employer, referred to as “Madam.” Despite the exhausting list of chores, the maid explains that her employer isn’t cruel or hateful, simply someone who overworks her without fully realising it, until a small moment of honesty between them reveals the maid’s true feelings.
 
-A. Match the words/phrases with their meanings.
+## A. Match the words/phrases with their meanings.
 a. mean ➜ unkind
 b. get through ➜ to manage to do or complete something
 c. dinner ➜ the main meal of the day
@@ -142,7 +131,7 @@ e. pack-horse ➜ a horse that is used to carry heavy loads
 f. Madam ➜ a formal and polite way of speaking to a woman
 g. dogged ➜ not giving up easily
 
-B. Answer the following questions.
+## B. Answer the following questions.
 a. Was the Madam really not mean? Why does the speaker say ‘she wasn’t mean’?
 Ans: The Madam wasn’t genuinely cruel or hateful toward the maid, she simply overworked her without realising it, which is why the speaker clarifies that unkindness wasn’t really the issue.
 
@@ -155,22 +144,16 @@ Ans: The sheer weight of her daily workload, having to manage so many demanding 
 d. How did the Madam respond to the maid’s question?
 Ans: The Madam responded with genuine surprise, insisting that she actually loved the maid, seemingly unaware of just how overworked and strained the maid actually felt.
 
-C. The poem above presents an example of one type of discrimination. What kinds of discrimination are in existence in your society? Discuss.
+## C. The poem above presents an example of one type of discrimination. What kinds of discrimination are in existence in your society? Discuss.
 Ans: The poem reflects a subtle form of class based exploitation, where someone’s labour is taken for granted without genuine concern for their wellbeing. Similar and other forms of discrimination still exist in many societies, including our own.
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
 Caste based discrimination remains a serious issue in parts of Nepali society, where people from certain communities still face unfair treatment or exclusion in everyday life.
 Gender based discrimination continues in various forms, with women and girls sometimes denied the same opportunities, respect, or decision making power as men.
 Economic discrimination often shows up in how domestic workers or labourers are treated, sometimes overworked or underpaid simply because of their financial dependence on their employer.
 Discrimination based on disability or physical appearance can also limit access to opportunities and basic respect for certain individuals.
 Tackling these issues really comes down to spreading awareness, promoting inclusive education, and holding people accountable when unfair treatment happens, rather than letting it go unnoticed the way the maid’s overwork nearly did in the poem.
 
-Grammar II: Articles (Part II)
+# Grammar II: Articles (Part II)
 Now let’s move on to the Grammar sections of the People and Places unit. You need to pay attention to these sections, as they will appear in your SEE exam.
 
 Fill in the blanks with a, an or the where necessary. If no article is necessary, put a cross (X).
@@ -189,12 +172,6 @@ d. A: Do you often listen to ……… radio? B: No. In fact, I haven’t got �
 e. A: Would you like to travel in ……… space? B: Yes, I’d love to go to ……… Moon.
 ➜ X / the
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
 f. A: Do you go to ……… cinema very often? B: No. But I do watch a lot of films on ……… television.
 ➜ the / X
 
@@ -207,7 +184,7 @@ h. A: Can you tell me where ……… head teacher’s room is? B: It’s on …
 i. A: What did you have for ……… breakfast this morning? B: Nothing. I never eat ……… breakfast.
 ➜ X / X
 
-Writing II: Short Biography
+# Writing II: Short Biography
 In the first writing part of the People and Places unit, we learned how to write a book review. Now, in the second part of writing, we will learn how to write a short biography of a well known person. A demo is given below.
 
 Write a short biography of Nepali National Poet, Madhav Prasad Ghimire, based on the outline given.
@@ -220,7 +197,7 @@ Later in his career, he served as Vice Chancellor of the Royal Nepal Academy fro
 
 Widely regarded as a major source of inspiration in Nepali literature, Ghimire began writing poems and songs decades before eventually being honoured as Nepal’s National Poet, having produced a large body of work including poems, narrative verse, lyrical epics, and ballads. Some of his best known works include “Gauri,” “Indrakumari,” and “Rashtra-nirmata,” among several others that continue to be studied and celebrated in Nepali literary circles today.
 
-Project Work: Local Personality
+## Project Work: Local Personality
 Find information about any one of the popular personalities in your locality. Note important details of his/her life and share it with your friends.
 
 Ans:

@@ -5,7 +5,7 @@ Wisdom of Little Girls
 
 This section tells the story of two young girls, Malasha and Akoulya, whose small quarrel over a piece of clothing quickly pulls their entire families into a heated argument. While the adults continue fighting bitterly, the two girls end up quietly forgetting their disagreement and playing together again, unknowingly teaching the grown ups around them a valuable lesson about how quickly conflict can be forgiven.
 
-A. Replace the words or phrases in red in the sentences below with the correct words from the box.
+## A. Replace the words or phrases in red in the sentences below with the correct words from the box.
 a. The girls were dressed in their best clothes to go to the party.
 ➜ lassies / finery
 
@@ -18,12 +18,6 @@ c. When Shila was chased by a dog she managed to climb onto the wall quickly.
 d. The girls impressed everyone with their performance.
 ➜ lassies
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
 e. It was his mistake to leave the bike unlocked in the street.
 ➜ folly
 
@@ -36,7 +30,7 @@ g. Could you please give me a small piece of paper? I can’t find the duster.
 h. The farmers celebrated with joy when it rained after a long drought.
 ➜ rejoiced
 
-B. Choose the correct alternative to complete the sentences.
+## B. Choose the correct alternative to complete the sentences.
 a. The two little girls were dressed in new frocks probably because ………
 ➜ they had to go to church.
 
@@ -46,12 +40,6 @@ b. When Malasha was going to splash into the puddle, ………
 c. While running home, the girls were caught by ………
 ➜ Akoulya’s mother.
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
 d. Akoulya’s grandmother ………
 ➜ was able to calm down the crowd.
 
@@ -61,17 +49,17 @@ e. While the men were busy fighting, the two girls ………
 f. At the end, the men ………
 ➜ were guilty of their deed.
 
-D. Remember a similar incident that happened during your childhood and share it in the class.
+## D. Remember a similar incident that happened during your childhood and share it in the class.
 Ans: I remember a similar situation from when I was around eight years old, when my cousin and I got into a small fight over a toy during a family gathering. What started as a simple disagreement over whose turn it was to play with it quickly turned into raised voices, and before long our parents got involved too, each one defending their own child a little too seriously.
 
 While the adults kept arguing about whose fault it really was, my cousin and I had already moved on. Within minutes, we were sitting together again, quietly sharing the same toy as if nothing had happened at all. It was only later that evening, once everyone had calmed down, that the grown ups realised how silly the whole argument had looked, especially since the two of us had clearly forgiven each other long before they had.
 
 That memory has stuck with me because it showed me, even at that young age, how much easier it can be for children to let go of small disagreements compared to adults, who often hold onto pride or principle long after the actual issue has stopped mattering.
 
-Grammar I: Negative and Affirmative Sentences
+# Grammar I: Negative and Affirmative Sentences
 You should pay attention to the grammar questions solved below because sentence transformation questions like these will come in your SEE Examinations.
 
-B. Transform the following sentences into negative.
+## B. Transform the following sentences into negative.
 a. My sister lives with my parents.
 ➜ My sister does not live with my parents.
 
@@ -114,7 +102,7 @@ m. Garima let me use her toilet.
 n. All of them can help her.
 ➜ None of them can help her.
 
-C. Complete the following sentences choosing the correct forms of verbs in brackets.
+## C. Complete the following sentences choosing the correct forms of verbs in brackets.
 a. A number of soldiers ……… (be) injured in the war.
 ➜ were
 
@@ -157,7 +145,7 @@ n. Each of the dancers ……… (twirl) brilliantly.
 o. Neither she nor I ……… (be) getting the lunch special.
 ➜ am
 
-Writing I: Moral Story
+# Writing I: Moral Story
 Reading I taught us a quiet lesson through the story of two little girls. Now, let’s solve the first writing section of this unit, which asks you to retell a favourite moral story in your own words. Please pay attention to how it’s structured, since it’s important from an exam point of view.
 
 You might have read or heard some moral stories. Write your favourite one in your own words.
@@ -178,7 +166,7 @@ We have completed all the exercises of Reading Part I (“Wisdom of Little Girls
 Contents
 This section is a light hearted, comedic television script featuring two contestants, Albert Hargreaves and Mabel Phillips, attempting bizarre world records live on air, hosted by a presenter named Michael. The scene plays out with humour and mishap, poking fun at the strange lengths people go to in the name of setting a world record.
 
-B. Write True for true and False for false statements.
+## B. Write True for true and False for false statements.
 a. Only two people are attempting to break world records.
 ➜ False
 
@@ -197,13 +185,7 @@ e. “Sizzling” and “scorching” are similar in meaning.
 f. The programme has comedic elements.
 ➜ True
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
-C. Answer these questions.
+## C. Answer these questions.
 a. Who is Mabel Phillips?
 Ans: Mabel Phillips is one of the two contestants featured in the studio, attempting her own world record.
 
@@ -222,23 +204,17 @@ Ans: He had taken his trousers off before getting into the bath, and by the time
 f. Why do you think Mabel pushed Albert?
 Ans: It isn’t clearly explained in the script, but it comes across as a playful or slightly mischievous moment, made even funnier by how close Albert had come to actually breaking the record.
 
-E. How do you feel if somebody interrupts you on the verge of winning a point? Do you think it is ethical?
+## E. How do you feel if somebody interrupts you on the verge of winning a point? Do you think it is ethical?
 Ans: Being interrupted right when you’re about to win a point would naturally feel frustrating, especially after putting in real effort to get that close. Whether it’s ethical really depends on the situation.
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
 If the interruption happens as part of the accepted rules of a game, such as an opponent legally trying to distract or block you in sport, it’s generally seen as fair, since everyone plays under the same conditions. But if someone deliberately interrupts in a way that breaks the rules or is meant purely to sabotage another person’s fair chance, that crosses into unethical territory.
 
 In the end, I think fairness comes down to whether both sides are playing by the same understood rules. Genuine competition should challenge people within a fair structure, not rob them of a win through dishonest interference.
 
-Grammar II: Affirmative Sentences and Subject-Verb Agreement
+# Grammar II: Affirmative Sentences and Subject-Verb Agreement
 Now let’s move on to the Grammar sections of the Ethics and Morality unit. You need to pay attention to these sections, as they will appear in your SEE exam.
 
-A. Change the following sentences into affirmative.
+## A. Change the following sentences into affirmative.
 a. Dev Narayan does not perform well.
 ➜ Dev Narayan performs well.
 
@@ -275,7 +251,7 @@ k. She doesn’t have anything in her bag.
 l. He doesn’t work with us.
 ➜ He works with us.
 
-B. Rewrite the following letter correcting the errors in subject-verb agreement.
+## B. Rewrite the following letter correcting the errors in subject-verb agreement.
 Ans: Dear Hiring Manager,
 
 I feel that I am the ideal candidate for the position of Communication Manager in your company. I have three years of experience as a receptionist in a company that is similar to yours. My phone skills and written communication are excellent. These skills, and others that I have learned on the job, help me understand that every person in a company helps make the business a success. At my current job, the team always says that I am very helpful. Everyone appreciates when I go the extra mile to get the job done right. My current employer and co-workers feel that I am an asset to the team. I, along with my colleagues, am efficient and organized. Are there any other details about me that you would like to know? If so, please contact me. Here is my resume. You can reach me by e-mail or phone. I look forward to speaking with you in person.
@@ -283,10 +259,10 @@ I feel that I am the ideal candidate for the position of Communication Manager i
 Sincerely Yours,
 Adara Banu
 
-Writing II: Condolence and Sympathy Letters
+# Writing II: Condolence and Sympathy Letters
 In the first writing part of the Ethics and Morality unit, we learned how to write a moral story. Now, in the second part of writing, we will learn how to write a condolence message and a letter of sympathy. Two demos are given below.
 
-B. Write a message of condolence using the given outlines.
+## B. Write a message of condolence using the given outlines.
 
 Dear Friend,
 
@@ -299,7 +275,7 @@ During this difficult time, please accept my heartfelt condolences. May his soul
 With deepest sympathy,
 [Your Name]
 
-C. Imagine you and your friend, Purna, were working in a factory. Unfortunately he broke his hand while working with a machine. Write a letter of sympathy using the clues given below.
+## C. Imagine you and your friend, Purna, were working in a factory. Unfortunately he broke his hand while working with a machine. Write a letter of sympathy using the clues given below.
 
 Dear Purna,
 

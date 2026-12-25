@@ -396,9 +396,12 @@
             listStack = [];
         }
 
-        function createList(type, indent, parentItem = null, start = 1) {
+        function createList(type, indent, parentItem = null, start = 1, marker = "") {
             const list = document.createElement(type);
             if (type === "ol" && start !== 1) list.start = start;
+            if (type === "ol" && /^[a-zA-Z]\)$|^\([a-zA-Z]\)$/.test(marker)) {
+                list.classList.add("alpha-paren-list");
+            }
             if (parentItem) parentItem.appendChild(list);
             else fragment.appendChild(list);
             const entry = { type, indent, list, lastItem: null };
@@ -537,7 +540,7 @@
             const heading = line.match(/^(#{1,6})[ \t]*(.+?)[ \t]*#*[ \t]*$/);
             const setextHeading = line.trim() && (lines[lineIndex + 1] || "").match(/^ {0,3}(=+|-+)\s*$/);
             const numberedHeading = line.match(/^(\d+)\.\s+([A-Z][A-Z &]+)$/);
-            const listItem = line.match(/^([ \t]*)([-*+]|\d+[.)])\s+(.+)$/);
+            const listItem = line.match(/^([ \t]*)([-*+]|\d+[.)]|[a-zA-Z]\)|\([a-zA-Z]\))\s+(.+)$/);
             const quote = line.match(/^>\s?(.*)$/);
 
             if (!line.trim()) {
@@ -546,7 +549,7 @@
                 const nextIndent = nextListItem
                     ? nextListItem[1].replace(/\t/g, "    ").length
                     : -1;
-                const nextType = nextListItem && (/^\d/.test(nextListItem[2]) ? "ol" : "ul");
+                const nextType = nextListItem && (/^\d|^[a-zA-Z]\)|^\([a-zA-Z]\)$/.test(nextListItem[2]) ? "ol" : "ul");
                 const continuesList = nextListItem && listStack.some(entry =>
                     entry.indent === nextIndent && entry.type === nextType
                 );
@@ -574,7 +577,8 @@
             } else if (listItem) {
                 flushParagraph();
                 const indentation = listItem[1].replace(/\t/g, "    ").length;
-                const listType = /^\d/.test(listItem[2]) ? "ol" : "ul";
+                const listType = /^\d|^[a-zA-Z]\)|^\([a-zA-Z]\)$/.test(listItem[2]) ? "ol" : "ul";
+                const listStart = /^\d/.test(listItem[2]) ? parseInt(listItem[2], 10) : 1;
 
                 while (listStack.length && listStack[listStack.length - 1].indent > indentation) {
                     listStack.pop();
@@ -587,14 +591,14 @@
                     const parentItem = currentList && currentList.indent < indentation
                         ? currentList.lastItem
                         : null;
-                    currentList = createList(listType, indentation, parentItem, listType === "ol" ? parseInt(listItem[2], 10) : 1);
+                    currentList = createList(listType, indentation, parentItem, listStart, listItem[2]);
                 } else if (!currentList || currentList.indent < indentation) {
                     const parentItem = currentList ? currentList.lastItem : null;
-                    currentList = createList(listType, indentation, parentItem, listType === "ol" ? parseInt(listItem[2], 10) : 1);
+                    currentList = createList(listType, indentation, parentItem, listStart, listItem[2]);
                 }
 
                 const item = document.createElement("li");
-                if (listType === "ol") item.value = parseInt(listItem[2], 10);
+                if (listType === "ol" && /^\d/.test(listItem[2])) item.value = parseInt(listItem[2], 10);
                 appendInlineMarkdown(item, listItem[3]);
                 currentList.list.appendChild(item);
                 currentList.lastItem = item;
@@ -642,6 +646,9 @@
         flushParagraph();
         if (codeLines !== null) appendCodeBlock(codeLines);
         container.replaceChildren(fragment);
+        if (window.MathJax?.typesetPromise) {
+            window.MathJax.typesetPromise([container]).catch(() => {});
+        }
     }
 
     let activeNoteRequest = 0;
@@ -870,7 +877,8 @@
             appendText(notesContent, "p", "Loading practice questions...");
 
             const requestId = ++activeNoteRequest;
-            const practicePath = `classes/class-${encodeURIComponent(grade)}/data/practice-questions/${encodeURIComponent(subject)}.md`;
+            const practiceSubject = subject === "optional-mathematics" ? "optmath" : subject;
+            const practicePath = `classes/class-${encodeURIComponent(grade)}/data/practice-questions/${encodeURIComponent(practiceSubject)}.md`;
             try {
                 const markdown = await loadMarkdown(practicePath);
                 if (requestId !== activeNoteRequest) return;

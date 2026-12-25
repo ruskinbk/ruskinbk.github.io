@@ -5,7 +5,7 @@ London vs Paris
 
 This section compares two of Europe’s most visited capital cities, London and Paris, looking at their transport networks, museums, cuisine, major attractions, and the kind of travel experience each city offers visitors.
 
-B. Choose the correct alternative.
+## B. Choose the correct alternative.
 a. The transport network in London is ………
 ➜ widespread.
 
@@ -18,16 +18,10 @@ c. In terms of variety in cuisine, ………
 d. The major attraction of Paris that is not listed is ………
 ➜ the public library.
 
-More Read
-Growth and Depreciation Class 10 Mathematics
-Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
- Information and Communication Technology Class 10 Science Notes | Chapter 13
 e. The similarity that is not shared between the two cities is that ………
 ➜ both cities can be travelled all year round with nice weather.
 
-C. State whether the following statements are True or False.
+## C. State whether the following statements are True or False.
 a. London has fewer museums than Paris.
 ➜ False
 
@@ -46,13 +40,7 @@ e. Public transport is unavailable in both cities.
 f. Both cities enjoy the same pleasant weather throughout the year.
 ➜ False
 
-More Read
-Universe Class 10 Science Notes
-Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
- Ghar Ko Maya Class 10 Nepali Exercise | Chapter 14 Full Notes
-D. Answer these questions.
+## D. Answer these questions.
 a. What are the famous rivers in London and Paris?
 Ans: London’s famous river is the Thames, while Paris is known for the Seine.
 
@@ -71,15 +59,15 @@ Ans: Paris tends to work out slightly cheaper for travellers overall, particular
 f. Where do you think it is easier to catch a cab, in London or Paris? Why?
 Ans: It’s generally easier to catch a cab in London, since the city has a much larger, well established taxi system, including its well known black cabs, whereas cabs in Paris can be harder to find, especially during busy hours.
 
-E. Which of the two cities would you like to visit? Give reasons.
+## E. Which of the two cities would you like to visit? Give reasons.
 Ans: If I had to choose, I would pick Paris, mainly for its blend of art, history, and architecture. Landmarks like the Eiffel Tower and Notre-Dame, along with world famous museums like the Louvre, offer a kind of cultural depth that genuinely appeals to me.
 
 London certainly has plenty to offer too, from its rich history and iconic sites like the Tower of London to its lively, multicultural city life and excellent museums. But something about Paris’s distinct neighbourhoods, each with its own character, along with its renowned food scene, makes it slightly more appealing to me as a place I’d want to properly explore on foot rather than just visit for a short trip.
 
-Grammar I: Adjectives and Adverbs
+# Grammar I: Adjectives and Adverbs
 You should pay attention to the grammar questions solved below because adjective and adverb questions like these will come in your SEE Examinations.
 
-A. Choose the correct adjective or adverb to complete the following sentences.
+## A. Choose the correct adjective or adverb to complete the following sentences.
 a. My poor family can’t afford a car.
 ➜ poor (adjective)
 
@@ -107,7 +95,7 @@ h. The woman softly sang a lullaby to her infant.
 i. The kitten timidly peered from under the couch.
 ➜ timidly (adverb)
 
-B. Choose the correct form of the adjectives or the adverbs given in brackets and rewrite the sentences.
+## B. Choose the correct form of the adjectives or the adverbs given in brackets and rewrite the sentences.
 a. Some people think that the Sanskrit language is ……… (complicated) to deal with than the Nepali language.
 ➜ much more complicated
 
@@ -135,7 +123,7 @@ h. Sunita did not dance as ……… (gracefully) as Mamata did.
 i. The journey home by bus takes much ……… (long) than by plane.
 ➜ longer
 
-Writing I: Comparison Paragraph
+# Writing I: Comparison Paragraph
 Reading I compared the cities of London and Paris. Now, let’s solve the first writing section of this unit, which asks you to write a similar comparison between two cities of your own. Please pay attention to how it’s structured, since it’s important from an exam point of view.
 
 Write a couple of paragraphs comparing our capital city, Kathmandu, with any other city in Nepal.
@@ -152,7 +140,7 @@ We have completed all the exercises of Reading Part I (“London vs Paris”) of
 Contents
 This well known fable follows a country mouse who lives a simple, contented life, until a visiting city mouse convinces her to come experience the luxuries of city living. Once there, the country mouse enjoys a lavish feast, but the constant danger and disruption of city life, from a prowling cat to an intruding maid, quickly makes her long for the safety and simplicity of her modest country home.
 
-A. Match the following words with their correct meanings.
+## A. Match the following words with their correct meanings.
 a. snug ➜ warm, comfortable and protected, especially from the cold
 b. unmolested ➜ not disturbed or attacked by anything
 c. stray ➜ to move away aimlessly from the place where one should be
@@ -164,7 +152,7 @@ h. trifle ➜ a cold dessert made of sponge cake and fruit
 i. regale ➜ to entertain or amuse somebody with talk
 j. endure ➜ to deal with something painful or unpleasant
 
-B. Write whether the following statements are true or false.
+## B. Write whether the following statements are true or false.
 a. The country mouse was content and happy with her simple way of living.
 ➜ True
 
@@ -180,16 +168,10 @@ d. The city mouse invited the country mouse to visit the town.
 e. The country mouse was served delicious food while she was in the town.
 ➜ True
 
-More Read
-Growth and Depreciation Class 10 Mathematics
-Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
- Information and Communication Technology Class 10 Science Notes | Chapter 13
 f. There was no real peace for the mice in the town, since they kept getting interrupted.
 ➜ True
 
-C. Answer these questions.
+## C. Answer these questions.
 a. How did the country mouse live?
 Ans: The country mouse lived a simple, contented life in a cosy little home in the countryside.
 
@@ -205,15 +187,9 @@ Ans: Their dinner was suddenly interrupted when a dog, a cat, and a maid entered
 e. What did the country mouse request her friend for?
 Ans: She asked her friend to help her get safely away from the town, since she couldn’t handle the constant danger and disruption, and genuinely missed the peace and simplicity of her life back home.
 
-Grammar II: Connectives of Contrast and Cause
+# Grammar II: Connectives of Contrast and Cause
 Now let’s move on to the Grammar sections of the Countries and Towns unit. You need to pay attention to these sections, as they will appear in your SEE exam.
 
-More Read
-Universe Class 10 Science Notes
-Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
- Ghar Ko Maya Class 10 Nepali Exercise | Chapter 14 Full Notes
 Complete the following sentences using the correct connectives given below.
 a. Although it was summer, ………
 ➜ the days were rather cold.

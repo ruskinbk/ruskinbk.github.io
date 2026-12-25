@@ -5,7 +5,7 @@ Expect the Unexpected
 
 This section is a foreign traveller’s account of visiting Nepal, covering stops in Kathmandu, Pashupatinath, Chitwan, and Pokhara. The writer shares impressions of the city’s street art, the calm way Nepalis approach death and cremation rituals, the wildlife encountered in Chitwan National Park, and the mountain views and paragliding experience around Pokhara and Sarangkot.
 
-A. Complete the sentences below with the correct words from the text.
+## A. Complete the sentences below with the correct words from the text.
 a. The village ……… comfortably among the hills.
 ➜ nestled
 
@@ -18,12 +18,6 @@ c. Sophie liked cooking, gardening, and painting ………
 d. Prita screamed loudly when she saw the spider on her ………
 ➜ foot
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
 e. This is our ……… opportunity to study in such a resourceful school.
 ➜ invaluable
 
@@ -36,7 +30,7 @@ g. We have been the ……… of a computer virus recently.
 h. We were never ……… by any foreign country.
 ➜ subjugated
 
-B. Read the text again and find where a traveller can do the following things.
+## B. Read the text again and find where a traveller can do the following things.
 Ans: According to the text, a traveller in Nepal can do the following.
 
 Enjoy a collection of colourful street art on the walls of Kathmandu.
@@ -44,19 +38,14 @@ Hang out with local people even late at night.
 Meet sadhus and take photographs with them near Pashupatinath.
 Walk up a hill to view the Himalayan ranges.
 Watch a memorable sunrise, especially from Sarangkot near Pokhara.
-C. Answer these questions.
+
+## C. Answer these questions.
 a. Mention the three things that amazed the writer in Kathmandu.
 Ans: The writer was struck by the sheer size of the city sitting inside a green valley surrounded by tall mountains, the red brick houses and friendly faces of the locals, and the vibrant street art covering the city’s walls.
 
 b. What indicates that street art is rising in Kathmandu?
 Ans: The writer notes that both local and international artists have been setting up projects across Nepal, using street art to send out creative, meaningful messages through public spaces.
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
 c. Name the two World Heritage Monuments located in Kathmandu.
 Ans: The two mentioned are Kathmandu Durbar Square and Patan Durbar Square.
 
@@ -81,15 +70,15 @@ Ans: Sarangkot is known as one of the best spots to watch a stunning sunrise ove
 j. How did the writer feel when he was leaving Nepal?
 Ans: The writer felt genuinely reluctant to leave, having grown attached to the country, and expressed a strong wish to return again someday.
 
-D. If you were given the opportunity to visit one of the places mentioned in the text, which one would it be? Give reasons for your choice.
+## D. If you were given the opportunity to visit one of the places mentioned in the text, which one would it be? Give reasons for your choice.
 Ans: If I could visit one of the places from the text, I would choose Pokhara, mainly because of the mix of natural beauty and adventure it seems to offer. Waking up to a direct view of the Annapurna range from a lakeside hotel, right beside the calm waters of Phewa Lake, sounds like an incredibly peaceful way to start each day.
 
 Beyond the scenery, the chance to try paragliding at one of the best venues for it in the world is genuinely exciting, since soaring over the valley with that kind of mountain backdrop would be an unforgettable experience. Add to that the sunrise view from Sarangkot, and Pokhara feels like a destination that combines relaxation and adventure in a way few other places in the text seem to match.
 
-Grammar I: Question Tags (Part I)
+# Grammar I: Question Tags (Part I)
 You should pay attention to the grammar questions solved below because question tag questions like these will come in your SEE Examinations.
 
-A. Match the sentences with their correct question tags.
+## A. Match the sentences with their correct question tags.
 a. They don’t need to come this evening,
 ➜ do they?
 
@@ -135,7 +124,7 @@ n. I have been answering,
 o. Nothing came in the post,
 ➜ did it?
 
-B. Supply the correct question tags.
+## B. Supply the correct question tags.
 a. This’ll work, ………
 ➜ won’t it?
 
@@ -187,7 +176,7 @@ p. Let us chat, ………
 q. Your phone didn’t break down, ………
 ➜ did it?
 
-Writing I: Travelogue
+# Writing I: Travelogue
 Reading I gave us a traveller’s account of visiting Nepal. Now, let’s solve the first writing section of this unit, which asks you to write a short travelogue about a place you’ve recently visited. Please pay attention to how it’s structured, since it’s important from an exam point of view.
 
 Write a short travelogue featuring a place that you have recently visited. Use the clues given below.
@@ -210,7 +199,7 @@ We have completed all the exercises of Reading Part I (“Expect the Unexpected�
 Contents
 The poem contrasts two very different kinds of weather, the light, cheerful mood of spring, full of birdsong and blooming life, against the harsh, bare discomfort of winter. Through this contrast, the poet reflects more broadly on the brighter and darker sides of human life.
 
-A. Find the words from the poem that are similar in meaning to the following words/phrases.
+## A. Find the words from the poem that are similar in meaning to the following words/phrases.
 a. a brief and usually light fall of rain ➜ shower
 b. sings ➜ warbles
 c. young women ➜ maids
@@ -221,7 +210,7 @@ g. a dull greyish-brown color ➜ drab
 h. beat or sound with a strong, regular rhythm ➜ throb
 i. small rivers; streams ➜ brooks
 
-B. Answer these questions.
+## B. Answer these questions.
 a. What do the nestlings do in the spring?
 Ans: In spring, the young birds chirp and cheep noisily.
 
@@ -237,38 +226,26 @@ Ans: People plan trips and outings toward the south and west, regions associated
 e. What happens to beeches in winter?
 Ans: In winter, the beech trees turn bare and dry as the wind strips away their leaves.
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
 f. Where do rooks go? Why do they migrate?
 Ans: The rooks migrate toward warmer, more open plains and streams, since these areas offer a more suitable and survivable habitat once winter sets in.
 
 g. Does the poet enjoy the winter or the spring? Why?
 Ans: The poet clearly favours spring, describing winter as cold, bare, and uncomfortable, while spring feels alive, cheerful, and full of activity.
 
-C. Write a short interpretation of the poem in your own words.
+## C. Write a short interpretation of the poem in your own words.
 Ans: “Weathers” is a short poem by the English poet Thomas Hardy, built around a contrast between spring and winter. The first half of the poem paints spring as a season full of life, birds singing, gentle rain, and people stepping outside in good spirits, drawn by the pleasant weather and the promise of travel and outings.
 
 The second half shifts entirely, describing winter as cold, bare, and uninviting, with trees stripped of their leaves and birds forced to migrate away in search of a milder climate. The overall mood turns noticeably heavier and more uncomfortable compared to the lightness of the first half.
 
 Beyond simply describing weather, the poem seems to use these two seasons as a symbol for the ups and downs of human life itself, spring representing life’s brighter, hopeful moments, and winter representing its harder, more difficult ones. Read this way, the poem becomes less about weather and more about how naturally life moves between good times and bad, much like the seasons themselves.
 
-D. In which season would you like to travel? Why?
+## D. In which season would you like to travel? Why?
 Ans: I would personally choose to travel during autumn. The weather tends to be pleasantly cool without being harsh, and the scenery, especially in hilly areas, looks particularly beautiful with the changing colours of the leaves. It also tends to be a calmer time to travel, without the heavy monsoon rains of summer or the biting cold of deep winter, which makes it easier to enjoy long hikes or outdoor sightseeing comfortably.
 
-Grammar II: Question Tags (Part II)
+# Grammar II: Question Tags (Part II)
 Now let’s move on to the Grammar sections of the Travel and Adventure unit. You need to pay attention to these sections, as they will appear in your SEE exam.
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
-A. Add suitable question tags.
+## A. Add suitable question tags.
 a. I’d rather go travelling, ………
 ➜ wouldn’t I?
 
@@ -317,7 +294,7 @@ o. Everything is perishable, ………
 p. I think he’s busy, ………
 ➜ isn’t he?
 
-Writing II: Tourist Brochure
+# Writing II: Tourist Brochure
 In the first writing part of the Travel and Adventure unit, we learned how to write a travelogue. Now, in the second part of writing, we will learn how to prepare a tourist brochure for a place in our own locality. A demo is given below.
 
 Prepare a brochure of a tourist place in your locality. Include the location, accessibility, major attractions, entry requirements, and contact information.

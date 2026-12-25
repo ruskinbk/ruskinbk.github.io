@@ -44,13 +44,11 @@
     const subjects = subjectsByClass[grade];
     const heading = document.getElementById("class-title");
     const gradeLabel = document.getElementById("class-grade");
-    const description = document.getElementById("class-description");
     const list = document.getElementById("class-subject-list");
 
     if (!subjects) {
         heading.textContent = "Class not found";
         gradeLabel.textContent = "";
-        description.textContent = "Choose a class between 6 and 12.";
         list.replaceChildren();
         return;
     }
@@ -58,7 +56,6 @@
     document.title = `Class ${grade} Subjects | RuskinBK`;
     gradeLabel.textContent = `CLASS ${grade}`;
     heading.textContent = "Subjects";
-    description.textContent = "Choose a subject to browse its books, notes, classroom activities, projects, and question papers.";
     list.innerHTML = subjects.map(subject => `
         <a class="class-subject-card" aria-label="${subject}: view available resources" href="resource.html?class=${grade}&subject=${encodeURIComponent(subjectSlugs[subject])}">
             <span class="class-subject-card-top">

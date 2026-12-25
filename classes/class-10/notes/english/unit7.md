@@ -5,7 +5,7 @@ Parents
 
 This section tells the story of Anuja, a teenager who has been chatting online with someone she believes is a twelve year old girl, and her father, who insists on accompanying her to meet this “friend” in person for safety reasons. What follows is an eye opening lesson about online identity, as the meeting takes an unexpected turn once Anuja reveals a secret of her own about how she has been presenting herself online
 
-A. Choose the words/phrases given below and write against the correct definitions.
+## A. Choose the words/phrases given below and write against the correct definitions.
 Words to choose from: munching, ridiculous, window shopping, stammer, obsessed, lurking, outfit, leer, swerve, stamp
 
 a. remaining hidden so as to wait for somebody secretly
@@ -17,12 +17,6 @@ b. preoccupied with something continually to a troubling extent
 c. the act of looking at goods displayed in shop windows without intending to buy them
 ➜ window shopping
 
-More Read
-Growth and Depreciation Class 10 Mathematics
-Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
- Information and Communication Technology Class 10 Science Notes | Chapter 13
 d. bringing one’s feet down heavily on the ground
 ➜ stamp
 
@@ -44,13 +38,7 @@ i. to look or gaze in an unpleasant and offensive way
 j. speaking with difficulty, repeating sounds or words and often stopping
 ➜ stammer
 
-More Read
-Universe Class 10 Science Notes
-Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
- Ghar Ko Maya Class 10 Nepali Exercise | Chapter 14 Full Notes
-B. Rewrite the following sentences in chronological order.
+## B. Rewrite the following sentences in chronological order.
 Ans: The events of the story unfold in the following order.
 
 Anuja told her father that she wanted to see her new friend.
@@ -61,7 +49,8 @@ She revealed her secret e-identity to her father.
 They saw a car on the other side of the road.
 They waited for Anuja’s friend for ten minutes.
 Anuja’s father shared the incident with his friend.
-C. Read the story again and answer these questions.
+
+## C. Read the story again and answer these questions.
 a. Why do you think Anuja was unwilling to take her father along with her to meet her new friend?
 Ans: She was reluctant to bring him along because she worried his appearance, being older, having a large belly, and being bald, would embarrass her in front of her new friend.
 
@@ -86,7 +75,7 @@ Ans: Dhruva found the whole situation genuinely funny once he heard it, and he e
 h. How did the girl’s mother see Anuja’s father?
 Ans: The girl’s mother caught sight of Anuja’s father from inside her car as he waited near the meeting point, seeing only an older man with a large belly and a bald head, which was enough to make her drive off without ever approaching him.
 
-D. What can be the consequences of faking your identities and bullying other people on social media and the internet?
+## D. What can be the consequences of faking your identities and bullying other people on social media and the internet?
 Ans: Faking an identity or bullying someone online can cause real, lasting harm, both for the victim and for the person doing it. A few of the major consequences are as follows.
 
 Emotional harm, since being bullied or deceived online can leave a person feeling humiliated, anxious, or even depressed, and can seriously damage their confidence over time.
@@ -96,10 +85,10 @@ Harm to the bully’s own character, since constantly lying online or hurting ot
 A more toxic internet overall, since when this kind of behaviour becomes common, it makes online spaces feel less safe and trustworthy for everyone, discouraging genuine, honest interaction.
 As the story of Anuja shows, even a seemingly small case of hiding one’s real identity online can spiral into confusion, fear, and real consequences, which is exactly why honesty and caution matter so much on the internet.
 
-Grammar I: Modal Verbs of Obligation
+# Grammar I: Modal Verbs of Obligation
 You should pay attention to the grammar questions solved below because these types of modal verb questions will come in your SEE Examinations.
 
-B. Complete the sentences below with should, ought to or must. Use the negative forms where necessary.
+## A. Complete the sentences below with should, ought to or must. Use the negative forms where necessary.
 a. Every child ……… take good care of their ageing parents.
 ➜ should
 
@@ -130,7 +119,7 @@ i. We ……… learn to apologise with people to build trust and cooperation.
 j. If you find someone’s goods, you ……… try to return them to the respective person.
 ➜ should
 
-Writing I: Apology Email
+# Writing I: Apology Email
 Reading I told us the story of Anuja and her father. Now, let’s solve the first writing section of this unit, which asks you to write an apology email declining a wedding invitation. Please pay attention to how it’s structured, since it’s important from an exam point of view.
 
 Imagine that you are Niti, and that you were unable to attend the function. Write a reply email to Sambridhi apologising for your inability to attend her brother’s wedding due to an urgent family business.
@@ -158,7 +147,7 @@ We have completed all the exercises of Reading Part I (“Parents”) of the sev
 Contents
 This section gives practical, everyday advice on staying safe online, covering topics like creating strong passwords, being careful with debit card transactions, setting up two factor authentication, staying alert on public Wi-Fi, and regularly backing up important data.
 
-A. Match the words given below with their meanings.
+## A. Match the words given below with their meanings.
 possession ➜ something that you own or have with you
 intertwined ➜ closely connected with somebody or something
 integration ➜ the act of combining two or more things together
@@ -169,7 +158,8 @@ shielding ➜ protecting something from danger or harm
 promptly ➜ without any delay
 authentication ➜ the act of proving that something is real or true
 transaction ➜ an act of buying or selling; a deal
-B. State whether the following statements are true or false.
+
+## B. State whether the following statements are true or false.
 a. It is a good idea to use the same password in different accounts for safety purpose.
 ➜ False
 
@@ -188,13 +178,7 @@ e. It is not safe to enable auto update of software in our devices.
 f. We should never enter our financial details on websites.
 ➜ True
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
-C. Read the following paragraph headings and write the correct paragraph name (A–H) against them.
+## C. Read the following paragraph headings and write the correct paragraph name (A–H) against them.
 A ➜ Protect your Personal Information with Strong Passwords
 
 B ➜ Keep your Personal Data Safe
@@ -209,15 +193,9 @@ F ➜ Be Careful about WiFi
 
 G ➜ Keep Personal Information Private
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
 H ➜ Back up your Personal Data
 
-D. Answer these questions.
+## D. Answer these questions.
 a. How do we try to protect our physical property?
 Ans: We usually protect our physical belongings through things like locks, alarm systems, security cameras, proper lighting around the property, and by keeping valuable items or documents somewhere secure, like a safe.
 
@@ -236,15 +214,15 @@ Ans: Sticking to people we actually know helps keep us safe, since it lowers the
 f. What can we do to keep our online data safe?
 Ans: Using strong passwords, keeping software updated, staying alert to phishing attempts, sticking to secure and encrypted connections, and regularly backing up important files are all solid ways to keep our data protected.
 
-E. Have you ever lost your personal data and information while using the internet? Share your experiences in the class.
+## E. Have you ever lost your personal data and information while using the internet? Share your experiences in the class.
 Ans: While I haven’t personally lost sensitive data, I once received a suspicious email pretending to be from my bank, asking me to click a link and confirm my account details. It looked convincing at first glance, but the sender’s email address seemed off, so I avoided clicking it and reported it instead.
 
 That small incident taught me to always double check where a message is actually coming from before trusting it, especially when it’s asking for anything related to passwords or financial information. Since then, I’ve been much more careful about verifying links and enabling extra security steps on my important accounts.
 
-Grammar II: Articles
+# Grammar II: Articles
 Now let’s move on to the Grammar sections of the Cyber Security unit. You need to pay attention to these sections, as they will appear in your SEE exam.
 
-A. Complete the sentences below with articles ‘a’ or ‘an’.
+## A. Complete the sentences below with articles ‘a’ or ‘an’.
 a. Doctor: What is your problem? Patient: I have ……… fever and I feel dizzy.
 ➜ a
 
@@ -269,7 +247,7 @@ g. Ms Sharma’s opinion was criticised as having ……… one-dimensional pers
 h. We had to catch ……… early bus to be here on time.
 ➜ an
 
-B. Fill in the gaps in the sentences below with ‘a’, ‘an’ or ‘the’.
+## B. Fill in the gaps in the sentences below with ‘a’, ‘an’ or ‘the’.
 a. Could you open ……… window, please?
 ➜ the
 
@@ -297,7 +275,7 @@ h. This is ……… biggest fish I have ever caught in my life.
 i. Bhartmani is known to be ……… man of action.
 ➜ a
 
-C. Fill in the blanks with the correct articles. If no article is used, put a cross (X).
+## C. Fill in the blanks with the correct articles. If no article is used, put a cross (X).
 a. Mrs. Paudel went to ……… school to meet her son’s teacher.
 ➜ the
 
@@ -328,7 +306,7 @@ i. Braille system was developed to help ……… blind for reading and writing.
 j. Do you always play ……… badminton at school?
 ➜ X
 
-Writing II: Newspaper Article
+# Writing II: Newspaper Article
 In the first writing part of the Cyber Security unit, we learned how to write an apology email. Now, in the second part of writing, we will learn how to write a newspaper article on a given topic. A demo is given below.
 
 Write a newspaper article on “Internet and Cyber Security”. Use the given guidelines in your article.

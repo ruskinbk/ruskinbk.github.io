@@ -5,7 +5,7 @@ A Century of World Population Trends: 1950 to 2050
 
 This section looks at how the world’s population has changed over the past century and where it’s projected to head by 2050. It covers the factors that drive population change, such as fertility, mortality, and migration, and explains why different regions of the world are expected to grow, shrink, or stabilise at very different rates.
 
-A. Match the following words with their correct meanings.
+## A. Match the following words with their correct meanings.
 a. populous ➜ having a large population; densely populated
 b. mortality ➜ the number of deaths in a particular situation or period of time
 c. projection ➜ an estimation of what figures will be in the future
@@ -16,7 +16,7 @@ g. trajectory ➜ a path followed by something
 h. surpass ➜ to be greater than something; exceed
 i. disparate ➜ completely dissimilar
 
-B. Complete the following sentences with the correct information from the text.
+## B. Complete the following sentences with the correct information from the text.
 a. The highest population growth rate in the past hundred years was recorded in ………
 ➜ the 1960s
 
@@ -26,12 +26,6 @@ b. Population growth rate is likely to reach around ……… by mid-twenty-firs
 c. The factors that determine the growth rate of world population are ………
 ➜ fertility, mortality, and international migration
 
-More Read
-Economy Class 10 Economics Notes
-Economy Class 10 Economics Notes | Chapter 1.1
- Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
 d. In the early 2020s, ……… had the largest population.
 ➜ Eastern and South-Eastern Asia
 
@@ -44,7 +38,7 @@ f. The low level of fertility will cause a fall in the population size of ……
 g. ……… is likely to exceed the population of China by the end of the 2020s.
 ➜ India
 
-C. Answer these questions.
+## C. Answer these questions.
 a. What was the size of the world population in the mid-twentieth century?
 Ans: Around the mid-twentieth century, the world’s population stood at approximately 2.5 billion.
 
@@ -54,12 +48,6 @@ Ans: The fastest growth rate over the past century occurred during the 1960s.
 c. Why has the population growth rate declined in recent years?
 Ans: The growth rate has slowed in recent years mainly due to wider access to education and healthcare, growing urbanisation, and greater availability of family planning options.
 
-More Read
-Information and Communication Technology Class 10
-Information and Communication Technology Class 10 Science Notes | Chapter 13
- Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
 d. What is the predicted world population size by 2050?
 Ans: The world’s population is projected to reach around 9.7 billion by 2050.
 
@@ -75,7 +63,7 @@ Ans: Different regions are expected to see very different population trends over
 h. Which countries are most likely to contribute to the growth of world population by 2050?
 Ans: Countries like India, Nigeria, Pakistan, and the Democratic Republic of the Congo are expected to be among the biggest contributors to global population growth by 2050, given their relatively high fertility rates and already large populations.
 
-D. Do you think the world population will increase as projected in the text? Discuss.
+## D. Do you think the world population will increase as projected in the text? Discuss.
 Ans: Population projections like these are useful estimates, but I don’t think they should be taken as guaranteed outcomes, since so many factors that shape population size can shift over time.
 
 Advances in healthcare, education, and access to family planning could lower fertility rates faster than currently expected in some regions.
@@ -84,10 +72,10 @@ Economic development often changes how many children families choose to have, an
 Migration patterns can also change quickly due to policy changes or global events, affecting regional population figures in either direction.
 Because population projections rely on current assumptions holding steady, even small changes in fertility, mortality, or migration trends can lead to noticeably different outcomes. So while the 9.7 billion figure gives a reasonable estimate based on today’s patterns, the actual number by 2050 could end up higher or lower depending on how these underlying factors play out.
 
-Grammar I: Connectives of Contrast (Part I)
+# Grammar I: Connectives of Contrast (Part I)
 You should pay attention to the grammar questions solved below because these connective questions will come in your SEE Examinations.
 
-A. Match the sentence halves and make meaningful sentences.
+## A. Match the sentence halves and make meaningful sentences.
 a. It was raining heavily,
 ➜ however, we continued the match.
 
@@ -115,7 +103,7 @@ h. I have never been to Bandipur,
 i. We were lost in the town,
 ➜ in spite of having a map with us.
 
-B. Complete the sentences below in a suitable way. Use the connectives of contradiction where necessary.
+## B. Complete the sentences below in a suitable way. Use the connectives of contradiction where necessary.
 a. Although I had not seen him before, ………
 ➜ I recognized him instantly.
 
@@ -152,7 +140,7 @@ We have completed all the exercises of Reading Part I (“A Century of World Pop
 Contents
 This section looks at the remarkable phenomenon of bird migration, exploring how and why birds travel such long distances between breeding and wintering grounds, the different patterns of migration birds follow, and how they manage to survive such demanding journeys.
 
-B. Complete the sentences with their correct endings.
+## B. Complete the sentences with their correct endings.
 a. In the past, people had the misconception that birds ………
 ➜ hid underground or changed into some other birds.
 
@@ -171,13 +159,7 @@ e. To wait for favorable weather, ………
 f. For better flying conditions, ………
 ➜ birds fly rapidly like the marathon players.
 
-More Read
-Growth and Depreciation Class 10 Mathematics
-Growth and Depreciation Class 10 Mathematics Solutions | Unit 3
- Compound Interest Class 10 Mathematics Solutions | Unit 2
- Sets Class 10 Mathematics Solutions | Unit 1
- Information and Communication Technology Class 10 Science Notes | Chapter 13
-C. Answer these questions.
+## C. Answer these questions.
 a. What is incredible about the migration of birds?
 Ans: What’s truly remarkable is how far some birds travel, often crossing entire continents, to reach their breeding or wintering grounds each year.
 
@@ -199,19 +181,13 @@ Ans: Partial migration happens when only some birds within a species migrate whi
 g. Why can sea terns not stay long in water?
 Ans: Sea terns are built mainly for flying rather than swimming, and since their feathers aren’t fully waterproof, they can only spend limited time in water before needing to get back into the air.
 
-More Read
-Universe Class 10 Science Notes
-Universe Class 10 Science Notes | Chapter 12
- Aayam Class 10 Nepali Exercise | Chapter 16 Full Notes
- Gaumathi Euta Kabita Class 10 Nepali Exercise | Chapter 15 Full Notes
- Ghar Ko Maya Class 10 Nepali Exercise | Chapter 14 Full Notes
 h. How do birds feed themselves during their journeys?
 Ans: During migration, birds make regular stops to feed on insects, seeds, or fruit along the way, while also relying on fat reserves they built up in their bodies before starting the journey.
 
 i. What are the signs of birds flying in the night sky?
 Ans: Night migrating birds are often noticed through the calls they make while flying, and by the large flocks or V-shaped formations that can sometimes be seen silhouetted against the moon or stars.
 
-D. You might have seen or heard animals migrating to new places. What could be the reasons for animals to migrate? Discuss.
+## D. You might have seen or heard animals migrating to new places. What could be the reasons for animals to migrate? Discuss.
 Ans: Animals migrate for a number of overlapping reasons, most of which come down to survival.
 
 Finding food, since many animals move toward areas where food becomes seasonally abundant rather than staying somewhere resources are running low.
@@ -221,10 +197,10 @@ Avoiding predators or competition, since relocating can sometimes mean fewer thr
 Habitat loss, since animals may be forced to migrate when their usual environment becomes degraded or destroyed.
 In short, migration is really a survival strategy, one that lets animals make the most of changing conditions throughout the year rather than staying put and facing whatever challenges come with a single location.
 
-Grammar II: Connectives of Contrast (Part II)
+# Grammar II: Connectives of Contrast (Part II)
 Now let’s move on to the Grammar sections of the Population and Migration unit. You need to pay attention to these sections, as they will appear in your SEE exam.
 
-A. Complete the sentences below with the correct alternatives from the brackets.
+## A. Complete the sentences below with the correct alternatives from the brackets.
 a. Even though we have different ideologies, ………
 ➜ we are intimate friends.
 
@@ -255,7 +231,7 @@ i. I called Siddhartha several times, but ………
 j. Even though we had not invited them, ………
 ➜ they did not come to the party.
 
-B. Join the following pairs of sentences with the connectives given in the brackets.
+## B. Join the following pairs of sentences with the connectives given in the brackets.
 a. I was really exhausted. I could not sleep well. (although)
 ➜ I was really exhausted, although I could not sleep well.
 
@@ -286,7 +262,7 @@ i. He had not gone to bed until midnight. He woke up early in the morning. (in s
 j. He had not played well. He was selected for the school team. (although)
 ➜ Although he had not played well, he was selected for the school team.
 
-Writing II: Opinion Essay on Migration
+# Writing II: Opinion Essay on Migration
 In this unit’s writing section, we will learn how to write an essay giving your opinion on a current social issue. A demo is given below.
 
 A large number of youths and professionals leave Nepal and migrate abroad each year. Write an essay expressing your opinion about the impacts of such migration.
